@@ -338,3 +338,16 @@ figcaption { color: var(--muted); font-size: .88rem; margin-top: .6rem; }
 
 main { overflow-x: clip; }
 .stat b, .stat span { overflow-wrap: anywhere; }
+
+.tl.website .dot { background: var(--open); }
+.tl.website .tag { border-color: var(--open); color: var(--ink); }
+.tl.veranstaltung .dot { background: var(--bg-alt); width: 10px; height: 10px; margin-top: 7px; }
+.tl.veranstaltung h3 { font-size: .98rem; }
+.tl.veranstaltung p { font-size: .9rem; }
+.demand a.tag { text-decoration: none; }
+.demand a.tag:hover { border-color: var(--ink); color: var(--ink); }
+.who .avatar { display: grid; color: var(--ink); font: 700 .95rem var(--head); line-height: 1; }
+h1, h2, h3 { overflow-wrap: break-word; hyphens: auto; -webkit-hyphens: auto; }
+.quote-grid { columns: 3 300px; column-gap: 26px; }
+.quote-grid .person { break-inside: avoid; margin-bottom: 26px; }
+.quote-grid .person .who { margin-top: 6px; }

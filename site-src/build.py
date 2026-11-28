@@ -15,6 +15,42 @@ DATA = ROOT / "data"
 F = json.loads((DATA / "forderungen.json").read_text(encoding="utf-8"))
 P = json.loads((DATA / "presse.json").read_text(encoding="utf-8"))
 A = json.loads((DATA / "archiv.json").read_text(encoding="utf-8"))
+def _load(name, default):
+    p = DATA / f"{name}.json"
+    return json.loads(p.read_text(encoding="utf-8")) if p.exists() else default
+WEB = _load("website_beitraege", [])
+TERMINE = _load("termine", [])
+UNTERST = _load("unterstuetzer", [])
+NEOS = _load("neos_antwort", None)
+
+DOKUMENTE = [
+    ("text-volksbegehren.pdf", "Text des Volksbegehrens", "Juni 2021", "Begründung, fünf Themen und Forderungen in der ursprünglichen Fassung (6 Seiten)."),
+    ("72-forderungen.pdf", "Die 72 Forderungen / Vorschläge", "Oktober 2021", "Alle Detailvorschläge, Ergänzungen und Erläuterungen als Druckversion (14 Seiten)."),
+    ("parteien-check-antwort-neos.pdf", "Parteien-Check: Antwort der NEOS", "1. Juli 2021", "Die einzige im Archiv erhaltene Partei-Antwort auf die Anfrage zu den 72 Forderungen."),
+    ("oeffentlicher-appell-2021-12.pdf", "Öffentlicher Appell der Allianz gegen Machtmissbrauch", "Dezember 2021", "Gemeinsame Erklärung von 13 Organisationen zum Welt-Antikorruptionstag."),
+    ("urgenz-appell-2022-04.pdf", "Öffentlicher Appell – Urgenz!", "4. April 2022", "Brief an Regierung und Parteien: „Das erste Quartal ist vorbei – Ergebnisse fehlen.“"),
+    ("popularbeschwerde-orf-2022-06.pdf", "Popularbeschwerde zur Unabhängigkeit des ORF", "Juni 2022", "Unterstützungserklärung zur Beschwerde von Presseclub Concordia und Walter Strobl bei der KommAustria."),
+    ("offener-brief-2022-12-09.pdf", "Offener Brief zum Welt-Antikorruptionstag", "9. Dezember 2022", "An Bundeskanzler, Vizekanzler, drei Ministerinnen und alle Parlamentsparteien."),
+]
+
+def _plain(h):
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", h))).strip()
+
+def _web_only():
+    """Website-Beiträge, die nicht bereits als OTS-Aussendung vorhanden sind."""
+    import difflib
+    res = []
+    for w in WEB:
+        d = datetime.date.fromisoformat(w["datum"])
+        dup = False
+        for p in P:
+            if abs((datetime.date.fromisoformat(p["datum"]) - d).days) > 3: continue
+            if difflib.SequenceMatcher(None, w["titel"].lower(), p["titel"].lower()).ratio() > 0.6 or \
+               difflib.SequenceMatcher(None, _plain(w["html"])[:2500], _plain(p["html"])[:2500]).ratio() > 0.5:
+                dup = True; break
+        if not dup: res.append(w)
+    return res
+WEB_ONLY = _web_only()
 
 SITE = "Antikorruptionsbegehren – Archiv"
 REPO_URL = "https://github.com/"  # wird beim Veröffentlichen ersetzt (siehe README)
@@ -36,7 +72,7 @@ def pct(x):
     return (f"{x:.1f}" if x != int(x) else f"{int(x)}").replace(".", ",") + " %"
 
 NAV = [("forderungen.html", "Forderungen"), ("parteien.html", "Parteien"), ("chronik.html", "Chronik"),
-       ("menschen.html", "Menschen"), ("ergebnis.html", "Ergebnis & Bilanz"), ("videos.html", "Videos"), ("ueber.html", "Über")]
+       ("menschen.html", "Menschen"), ("ergebnis.html", "Ergebnis & Bilanz"), ("material.html", "Dokumente & Videos"), ("ueber.html", "Über")]
 
 def page(path, title, body, desc, current=None):
     depth = path.count("/")
@@ -80,7 +116,7 @@ def page(path, title, body, desc, current=None):
     <a class="brand" href="{r}index.html">{LOGO}<span class="brand-text">Antikorruptions&shy;begehren<span>ARCHIV 2021–2023</span></span></a>
     <p class="foot-claim">72 Forderungen. 307.629 Unterschriften.<br>Damit sie nicht verloren gehen.</p>
    </div>
-   <div><h4>Inhalte</h4><ul><li><a href="{r}forderungen.html">Die 72 Forderungen</a></li><li><a href="{r}parteien.html">Parteien-Check</a></li><li><a href="{r}chronik.html">Chronik &amp; Presse</a></li><li><a href="{r}videos.html">Videos</a></li></ul></div>
+   <div><h4>Inhalte</h4><ul><li><a href="{r}forderungen.html">Die 72 Forderungen</a></li><li><a href="{r}parteien.html">Parteien-Check</a></li><li><a href="{r}chronik.html">Chronik &amp; Presse</a></li><li><a href="{r}material.html">Dokumente &amp; Videos</a></li></ul></div>
    <div><h4>Hintergrund</h4><ul><li><a href="{r}menschen.html">Proponent:innen</a></li><li><a href="{r}ergebnis.html">Ergebnis &amp; Bilanz</a></li><li><a href="{r}ueber.html#quellen">Quellen</a></li></ul></div>
    <div><h4>Archiv</h4><ul><li><a href="{r}ueber.html">Über dieses Archiv</a></li><li><a href="{r}ueber.html#rechte">Rechte &amp; Hinweise</a></li><li><a href="{r}ueber.html#fehlt">Was noch fehlt</a></li></ul></div>
   </div>
@@ -230,7 +266,9 @@ def build_forderungen():
         f'<a class="chip" href="#thema-{t["nr"]}">{t["nr"]}. {e(KURZ[t["nr"]])} <span class="n">{len(t["forderungen"])}</span></a>' for t in THEMEN)
     blocks = ""
     for t in THEMEN:
-        items = "".join(f'''<li class="demand" id="f-{t["nr"]}-{f["nr"]}"><span class="nr"><a href="#f-{t["nr"]}-{f["nr"]}" aria-label="Link zu Forderung {f["id"]}">{f["id"]}</a></span><p>{e(f["text"])}</p></li>''' for f in t["forderungen"])
+        neos_ids = {v["id"] for v in NEOS["vorbehalte"]} if NEOS else set()
+        note = lambda f: f'<a class="tag" style="margin:8px 0 0" href="parteien.html#neos">NEOS-Vorbehalt</a>' if f["id"] in neos_ids else ""
+        items = "".join(f'''<li class="demand" id="f-{t["nr"]}-{f["nr"]}"><span class="nr"><a href="#f-{t["nr"]}-{f["nr"]}" aria-label="Link zu Forderung {f["id"]}">{f["id"]}</a></span><div><p>{e(f["text"])}</p>{note(f)}</div></li>''' for f in t["forderungen"])
         intro = "".join(f"<p>{e(p)}</p>" for p in t["einleitung"])
         blocks += f'''<section class="theme-block" id="thema-{t["nr"]}" data-theme-block>
  <div class="theme-head"><span class="theme-num">{t["nr"]}</span><div><span class="eyebrow" style="margin:6px 0 0">Thema {t["nr"]} · {len(t["forderungen"])} Forderungen</span><h2>{e(t["titel"])}</h2></div></div>
@@ -283,7 +321,7 @@ def build_parteien():
  <h2>Die Zahlen im Überblick</h2>
  <div class="table-wrap"><table><thead><tr><th>Partei</th><th>Punkte</th><th>Übereinstimmung</th><th style="text-align:left">Anmerkung des Volksbegehrens</th></tr></thead><tbody>{rows}</tbody></table></div>
  <p class="muted small" style="margin-top:12px">Quelle: {e(pa["quelle"])}.</p>
- <div class="callout" id="detail"><h3>Die Detailtabelle zu allen 72 Forderungen fehlt noch</h3><p>Auf der alten Website gab es zu jeder Forderung die Antworten und Erläuterungen aller Parteien, außerdem eine Tabelle zum Herunterladen. Diese Seite ist derzeit nur im Internet Archive (Wayback Machine) erhalten und wird hier ergänzt, sobald sie gesichert ist. Ursprüngliche Adresse: <code style="word-break:break-all">{e(pa["detail_url_alt"])}</code></p></div>
+ {neos_block()}
 </div></section>
 
 <section class="band"><div class="wrap two-col">
@@ -306,6 +344,28 @@ def build_parteien():
 </div></section>'''
     page("parteien.html", "Parteien-Check", body, "Wie die Parlamentsparteien 2021 zu den 72 Forderungen des Antikorruptionsvolksbegehrens standen – plus Gallup-Umfrage.", "parteien.html")
 
+def neos_block():
+    pa = A["parteien"]
+    lost = f'''<div class="callout" id="detail"><h3>Die Antworten der anderen Parteien sind verloren</h3><p>Auf der alten Website standen die Stellungnahmen aller fünf Parteien als PDF, dazu eine Datei mit den Detailergebnissen. Das Internet Archive hat davon nur die Antwort der NEOS gesichert. Die Antworten von ÖVP, SPÖ, FPÖ und Grünen und die Detailtabelle wurden nie archiviert und sind nach heutigem Stand nicht wiederherstellbar. Wer sie noch hat, möge sich bitte melden. Ursprüngliche Seite: <a href="{e("https://web.archive.org/web/2023/" + pa["detail_url_alt"])}" rel="noopener">Parteienvergleich in der Wayback Machine</a>.</p></div>'''
+    if not NEOS:
+        return lost
+    intro = "".join(f"<p>{e(p)}</p>" for p in NEOS["einleitung"])
+    vb = ""
+    by_id = {f["id"]: f for t in THEMEN for f in t["forderungen"]}
+    for v in NEOS["vorbehalte"]:
+        f = by_id.get(v["id"])
+        vb += f'''<li class="demand" style="grid-template-columns:58px 1fr"><span class="nr"><a href="forderungen.html#f-{v["id"].replace(".", "-")}">{v["id"]}</a></span><div><p class="small muted" style="margin-bottom:.5em"><strong>Forderung:</strong> {e(f["text"]) if f else ""}</p><p><strong>NEOS:</strong> {e(v["stellungnahme"])}</p></div></li>'''
+    return f'''<div id="neos" style="margin-top:40px">
+ <span class="eyebrow">Einzige erhaltene Partei-Antwort</span>
+ <h2>Die Antwort der NEOS</h2>
+ <p class="muted">Eingelangt am {e(NEOS["eingelangt"])}. Die NEOS stimmten fast allen Forderungen zu und begründeten nur ihre Vorbehalte.</p>
+ <div class="two-col">
+  <div class="prose">{intro}<p><a class="btn btn-sm" href="assets/dokumente/{NEOS["pdf"]}">{icon("doc")}Antwort als PDF</a></p></div>
+  <div><h3 style="font-size:1.05rem">Vorbehalte zu {len(NEOS["vorbehalte"])} Forderungen</h3><ol class="demands" style="margin:0">{vb}</ol></div>
+ </div>
+</div>
+{lost}'''
+
 def linkify_forderung(text):
     def rep(m):
         ids = re.findall(r"(\d)\.(\d+)", m.group(0))
@@ -321,13 +381,21 @@ def events():
         ev.append({"datum": p["datum"], "art": "presse" if p["art"] == "presse" else "termin", "titel": p["titel"], "text": p["lead"] or p["kurz"][:200] + "…", "url": f'presse/{p["slug"]}.html'})
     for s in A["parlament"]["schritte"]:
         ev.append({"datum": s["datum"], "art": "parlament", "titel": s["titel"], "text": s["text"], "url": s.get("url")})
-    order = {"meilenstein": 0, "parlament": 1, "presse": 2, "termin": 3}
+    for w in WEB_ONLY:
+        ev.append({"datum": w["datum"], "art": "website", "titel": w["titel"], "text": w["kurz"][:200] + ("…" if len(w["kurz"]) > 200 else ""), "url": f'beitrag/{w["slug"]}.html'})
+    for t in TERMINE:
+        ort = f' · {t["ort"]}' if t.get("ort") else ""
+        zeit = f', {t["zeit"]} Uhr' if t.get("zeit") else ""
+        txt = (t["text"][:180] + "…") if len(t["text"]) > 180 else t["text"]
+        meta = " · ".join(x for x in [f'{t["zeit"]} Uhr' if t.get("zeit") else "", t.get("ort") or ""] if x)
+        ev.append({"datum": t["datum"], "art": "veranstaltung", "titel": t["titel"], "text": txt, "meta": meta, "url": None, "alt": t["url_alt"]})
+    order = {"meilenstein": 0, "parlament": 1, "presse": 2, "website": 3, "termin": 4, "veranstaltung": 5}
     ev.sort(key=lambda x: (x["datum"], order[x["art"]]))
     return ev
 
 def build_chronik():
     ev = events()
-    labels = {"presse": "Presse", "termin": "Termin", "parlament": "Parlament", "meilenstein": "Meilenstein"}
+    labels = {"presse": "Presse", "website": "Website", "veranstaltung": "Veranstaltung", "termin": "Presse-Termin", "parlament": "Parlament", "meilenstein": "Meilenstein"}
     counts = {k: sum(1 for x in ev if x["art"] == k) for k in labels}
     chips = f'<button class="chip" type="button" data-kind="all" aria-pressed="true">Alle <span class="n">{len(ev)}</span></button>' + "".join(
         f'<button class="chip" type="button" data-kind="{k}" aria-pressed="false">{v} <span class="n">{counts[k]}</span></button>' for k, v in labels.items())
@@ -340,8 +408,9 @@ def build_chronik():
         if x.get("url"):
             ext = x["url"].startswith("http")
             t = f'<a href="{e(x["url"])}"{" rel=noopener" if ext else ""}>{t}</a>'
-        items += f'''<li class="tl {x["art"]}" data-kind="{x["art"]}" data-year="{y}"><time datetime="{x["datum"]}">{datum(x["datum"], True)}</time><span class="dot" aria-hidden="true"></span><div class="tl-body"><span class="tag">{labels[x["art"]]}</span><h3>{t}</h3><p>{e(x["text"])}</p></div></li>'''
-    body = page_hero("Chronik", "Von der Einreichung bis zum Parlament", "Alle Presseaussendungen, Termine und parlamentarischen Schritte von Juni 2021 bis Februar 2023, in zeitlicher Reihenfolge. Die Pressetexte sind vollständig archiviert.") + f'''
+        alt = f' <a class="small muted" href="{e("https://web.archive.org/web/2023/" + x["alt"])}" rel="noopener">Originalseite im Archiv</a>' if x.get("alt") else ""
+        items += f'''<li class="tl {x["art"]}" data-kind="{x["art"]}" data-year="{y}"><time datetime="{x["datum"]}">{datum(x["datum"], True)}</time><span class="dot" aria-hidden="true"></span><div class="tl-body"><span class="tag">{labels[x["art"]]}</span><h3>{t}</h3>{f'<p class="small muted" style="margin-bottom:2px">{icon("calendar")} {e(x["meta"])}</p>' if x.get("meta") else ""}<p>{e(x["text"])}{alt}</p></div></li>'''
+    body = page_hero("Chronik", "Von der Einreichung bis zum Parlament", f"Alle Presseaussendungen, Website-Beiträge, {counts['veranstaltung']} Veranstaltungen und die parlamentarischen Schritte von Juni 2021 bis April 2023, in zeitlicher Reihenfolge. Die Texte sind vollständig archiviert.") + f'''
 <div class="toolbar"><div class="wrap"><div class="chips" role="toolbar" aria-label="Filter">{chips}</div></div></div>
 <section class="band-tight"><div class="wrap"><ol class="timeline" style="margin-top:12px">{items}</ol></div></section>'''
     page("chronik.html", "Chronik", body, "Chronik des Antikorruptionsvolksbegehrens 2021–2023: alle Presseaussendungen, Termine und parlamentarischen Schritte.", "chronik.html")
@@ -372,18 +441,81 @@ def build_presse():
 </article></div></section>'''
         page(f'presse/{p["slug"]}.html', p["titel"], body, p["lead"] or p["kurz"][:160], "chronik.html")
 
+def build_beitraege():
+    items = sorted(WEB_ONLY, key=lambda w: w["datum"])
+    for i, w in enumerate(items):
+        prev = items[i-1] if i > 0 else None
+        nxt = items[i+1] if i < len(items)-1 else None
+        body_html = w["html"].replace('href="@doc/', 'href="../assets/dokumente/')
+        pager = '<nav class="pager" aria-label="Weitere Website-Beiträge">'
+        if prev: pager += f'<a href="{prev["slug"]}.html"><small>← Vorheriger Beitrag</small>{e(prev["titel"])}</a>'
+        if nxt: pager += f'<a class="next" href="{nxt["slug"]}.html"><small>Nächster Beitrag →</small>{e(nxt["titel"])}</a>'
+        pager += "</nav>"
+        body = f'''<section class="band-tight band-alt"><div class="wrap"><a class="arrow-link" href="../chronik.html">{icon("arrow-left")} Zur Chronik</a></div></section>
+<section class="band" style="padding-top:40px"><div class="wrap"><article class="article">
+ <div class="article-meta"><span>{icon("calendar")} {datum(w["datum"])}</span><span>Beitrag auf antikorruptionsbegehren.at</span><span>{w["woerter"]} Wörter</span></div>
+ <h1>{e(w["titel"])}</h1>
+ <div class="prose">{body_html}</div>
+ <div class="source-box"><p><strong>Quelle:</strong> Beitrag auf der Website des Rechtsstaat &amp; Anti-Korruptionsvolksbegehrens, {datum(w["datum"])}, gesichert über das Internet Archive: <a href="{e("https://web.archive.org/web/2023/" + w["url_alt"])}" rel="noopener">Originalseite in der Wayback Machine</a>. Bilder wurden nicht übernommen; Links zur alten Website führen ins Archiv.</p></div>
+ {pager}
+</article></div></section>'''
+        page(f'beitrag/{w["slug"]}.html', w["titel"], body, w["kurz"][:160], "chronik.html")
+
+# ---------------------------------------------------------------- Dokumente & Videos
+def build_material():
+    docs = "".join(f'''<article class="card"><div class="card-body">
+ <span class="meta">{icon("doc")}{e(d)}</span>
+ <h3><a href="assets/dokumente/{f}">{e(t)}</a></h3>
+ <p class="muted small" style="margin:0">{e(desc)}</p>
+ <div class="card-foot"><span class="meta">PDF · {(SRC / "assets/dokumente" / f).stat().st_size // 1024} KB</span>{icon("arrow-down")}</div>
+</div></article>''' for f, t, d, desc in DOKUMENTE)
+    vids = "".join(f'''<article class="video"><div class="video-frame" data-yt="{v["id"]}"><button type="button" aria-label="Video abspielen: {e(v["titel"])}"><span><span class="play">{icon("play")}</span><small>Beim Abspielen wird eine Verbindung zu YouTube hergestellt.</small></span></button></div><div class="card-body"><h3>{e(v["titel"])}</h3><a class="meta" href="https://www.youtube.com/watch?v={v["id"]}" rel="noopener">{icon("external")}Auf YouTube ansehen</a></div></article>''' for v in A["videos"])
+    k = A["kanaele"]
+    body = page_hero("Dokumente &amp; Videos", "Originaldokumente zum Nachlesen", "Die PDFs, die das Volksbegehren veröffentlicht hat, gesichert aus dem Internet Archive, dazu die Parlamentsdokumente und die Videos.") + f'''
+<section class="band"><div class="wrap">
+ <div class="section-head"><div><h2>Dokumente des Volksbegehrens</h2><p>Unverändert, wie sie auf antikorruptionsbegehren.at zum Download standen.</p></div></div>
+ <div class="cards">{docs}</div>
+ <div class="two-col" style="margin-top:40px">
+  <div><h3>Parlament</h3><ul class="checklist">
+   <li>{icon("parliament")}<span><a href="https://www.parlament.gv.at/dokument/XXVII/I/1626/fname_1457185.pdf" rel="noopener">1626 d.B.: Volksbegehren samt Ergebnis</a> (PDF)</span></li>
+   <li>{icon("parliament")}<span><a href="https://www.parlament.gv.at/dokument/XXVII/I/1910/fname_1513940.pdf" rel="noopener">1910 d.B.: Bericht des Justizausschusses</a> (PDF)</span></li>
+   <li>{icon("parliament")}<span><a href="https://www.parlament.gv.at/dokument/XXVII/I/1910/imfname_1513941.pdf" rel="noopener">Anlage 1: Stellungnahme des Bevollmächtigten</a> (PDF)</span></li>
+  </ul></div>
+  <div><h3>Umfrage</h3><ul class="checklist">
+   <li>{icon("pie")}<span><a href="https://web.archive.org/web/20210727112530/https://antikorruptionsbegehren.at/wp-content/uploads/2021/07/Umfrage_Volksbegehren_Juli-2021.pdf" rel="noopener">Gallup-Umfrage „Rechtsstaat &amp; Anti-Korruptionsvolksbegehren“, Juli 2021</a> (PDF in der Wayback Machine; Rechte beim Österreichischen Gallup Institut)</span></li>
+  </ul></div>
+ </div>
+</div></section>
+<section class="band band-alt" id="videos"><div class="wrap">
+ <div class="section-head"><div><h2>Videos</h2><p>Noch auf dem YouTube-Kanal des Volksbegehrens online. Jedes Video lädt erst nach einem Klick.</p></div></div>
+ <div class="cards">{vids}</div>
+ <p class="muted small" style="margin-top:28px">Weitere Kanäle des Volksbegehrens (Stand 2023): <a href="{k["youtube"]}" rel="noopener">YouTube</a> · <a href="{k["twitter"]}" rel="noopener">X/Twitter @antikorruption1</a> · <a href="{k["instagram"]}" rel="noopener">Instagram</a>.</p>
+</div></section>'''
+    page("material.html", "Dokumente & Videos", body, "Originaldokumente (PDF) und Videos des Rechtsstaat & Anti-Korruptionsvolksbegehrens.", "material.html")
+    # alte Adresse weiterleiten
+    (OUT / "videos.html").write_text('<!doctype html><html lang="de"><meta charset="utf-8"><title>Weiterleitung</title><meta http-equiv="refresh" content="0; url=material.html#videos"><link rel="canonical" href="material.html#videos"><p><a href="material.html#videos">Zu den Videos</a></p></html>\n', encoding="utf-8")
+
+def vollname(x):
+    pre, _, suf = x["titel"].partition(", ")
+    return f'{pre} {x["name"]}' + (f", {suf}" if suf else "")
+
 # ---------------------------------------------------------------- Menschen
 def build_menschen():
     pr = A["proponenten"]
     def ini(n):
         parts = n.split()
         return (parts[0][0] + parts[-1][0]).upper()
-    cards = "".join(f'''<article class="person"><blockquote>{e(x["zitat"])}</blockquote><div class="who"><span class="avatar" aria-hidden="true">{ini(x["name"])}</span><div><b>{e(x["titel"])} {e(x["name"])}</b><span>{e(x["funktion"])}</span></div></div></article>''' for x in pr["personen"])
+    cards = "".join(f'''<article class="person"><blockquote>{e(x["zitat"])}</blockquote><div class="who"><span class="avatar" aria-hidden="true">{ini(x["name"])}</span><div><b>{e(vollname(x))}</b><span>{e(x["funktion"])}</span></div></div></article>''' for x in pr["personen"])
     org = "".join(f"<li>{e(o)}</li>" for o in A["allianz"]["organisationen"])
     body = page_hero("Menschen", "Wer hinter dem Volksbegehren stand", "Zwölf Proponentinnen und Proponenten, viele mit jahrzehntelanger Erfahrung in Justiz, Rechnungshof, Politik, Wissenschaft und Medien, ohne eine Partei oder große Organisation im Rücken.") + f'''
 <section class="band"><div class="wrap">
- <div class="cards">{cards}</div>
- <p class="muted small" style="margin-top:24px">{e(pr["bevollmaechtigte"])}. Zitate von der Startseite der ursprünglichen Website (Stand April 2022).</p>
+ <div class="quote-grid">{cards}</div>
+ <p class="muted small" style="margin-top:8px">{e(pr["bevollmaechtigte"])}. Zitate von der Startseite der ursprünglichen Website (Stand April 2022).</p>
+</div></section>
+<section class="band band-soft" id="unterstuetzer"><div class="wrap">
+ <div class="section-head"><div><span class="eyebrow">Unterstützer:innen</span><h2>{len(UNTERST)} bekannte Stimmen für das Volksbegehren</h2><p>Auszug, wie ihn die Website zuletzt (2023) zeigte, in alphabetischer Reihenfolge.</p></div></div>
+ <div class="quote-grid">{"".join(f'<article class="person"><blockquote>{e(u["zitat"])}</blockquote><div class="who"><span class="avatar" aria-hidden="true">{ini(u["name"])}</span><div><b>{e(u["name"])}</b><span>{e(u["funktion"])}</span></div></div></article>' for u in sorted(UNTERST, key=lambda u: u["name"].split()[-1]))}</div>
+ <p class="muted small" style="margin-top:24px">Quelle: Seite „Unterstützer/innen“ auf antikorruptionsbegehren.at, gesichert über das Internet Archive. Die Porträtfotos wurden nicht übernommen.</p>
 </div></section>
 <section class="band band-alt"><div class="wrap two-col">
  <div><span class="eyebrow">Dezember 2021</span><h2>Breite Allianz gegen Machtmissbrauch</h2><p>Zum Welt-Antikorruptionstag am 9. Dezember 2021 haben sich zwölf zivilgesellschaftliche Organisationen dem Volksbegehren angeschlossen und eine gemeinsame Erklärung unterzeichnet: „Es ist genug – so wollen wir nicht sein!“</p><a class="btn" href="presse/{next(p["slug"] for p in PRESS if p["id"]=="OTS_20211207_OTS0144")}.html">Zur Erklärung {icon("arrow-right")}</a></div>
@@ -467,12 +599,12 @@ def build_ueber():
   <p>Wer an Inhalten Rechte hat und eine Änderung oder Entfernung wünscht, möge sich bitte über das <a href="{REPO_URL}" rel="noopener">GitHub-Projekt</a> melden. Das wird umgehend umgesetzt.</p>
   <h2 id="fehlt">Was noch fehlt</h2>
   <ul>
-   <li>Die <strong>Detailauswertung des Parteien-Checks</strong> mit den Stellungnahmen jeder Partei zu jeder Forderung, samt Tabelle (Excel/PDF)</li>
-   <li>Das PDF der <strong>Gallup-Umfrage</strong></li>
-   <li>Unterseiten der alten Website: Unterstützer:innen, Termine, Blogbeiträge, die nicht als Presseaussendung erschienen sind</li>
-   <li>Interviews und Medienberichte</li>
+   <li>Die <strong>Antworten von ÖVP, SPÖ, FPÖ und Grünen</strong> zum Parteien-Check und die <strong>Detailtabelle</strong> dazu. Sie wurden nie vom Internet Archive gesichert; erhalten ist nur die Antwort der NEOS.</li>
+   <li>Die <strong>Fotos</strong> der Website (Porträts, Veranstaltungen) wurden bewusst nicht übernommen, weil die Bildrechte bei den Fotograf:innen liegen.</li>
+   <li><strong>Interviews und Medienberichte</strong> über das Volksbegehren</li>
   </ul>
-  <p>Diese Inhalte sind teils im Internet Archive (Wayback Machine) erhalten und sollen nach und nach ergänzt werden. Hinweise und Material sind willkommen.</p>
+  <p>Wer noch Material hat, etwa die fehlenden Partei-Antworten, kann es gern über das GitHub-Projekt beisteuern.</p>
+  <div class="callout blue"><p><strong>19. April 2023, letzter Beitrag der alten Website:</strong> „Wir bitten Sie zu beachten, dass aufgrund der formellen Beendigung des Rechtsstaat &amp; Anti-Korruptionsvolksbegehrens unsere Website mit Ende April 2023 geschlossen wird.“</p></div>
  </div>
  <div id="quellen">
   <h2>Quellen</h2>
@@ -480,12 +612,12 @@ def build_ueber():
    <li>{icon("doc")}<span><strong>Volltext &amp; 72 Forderungen:</strong> <a href="https://www.parlament.gv.at/gegenstand/XXVII/I/1626" rel="noopener">1626 d.B., Parlament Österreich</a></span></li>
    <li>{icon("doc")}<span><strong>Ausschussbericht &amp; Bilanz:</strong> <a href="https://www.parlament.gv.at/gegenstand/XXVII/I/1910" rel="noopener">1910 d.B., Parlament Österreich</a></span></li>
    <li>{icon("megaphone")}<span><strong>{len(P)} Presseaussendungen:</strong> <a href="https://www.ots.at/pressemappe/34871/antikorruptionsbegehren" rel="noopener">Pressemappe „Antikorruptionsbegehren“ bei APA-OTS</a></span></li>
-   <li>{icon("archive")}<span><strong>Startseite der Website (April 2022):</strong> <a href="https://arquivo.pt/wayback/20220430232817/https://antikorruptionsbegehren.at/" rel="noopener">Arquivo.pt</a></span></li>
+   <li>{icon("archive")}<span><strong>Website antikorruptionsbegehren.at:</strong> {len(WEB)} Beiträge, {len(TERMINE)} Termine, {len(UNTERST)} Unterstützer:innen-Zitate und {len(DOKUMENTE)} PDFs, gesichert aus dem <a href="https://web.archive.org/web/2023/https://antikorruptionsbegehren.at/" rel="noopener">Internet Archive</a> (Stände 2021–2023); Startseite April 2022 zusätzlich über <a href="https://arquivo.pt/wayback/20220430232817/https://antikorruptionsbegehren.at/" rel="noopener">Arquivo.pt</a></span></li>
    <li>{icon("pie")}<span><strong>Parteien-Infografik:</strong> Bildmaterial zur OTS-Aussendung vom 27. Juli 2021</span></li>
    <li>{icon("video")}<span><strong>Videos:</strong> <a href="{A["kanaele"]["youtube"]}" rel="noopener">YouTube-Kanal des Volksbegehrens</a></span></li>
   </ul>
   <div class="callout blue" style="margin-top:28px"><h3>Datenschutz</h3><p>Diese Website setzt keine Cookies, verwendet kein Tracking und lädt Schriften von hier. YouTube-Videos werden erst geladen, wenn du sie anklickst. Gehostet wird sie bei GitHub Pages; GitHub verarbeitet dabei technisch notwendige Verbindungsdaten.</p></div>
-  <p class="muted small" style="margin-top:20px">Die Rohdaten (Forderungen, Presse, Ergebnis) liegen als JSON im <a href="{REPO_URL}" rel="noopener">Repository</a> und können frei weiterverwendet werden.</p>
+  <p class="muted small" style="margin-top:20px">Die Rohdaten (Forderungen, Presse, Termine, Unterstützer:innen, Ergebnis) liegen als JSON im <a href="{REPO_URL}" rel="noopener">Repository</a> und können frei weiterverwendet werden.</p>
  </div>
 </div></section>'''
     page("ueber.html", "Über dieses Archiv", body, "Über dieses inoffizielle Archiv des Antikorruptionsvolksbegehrens: Quellen, Rechte, was noch fehlt.", "ueber.html")
@@ -502,7 +634,8 @@ def main():
     shutil.copytree(SRC / "assets", OUT / "assets", dirs_exist_ok=True)
     (OUT / ".nojekyll").write_text("")
     build_index(); build_forderungen(); build_parteien(); build_chronik(); build_presse()
-    build_menschen(); build_ergebnis(); build_videos(); build_ueber(); build_404()
+    build_beitraege(); build_material()
+    build_menschen(); build_ergebnis(); build_ueber(); build_404()
     n = len(list(OUT.rglob("*.html")))
     print(f"{n} Seiten nach {OUT} geschrieben")
 
