@@ -1,0 +1,602 @@
+{
+ "3023957592": {
+  "b": {
+   "error": [],
+   "meta": {
+    "endpoint": "emittentNew",
+    "emittentId": "34871",
+    "query": "",
+    "maxCountPerPage": 15,
+    "page": 1,
+    "totalPages": 1,
+    "count": 1,
+    "totalCount": 1,
+    "fromCache": true
+   },
+   "result": [
+    {
+     "id": "fe1408e1-f537-468a-950f-6307aca92263",
+     "name": "Antikorruptionsbegehren",
+     "presskitId": "34871",
+     "status": "APPROVED",
+     "logo": {
+      "id": "a143e822-60c8-4d47-96b6-5dcfc4eb7139",
+      "logoId": "12997",
+      "filename": null,
+      "format": "GIF",
+      "logoUrls": {
+       "SM_W": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.sm_w",
+       "MD_H": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.md_h",
+       "XXS_W": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xxs_w",
+       "XL_W": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xl_w",
+       "SM_H": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.sm_h",
+       "XXS_Q": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xxs_q",
+       "ORIGINAL": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.original",
+       "XL_Q": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xl_q",
+       "LG_W": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.lg_w",
+       "XS_Q": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xs_q",
+       "MD_W": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.md_w",
+       "MD_Q": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.md_q",
+       "XL_H": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xl_h",
+       "LG_H": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.lg_h",
+       "XXS_H": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xxs_h",
+       "SM_Q": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.sm_q",
+       "XS_W": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xs_w",
+       "LG_Q": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.lg_q",
+       "XS_H": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xs_h"
+      }
+     },
+     "logoLinkUrl": null,
+     "industry": "20000575",
+     "companyInformation": {
+      "contacts": null,
+      "socialMedia": [],
+      "additionalLinks": [],
+      "info": "",
+      "empty": true
+     },
+     "contactPersons": [],
+     "valid": true,
+     "slug": "antikorruptionsbegehren"
+    }
+   ]
+  },
+  "h": {},
+  "s": 200,
+  "st": "OK",
+  "u": "https://core2023.ots.at/api/v1/emittentNew?emittentId=34871",
+  "rt": "json"
+ },
+ "3543967036": {
+  "b": {
+   "error": [],
+   "meta": {
+    "endpoint": "pressrelease",
+    "schluessel": "OTS_20210727_OTS0075",
+    "fromCache": true
+   },
+   "result": {
+    "titleSlug": "antikorruptionsbegehren-breite-unterstuetzung-fuer-forderungen",
+    "emittentSlug": "antikorruptionsbegehren",
+    "keywords": [
+     "Innenpolitik",
+     "Fotogalerie",
+     "Justiz",
+     "Volksbegehren",
+     "Rechtsstaat",
+     "Politik",
+     "Regierungspolitik",
+     "Justiz, Kriminalität"
+    ],
+    "type": "TEXT",
+    "quote": [
+     {
+      "content": "Wieder einmal zeigt sich, dass die ÖVP aktuell den größten Nachholbedarf hat, was den Umgang mit dem Rechtsstaat und dem Thema Antikorruption betrifft. In Interviews wird so getan, als würde man die Forderungen des Rechtsstaat &amp; Anti-Korruptionsvolksbegehrens unterstützen, aber sobald es konkret wird, ist davon wenig zu merken",
+      "contenthtml": "Wieder einmal zeigt sich, dass die ÖVP aktuell den größten Nachholbedarf hat, was den Umgang mit dem Rechtsstaat und dem Thema Antikorruption betrifft. In Interviews wird so getan, als würde man die Forderungen des Rechtsstaat &amp; Anti-Korruptionsvolksbegehrens unterstützen, aber sobald es konkret wird, ist davon wenig zu merken",
+      "author": "Em. o. Univ.-Prof. DDr. Heinz Mayer"
+     },
+     {
+      "content": "Nach dieser Erhebung müsste es bereits heute für 31 unserer 72 Forderungen eine parlamentarische Mehrheit geben. Wir hoffen, dass es nach der Sommerpause entsprechende Anträge im Nationalrat geben wird. Dann können sich die Bürgerinnen und Bürger ein konkretes Bild davon machen, wer tatsächlich für eine saubere und transparente Politik steht und wer nur so tut als ob.",
+      "contenthtml": "Nach dieser Erhebung müsste es bereits heute für 31 unserer 72 Forderungen eine parlamentarische Mehrheit geben. Wir hoffen, dass es nach der Sommerpause entsprechende Anträge im Nationalrat geben wird. Dann können sich die Bürgerinnen und Bürger ein konkretes Bild davon machen, wer tatsächlich für eine saubere und transparente Politik steht und wer nur so tut als ob.",
+      "author": "Em. o. Univ.-Prof. DDr. Heinz Mayer"
+     }
+    ],
+    "customerCode": "SKI",
+    "apafsGalleryUrl": "https://www.apa-fotoservice.at/galerie/25968",
+    "articlePrefix": "Wien (OTS) -",
+    "logopath": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.sm_h",
+    "htmlMeta": {
+     "title": "Antikorruptionsbegehren: Breite Unterstützung für Forderungen",
+     "name": {
+      "description": "",
+      "keywords": "Innenpolitik, Fotogalerie, Justiz, Volksbegehren, Rechtsstaat, APA, OTS, APA-OTS",
+      "apple-itunes-app": "app-id=360706674",
+      "twitter:card": "summary",
+      "twitter:image": "https://core2023.ots.at/api/v1/file/2021/07/27/OBS/OBS_20210727_OBS0025_1627380578_large.jpg",
+      "twitter:site": "@apaots",
+      "twitter:url": "https://www.ots.at/presseaussendung/OTS_20210727_OTS0075/antikorruptionsbegehren-breite-unterstuetzung-fuer-forderungen",
+      "twitter:title": "Antikorruptionsbegehren: Breite Unterstützung für Forderungen",
+      "twitter:description": "Rund 80 % der Bevölkerung sind Anliegen „sehr“ oder „eher wichtig“. 31 der 72 Forderungen haben laut Angaben der Parteien eine Mehrheit im Nationalrat – Mayer fordert „Lackmustest“."
+     },
+     "canonicalLink": "https://www.ots.at/presseaussendung/OTS_20210727_OTS0075/antikorruptionsbegehren-breite-unterstuetzung-fuer-forderungen",
+     "property": {
+      "fb:admins": "100000800184779",
+      "fb:pages": [
+       "175957635776999",
+       "113528797561"
+      ],
+      "og:site_name": "OTS.at",
+      "og:title": "Antikorruptionsbegehren: Breite Unterstützung für Forderungen",
+      "og:description": "Rund 80 % der Bevölkerung sind Anliegen „sehr“ oder „eher wichtig“. 31 der 72 Forderungen haben laut Angaben der Parteien eine Mehrheit im Nationalrat – Mayer fordert „Lackmustest“.",
+      "og:url": "https://www.ots.at/presseaussendung/OTS_20210727_OTS0075/antikorruptionsbegehren-breite-unterstuetzung-fuer-forderungen",
+      "og:type": "article",
+      "og:image": "https://core2023.ots.at/api/v1/file/2021/07/27/OBS/OBS_20210727_OBS0025_1627380578_large.jpg",
+      "og:image:type": "image/jpeg"
+     }
+    },
+    "key": "OTS_20210727_OTS0075",
+    "title": {
+     "content": "Antikorruptionsbegehren: Breite Unterstützung für Forderungen",
+     "contenthtml": "Antikorruptionsbegehren: Breite Unterstützung für Forderungen"
+    },
+    "article": [
+     {
+      "type": "text",
+      "content": "Utl.: Rund 80 % der Bevölkerung sind Anliegen „sehr“ oder „eher\n      wichtig“. 31 der 72 Forderungen haben laut Angaben der\n      Parteien eine Mehrheit im Nationalrat – Mayer fordert\n      „Lackmustest“. =",
+      "contenthtml": "Utl.: Rund 80 % der Bevölkerung sind Anliegen „sehr“ oder „eher<br /> wichtig“. 31 der 72 Forderungen haben laut Angaben der<br /> Parteien eine Mehrheit im Nationalrat – Mayer fordert<br /> „Lackmustest“. ="
+     },
+     {
+      "type": "text",
+      "content": "Wien (OTS) - Wie sehen die Österreicherinnen und Österreicher das\nRechtsstaat & Anti-Korruptionsvolksbegehren? Wie stehen die Parteien\ndazu? Und welche seiner Anliegen würden bereits jetzt über eine\nMehrheit im Nationalrat verfügen? Diese Fragen beantworten zwei\naktuelle Erhebungen, die heute im Rahmen eines Pressegesprächs\nvorgestellt wurden.",
+      "contenthtml": "Wien (OTS) - Wie sehen die Österreicherinnen und Österreicher das<br /> Rechtsstaat & Anti-Korruptionsvolksbegehren? Wie stehen die Parteien<br /> dazu? Und welche seiner Anliegen würden bereits jetzt über eine<br /> Mehrheit im Nationalrat verfügen? Diese Fragen beantworten zwei<br /> aktuelle Erhebungen, die heute im Rahmen eines Pressegesprächs<br /> vorgestellt wurden."
+     },
+     {
+      "type": "text",
+      "content": "Das Österreichische Gallup Institut hat von 6. bis 12. Juli 2021\neine repräsentative Umfrage unter 1.000 Österreicher/innen ab 16\nJahren durchgeführt, in deren Rahmen die Einstellung der Bevölkerung\nzum Rechtsstaat & Anti-Korruptionsvolksbegehren erhoben wurde. Die\nErgebnisse wurden dem Volksbegehren unentgeltlich zur Verfügung\ngestellt und von der Leiterin des Österreichischen Gallup Instituts,\nDr.in Mag.ª Andrea Fronaschütz, präsentiert.",
+      "contenthtml": "Das Österreichische Gallup Institut hat von 6. bis 12. Juli 2021<br /> eine repräsentative Umfrage unter 1.000 Österreicher/innen ab 16<br /> Jahren durchgeführt, in deren Rahmen die Einstellung der Bevölkerung<br /> zum Rechtsstaat & Anti-Korruptionsvolksbegehren erhoben wurde. Die<br /> Ergebnisse wurden dem Volksbegehren unentgeltlich zur Verfügung<br /> gestellt und von der Leiterin des Österreichischen Gallup Instituts,<br /> Dr.in Mag.ª Andrea Fronaschütz, präsentiert."
+     },
+     {
+      "type": "text",
+      "content": "44 % haben schon davon gehört, 21 % wollen es „auf jeden Fall“\nunterschreiben",
+      "contenthtml": "44 % haben schon davon gehört, 21 % wollen es „auf jeden Fall“<br /> unterschreiben"
+     },
+     {
+      "type": "text",
+      "content": "In der Gallup-Umfrage gaben 44 % der Befragten an, bereits vom\nRechtsstaat & Anti-Korruptionsvolksbegehren gehört zu haben. Laut\nFronaschütz ist das „ein sehr guter Wert“ für eine Initiative, die\nzum Erhebungszeitraum noch keine vier Wochen alt war. Allerdings sei\nhier ein Generationenunterschied beobachtbar: Während bereits 56 %\nder Befragten über 50 Jahre vom Antikorruptionsbegehren gehört haben,\nist das nur bei 28 % der bis zu 30-Jährigen der Fall. Ebenfalls 44 %\nder Befragten, die vom Antikorruptionsbegehren bereits gehört haben,\nfühlten sich bereits „sehr gut“ oder „eher gut“ über die Anliegen des\nVolksbegehrens informiert.",
+      "contenthtml": "In der Gallup-Umfrage gaben 44 % der Befragten an, bereits vom<br /> Rechtsstaat & Anti-Korruptionsvolksbegehren gehört zu haben. Laut<br /> Fronaschütz ist das „ein sehr guter Wert“ für eine Initiative, die<br /> zum Erhebungszeitraum noch keine vier Wochen alt war. Allerdings sei<br /> hier ein Generationenunterschied beobachtbar: Während bereits 56 %<br /> der Befragten über 50 Jahre vom Antikorruptionsbegehren gehört haben,<br /> ist das nur bei 28 % der bis zu 30-Jährigen der Fall. Ebenfalls 44 %<br /> der Befragten, die vom Antikorruptionsbegehren bereits gehört haben,<br /> fühlten sich bereits „sehr gut“ oder „eher gut“ über die Anliegen des<br /> Volksbegehrens informiert."
+     },
+     {
+      "type": "text",
+      "content": "Geteilter Meinung sind die Österreicherinnen und Österreicher, ob\ndas Volksbegehren etwas „zur Bekämpfung von Korruption und\nVerbesserung der politischen Kultur in Österreich“ beitragen kann.\nWährend 44 % der Befragten angaben, dass das Volksbegehren „auf jeden\nFall“ oder „eher“ schon etwas dazu beitragen kann, glauben dies 43 %\n„eher“ oder „ganz sicher nicht“. Große Unterschiede sind in diesem\nPunkt bei den Sympathisantinnen und Sympathisanten der\nKoalitionsparteien zu verzeichnen: 64 % der Grün-Sympathisanten sind\nvon der möglichen Wirksamkeit des Rechtsstaat &\nAnti-Korruptionsvolksbegehrens überzeugt, während dies nur bei 34 %\nder ÖVP-Sympathisanten der Fall ist.",
+      "contenthtml": "Geteilter Meinung sind die Österreicherinnen und Österreicher, ob<br /> das Volksbegehren etwas „zur Bekämpfung von Korruption und<br /> Verbesserung der politischen Kultur in Österreich“ beitragen kann.<br /> Während 44 % der Befragten angaben, dass das Volksbegehren „auf jeden<br /> Fall“ oder „eher“ schon etwas dazu beitragen kann, glauben dies 43 %<br /> „eher“ oder „ganz sicher nicht“. Große Unterschiede sind in diesem<br /> Punkt bei den Sympathisantinnen und Sympathisanten der<br /> Koalitionsparteien zu verzeichnen: 64 % der Grün-Sympathisanten sind<br /> von der möglichen Wirksamkeit des Rechtsstaat &<br /> Anti-Korruptionsvolksbegehrens überzeugt, während dies nur bei 34 %<br /> der ÖVP-Sympathisanten der Fall ist."
+     },
+     {
+      "type": "text",
+      "content": "Hohe Zustimmung bei Anliegen",
+      "contenthtml": "Hohe Zustimmung bei Anliegen"
+     },
+     {
+      "type": "text",
+      "content": "Generell hoch ist die Zustimmung, was die Anliegen des\nVolksbegehrens betrifft. Die „Stärkung der Unabhängigkeit der Justiz“\nist 53 % der Befragten „sehr wichtig“ und weiteren 28 % „eher\nwichtig“. Für jeweils 50 % der Befragten „sehr wichtig“ sind eine\n„moderne, umfassende Antikorruptions- und Transparenzgesetzgebung“\n(eher wichtig: 31 %) sowie „Mehr Anstand und Integrität in der\nPolitik“ (eher wichtig: 30 %). „Pressefreiheit, Medienförderung und\nBekämpfung der Inseratenkorruption“ sind 48 % der befragten\nÖsterreicher/innen „sehr wichtig“ (eher wichtig: 31 %), 46 % die\n„Stärkung des Rechtsstaats“ (eher wichtig: 34 %).",
+      "contenthtml": "Generell hoch ist die Zustimmung, was die Anliegen des<br /> Volksbegehrens betrifft. Die „Stärkung der Unabhängigkeit der Justiz“<br /> ist 53 % der Befragten „sehr wichtig“ und weiteren 28 % „eher<br /> wichtig“. Für jeweils 50 % der Befragten „sehr wichtig“ sind eine<br /> „moderne, umfassende Antikorruptions- und Transparenzgesetzgebung“<br /> (eher wichtig: 31 %) sowie „Mehr Anstand und Integrität in der<br /> Politik“ (eher wichtig: 30 %). „Pressefreiheit, Medienförderung und<br /> Bekämpfung der Inseratenkorruption“ sind 48 % der befragten<br /> Österreicher/innen „sehr wichtig“ (eher wichtig: 31 %), 46 % die<br /> „Stärkung des Rechtsstaats“ (eher wichtig: 34 %)."
+     },
+     {
+      "type": "text",
+      "content": "Immerhin 21 % der Befragten gaben an, das Rechtsstaat &\nAnti-Korruptionsvolksbegehren „auf jeden Fall“ unterschreiben zu\nwollen – ein Wert, der laut Fronaschütz aber „mit Vorsicht zu\ngenießen“ ist, da er mehr über das Potenzial als über die tatsächlich\nzu erwartenden Unterschriften aussage. Auch hier ist ein deutlicher\nAltersunterschied zu verzeichnen: Während 28 % der Befragten über 50\nJahre das Volksbegehren „auf jeden Fall“ unterschreiben möchten,\ngaben dies nur 11 % der bis zu 30-Jährigen an. Die höchste\nUnterstützungsbereitschaft zeigten Sympathisantinnen und\nSympathisanten der FPÖ (32 %), gefolgt von jenen der SPÖ (28 %) und\nder Grünen (24 %). Am niedrigsten ist die Unterstützungsbereitschaft\nbei ÖVP-Sympathisanten, von denen lediglich 10 % angaben, das\nVolksbegehren „auf jeden Fall“ unterschreiben zu wollen.",
+      "contenthtml": "Immerhin 21 % der Befragten gaben an, das Rechtsstaat &<br /> Anti-Korruptionsvolksbegehren „auf jeden Fall“ unterschreiben zu<br /> wollen – ein Wert, der laut Fronaschütz aber „mit Vorsicht zu<br /> genießen“ ist, da er mehr über das Potenzial als über die tatsächlich<br /> zu erwartenden Unterschriften aussage. Auch hier ist ein deutlicher<br /> Altersunterschied zu verzeichnen: Während 28 % der Befragten über 50<br /> Jahre das Volksbegehren „auf jeden Fall“ unterschreiben möchten,<br /> gaben dies nur 11 % der bis zu 30-Jährigen an. Die höchste<br /> Unterstützungsbereitschaft zeigten Sympathisantinnen und<br /> Sympathisanten der FPÖ (32 %), gefolgt von jenen der SPÖ (28 %) und<br /> der Grünen (24 %). Am niedrigsten ist die Unterstützungsbereitschaft<br /> bei ÖVP-Sympathisanten, von denen lediglich 10 % angaben, das<br /> Volksbegehren „auf jeden Fall“ unterschreiben zu wollen."
+     },
+     {
+      "type": "text",
+      "content": "Parteienvergleich: Wie stehen die Parlamentsparteien zum\nVolksbegehren?",
+      "contenthtml": "Parteienvergleich: Wie stehen die Parlamentsparteien zum<br /> Volksbegehren?"
+     },
+     {
+      "type": "text",
+      "content": "Ebenfalls aktuell ist eine eigene Erhebung des Volksbegehrens\nunter den im Nationalrat vertretenen Parteien, die im Rahmen der\nheutigen Pressekonferenz von Em. o. Univ.-Prof. DDr. Heinz Mayer,\neinem der Proponenten des Volksbegehrens, vorgestellt wurde.",
+      "contenthtml": "Ebenfalls aktuell ist eine eigene Erhebung des Volksbegehrens<br /> unter den im Nationalrat vertretenen Parteien, die im Rahmen der<br /> heutigen Pressekonferenz von Em. o. Univ.-Prof. DDr. Heinz Mayer,<br /> einem der Proponenten des Volksbegehrens, vorgestellt wurde."
+     },
+     {
+      "type": "text",
+      "content": "Nachdem alle Parlamentsparteien eine prinzipielle Zustimmung zu\nden Anliegen des Rechtsstaat & Anti-Korruptionsvolksbegehrens\nsignalisiert haben, wollten es dessen Proponentinnen und Proponenten\ngenau wissen: Bereits am 18. Juni dieses Jahres wurden die\nParlamentsfraktionen daher aufgefordert, zu den 72 Forderungen\nStellung zu beziehen. Die Parteien sollten dabei kurz und klar\ndarlegen, ob sie den einzelnen Forderungen grundsätzlich zustimmend\noder ablehnend gegenüberstehen.",
+      "contenthtml": "Nachdem alle Parlamentsparteien eine prinzipielle Zustimmung zu<br /> den Anliegen des Rechtsstaat & Anti-Korruptionsvolksbegehrens<br /> signalisiert haben, wollten es dessen Proponentinnen und Proponenten<br /> genau wissen: Bereits am 18. Juni dieses Jahres wurden die<br /> Parlamentsfraktionen daher aufgefordert, zu den 72 Forderungen<br /> Stellung zu beziehen. Die Parteien sollten dabei kurz und klar<br /> darlegen, ob sie den einzelnen Forderungen grundsätzlich zustimmend<br /> oder ablehnend gegenüberstehen."
+     },
+     {
+      "type": "text",
+      "content": "Die beiliegende Infografik fasst die Ergebnisse dieser Erhebung\nzusammen. Zur besseren Übersicht wurde die Zustimmung der Parteien\nmit einem Punktesystem verknüpft. Für jede ausdrückliche Zustimmung\nzu einer Forderung wurde ein Punkt vergeben. Da das Volksbegehren 72\nEinzelforderungen hat, liegt die maximal mögliche Punkteanzahl bei 72\nPunkten. Bei Forderungen, wo die jeweilige Parteiposition auf Basis\nder Rückmeldungen unklar, offen oder mit sachlichen Vorbehalten\nverbunden war, wurde lediglich ein halber Punkt vergeben.",
+      "contenthtml": "Die beiliegende Infografik fasst die Ergebnisse dieser Erhebung<br /> zusammen. Zur besseren Übersicht wurde die Zustimmung der Parteien<br /> mit einem Punktesystem verknüpft. Für jede ausdrückliche Zustimmung<br /> zu einer Forderung wurde ein Punkt vergeben. Da das Volksbegehren 72<br /> Einzelforderungen hat, liegt die maximal mögliche Punkteanzahl bei 72<br /> Punkten. Bei Forderungen, wo die jeweilige Parteiposition auf Basis<br /> der Rückmeldungen unklar, offen oder mit sachlichen Vorbehalten<br /> verbunden war, wurde lediglich ein halber Punkt vergeben."
+     },
+     {
+      "type": "text",
+      "content": "Höchste Zustimmung bei SPÖ, geringste Deklarationsbereitschaft bei\nÖVP",
+      "contenthtml": "Höchste Zustimmung bei SPÖ, geringste Deklarationsbereitschaft bei<br /> ÖVP"
+     },
+     {
+      "type": "text",
+      "content": "Auf Basis der erhaltenen Rückmeldungen erzielte die SPÖ insgesamt\n70 Punkte (97,2 %), knapp gefolgt von den NEOS mit 68 Punkten (94,4\n%) und den Grünen mit 64,5 Punkten (89,6 %). Die FPÖ ging nicht auf\nalle Forderungen im Detail ein, kam aber dennoch auf immerhin 51,5\nPunkte (71,5 %). Weit abgeschlagen liegt die ÖVP, die trotz\nmehrfacher Urgenzen erst am vergangenen Samstag eine vage Rückmeldung\nabgab – dementsprechend kam die Kanzlerpartei nur auf 37 Punkte (51,4\n%).",
+      "contenthtml": "Auf Basis der erhaltenen Rückmeldungen erzielte die SPÖ insgesamt<br /> 70 Punkte (97,2 %), knapp gefolgt von den NEOS mit 68 Punkten (94,4<br /> %) und den Grünen mit 64,5 Punkten (89,6 %). Die FPÖ ging nicht auf<br /> alle Forderungen im Detail ein, kam aber dennoch auf immerhin 51,5<br /> Punkte (71,5 %). Weit abgeschlagen liegt die ÖVP, die trotz<br /> mehrfacher Urgenzen erst am vergangenen Samstag eine vage Rückmeldung<br /> abgab – dementsprechend kam die Kanzlerpartei nur auf 37 Punkte (51,4<br /> %)."
+     },
+     {
+      "type": "text",
+      "content": "Die Detailergebnisse dieser Erhebung einschließlich der\nStellungnahmen und Erläuterungen der einzelnen Parteien sind ab\nsofort auf der Website antikorruptionsbegehren.at abrufbar.",
+      "contenthtml": "Die Detailergebnisse dieser Erhebung einschließlich der<br /> Stellungnahmen und Erläuterungen der einzelnen Parteien sind ab<br /> sofort auf der Website antikorruptionsbegehren.at abrufbar."
+     },
+     {
+      "type": "text",
+      "content": "„Wieder einmal zeigt sich, dass die ÖVP aktuell den größten\nNachholbedarf hat, was den Umgang mit dem Rechtsstaat und dem Thema\nAntikorruption betrifft. In Interviews wird so getan, als würde man\ndie Forderungen des Rechtsstaat & Anti-Korruptionsvolksbegehrens\nunterstützen, aber sobald es konkret wird, ist davon wenig zu\nmerken“, kritisiert Mayer „die Doppelzüngigkeit mancher Politiker“\nbei diesem Thema.",
+      "contenthtml": "„Wieder einmal zeigt sich, dass die ÖVP aktuell den größten<br /> Nachholbedarf hat, was den Umgang mit dem Rechtsstaat und dem Thema<br /> Antikorruption betrifft. In Interviews wird so getan, als würde man<br /> die Forderungen des Rechtsstaat & Anti-Korruptionsvolksbegehrens<br /> unterstützen, aber sobald es konkret wird, ist davon wenig zu<br /> merken“, kritisiert Mayer „die Doppelzüngigkeit mancher Politiker“<br /> bei diesem Thema."
+     },
+     {
+      "type": "text",
+      "content": "Mayer wünscht sich aus diesem Grund möglichst bald einen\n„politischen Lackmustest“ im Nationalrat: „Nach dieser Erhebung\nmüsste es bereits heute für 31 unserer 72 Forderungen eine\nparlamentarische Mehrheit geben. Wir hoffen, dass es nach der\nSommerpause entsprechende Anträge im Nationalrat geben wird. Dann\nkönnen sich die Bürgerinnen und Bürger ein konkretes Bild davon\nmachen, wer tatsächlich für eine saubere und transparente Politik\nsteht und wer nur so tut als ob.“",
+      "contenthtml": "Mayer wünscht sich aus diesem Grund möglichst bald einen<br /> „politischen Lackmustest“ im Nationalrat: „Nach dieser Erhebung<br /> müsste es bereits heute für 31 unserer 72 Forderungen eine<br /> parlamentarische Mehrheit geben. Wir hoffen, dass es nach der<br /> Sommerpause entsprechende Anträge im Nationalrat geben wird. Dann<br /> können sich die Bürgerinnen und Bürger ein konkretes Bild davon<br /> machen, wer tatsächlich für eine saubere und transparente Politik<br /> steht und wer nur so tut als ob.“"
+     },
+     {
+      "type": "text",
+      "content": "Der Nationalrat könne im Herbst z. B. beschließen,",
+      "contenthtml": "Der Nationalrat könne im Herbst z. B. beschließen,"
+     },
+     {
+      "type": "structured",
+      "content": "*   die Strafbarkeit nach § 295 StGB (Beweismittelunterdrückung) auch\nauf Beweismittel für parlamentarische Untersuchungsausschüsse\nauszuweiten,\n*   vorsätzliche Verstöße gegen die Regelungen zur\nParteienfinanzierung auch auf „Geberseite“ zu sanktionieren oder\n*   personelle und budgetäre Höchstgrenzen für die politischen\nKabinette in Bundesministerien sowie die Informations- und\nÖffentlichkeitsarbeit der Bundesministerien per Gesetz festzulegen,",
+      "contenthtml": "*   die Strafbarkeit nach § 295 StGB (Beweismittelunterdrückung) auch\nauf Beweismittel für parlamentarische Untersuchungsausschüsse\nauszuweiten,\n*   vorsätzliche Verstöße gegen die Regelungen zur\nParteienfinanzierung auch auf „Geberseite“ zu sanktionieren oder\n*   personelle und budgetäre Höchstgrenzen für die politischen\nKabinette in Bundesministerien sowie die Informations- und\nÖffentlichkeitsarbeit der Bundesministerien per Gesetz festzulegen,"
+     },
+     {
+      "type": "text",
+      "content": "verweist Mayer auf nur drei der 31 Forderungen, für die es nach\nden Rückmeldungen der Parteien eigentlich eine Mehrheit geben müsste.",
+      "contenthtml": "verweist Mayer auf nur drei der 31 Forderungen, für die es nach<br /> den Rückmeldungen der Parteien eigentlich eine Mehrheit geben müsste."
+     },
+     {
+      "type": "text",
+      "content": "Bundesländer-Tour im September",
+      "contenthtml": "Bundesländer-Tour im September"
+     },
+     {
+      "type": "text",
+      "content": "Aktuell hält das Volksbegehren bereits rund 33.000\nUnterstützungserklärungen. Die zur Einleitung eines Volksbegehrens\nerforderliche Zahl an Unterschriften (ein Promille der\nösterreichischen Wohnbevölkerung, dzt. 8.401 Personen) wurde damit\nbereits um rund das 4-fache überschritten. Der formelle Antrag auf\nEinleitung wäre also bereits möglich, soll laut Mayer aber frühestens\num den Herbstbeginn herum erfolgen.",
+      "contenthtml": "Aktuell hält das Volksbegehren bereits rund 33.000<br /> Unterstützungserklärungen. Die zur Einleitung eines Volksbegehrens<br /> erforderliche Zahl an Unterschriften (ein Promille der<br /> österreichischen Wohnbevölkerung, dzt. 8.401 Personen) wurde damit<br /> bereits um rund das 4-fache überschritten. Der formelle Antrag auf<br /> Einleitung wäre also bereits möglich, soll laut Mayer aber frühestens<br /> um den Herbstbeginn herum erfolgen."
+     },
+     {
+      "type": "text",
+      "content": "Die Zeit bis dahin soll verstärkt für die Informationsarbeit\ngenutzt werden, so Mayer. Für den September sei u. a. eine\nBundesländer-Tour mit Veranstaltungen in allen Landeshauptstädten\ngeplant. Die entsprechenden Termine werden in den nächsten Wochen\nbekanntgegeben. (Schluss)",
+      "contenthtml": "Die Zeit bis dahin soll verstärkt für die Informationsarbeit<br /> genutzt werden, so Mayer. Für den September sei u. a. eine<br /> Bundesländer-Tour mit Veranstaltungen in allen Landeshauptstädten<br /> geplant. Die entsprechenden Termine werden in den nächsten Wochen<br /> bekanntgegeben. (Schluss)"
+     },
+     {
+      "type": "text",
+      "content": "Linktipps:",
+      "contenthtml": "Linktipps:"
+     },
+     {
+      "type": "text",
+      "content": "Die Meinungsumfrage des Österreichischen Gallup Instituts kann\nunter diesem Link heruntergeladen werden:\n[https://antikorruptionsbegehren.at/2021/07/27/meinungsumfrage-breite\n-unterstuetzung-fuer-unsere-forderungen/]\n(https://antikorruptionsbegehren.at/2021/07/27/meinungsumfrage-breite\n-unterstuetzung-fuer-unsere-forderungen/)",
+      "contenthtml": "Die Meinungsumfrage des Österreichischen Gallup Instituts kann<br /> unter diesem Link heruntergeladen werden:<br /> [https://antikorruptionsbegehren.at/2021/07/27/meinungsumfrage-breite<br /> -unterstuetzung-fuer-unsere-forderungen/]<br /> (https://antikorruptionsbegehren.at/2021/07/27/meinungsumfrage-breite<br /> -unterstuetzung-fuer-unsere-forderungen/)"
+     },
+     {
+      "type": "text",
+      "content": "Die Detailergebnisse der Erhebung unter den im Nationalrat\nvertretenen Parteien einschließlich der Stellungnahmen und\nErläuterungen der einzelnen Parteien kann hier abgerufen werden:\n[https://antikorruptionsbegehren.at/2021/07/27/parteienvergleich-wie-\nstehen-die-parlamentsparteien-zum-volksbegehren/]\n(https://antikorruptionsbegehren.at/2021/07/27/parteienvergleich-wie-\nstehen-die-parlamentsparteien-zum-volksbegehren/)",
+      "contenthtml": "Die Detailergebnisse der Erhebung unter den im Nationalrat<br /> vertretenen Parteien einschließlich der Stellungnahmen und<br /> Erläuterungen der einzelnen Parteien kann hier abgerufen werden:<br /> [https://antikorruptionsbegehren.at/2021/07/27/parteienvergleich-wie-<br /> stehen-die-parlamentsparteien-zum-volksbegehren/]<br /> (https://antikorruptionsbegehren.at/2021/07/27/parteienvergleich-wie-<br /> stehen-die-parlamentsparteien-zum-volksbegehren/)"
+     },
+     {
+      "type": "text",
+      "content": "Weitere Bilder in der [APA-Fotogalerie]\n(https://www.apa-fotoservice.at/galerie/25968)",
+      "contenthtml": "Weitere Bilder in der [APA-Fotogalerie]<br /> (<a href=\"https://www.apa-fotoservice.at/galerie/25968\" target=\"_blank\">https://www.apa-fotoservice.at/galerie/25968</a>)"
+     },
+     {
+      "type": "text",
+      "content": "Bild(er) zu dieser Aussendung finden Sie im AOM / Originalbild-Service\nsowie im OTS-Bildarchiv unter http://bild.ots.at",
+      "contenthtml": "Bild(er) zu dieser Aussendung finden Sie im AOM / Originalbild-Service<br /> sowie im OTS-Bildarchiv unter http://bild.ots.at"
+     },
+     {
+      "type": "inquiryHint",
+      "content": "Jan Hofmann \n   E: hofmann@skills.at \n   M: +43 664 88236197",
+      "contenthtml": "Jan Hofmann <br /> E: <a href=\"mailto:hofmann@skills.at\">hofmann@skills.at</a> <br /> M: +43 664 88236197"
+     }
+    ],
+    "pressreleasenumber": "OTS0075",
+    "date": "2021-07-27",
+    "time": "12:09:30",
+    "timestamp": "1627380570",
+    "logoId": "12997",
+    "emittentName": "Antikorruptionsbegehren",
+    "emittentId": "34871",
+    "slugLine": "Innenpolitik/Fotogalerie/Justiz/Volksbegehren/Rechtsstaat",
+    "articleHtml": "<p>Wie sehen die Österreicherinnen und Österreicher das Rechtsstaat &amp; Anti-Korruptionsvolksbegehren? Wie stehen die Parteien dazu? Und welche seiner Anliegen würden bereits jetzt über eine Mehrheit im Nationalrat verfügen? Diese Fragen beantworten zwei aktuelle Erhebungen, die heute im Rahmen eines Pressegesprächs vorgestellt wurden.</p><p>Das Österreichische Gallup Institut hat von 6. bis 12. Juli 2021 eine repräsentative Umfrage unter 1.000 Österreicher/innen ab 16 Jahren durchgeführt, in deren Rahmen die Einstellung der Bevölkerung zum Rechtsstaat &amp; Anti-Korruptionsvolksbegehren erhoben wurde. Die Ergebnisse wurden dem Volksbegehren unentgeltlich zur Verfügung gestellt und von der Leiterin des Österreichischen Gallup Instituts, Dr.in Mag.ª Andrea Fronaschütz, präsentiert.</p><p><b>44 % haben schon davon gehört, 21 % wollen es „auf jeden Fall“ unterschreiben</b></p><p>In der Gallup-Umfrage gaben 44 % der Befragten an, bereits vom Rechtsstaat &amp; Anti-Korruptionsvolksbegehren gehört zu haben. Laut Fronaschütz ist das „ein sehr guter Wert“ für eine Initiative, die zum Erhebungszeitraum noch keine vier Wochen alt war. Allerdings sei hier ein Generationenunterschied beobachtbar: Während bereits 56 % der Befragten über 50 Jahre vom Antikorruptionsbegehren gehört haben, ist das nur bei 28 % der bis zu 30-Jährigen der Fall. Ebenfalls 44 % der Befragten, die vom Antikorruptionsbegehren bereits gehört haben, fühlten sich bereits „sehr gut“ oder „eher gut“ über die Anliegen des Volksbegehrens informiert.</p><p>Geteilter Meinung sind die Österreicherinnen und Österreicher, ob das Volksbegehren etwas „zur Bekämpfung von Korruption und Verbesserung der politischen Kultur in Österreich“ beitragen kann. Während 44 % der Befragten angaben, dass das Volksbegehren „auf jeden Fall“ oder „eher“ schon etwas dazu beitragen kann, glauben dies 43 % „eher“ oder „ganz sicher nicht“. Große Unterschiede sind in diesem Punkt bei den Sympathisantinnen und Sympathisanten der Koalitionsparteien zu verzeichnen: 64 % der Grün-Sympathisanten sind von der möglichen Wirksamkeit des Rechtsstaat &amp; Anti-Korruptionsvolksbegehrens überzeugt, während dies nur bei 34 % der ÖVP-Sympathisanten der Fall ist.</p><p><b>Hohe Zustimmung bei Anliegen</b></p><p>Generell hoch ist die Zustimmung, was die Anliegen des Volksbegehrens betrifft. Die „Stärkung der Unabhängigkeit der Justiz“ ist 53 % der Befragten „sehr wichtig“ und weiteren 28 % „eher wichtig“. Für jeweils 50 % der Befragten „sehr wichtig“ sind eine „moderne, umfassende Antikorruptions- und Transparenzgesetzgebung“ (eher wichtig: 31 %) sowie „Mehr Anstand und Integrität in der Politik“ (eher wichtig: 30 %). „Pressefreiheit, Medienförderung und Bekämpfung der Inseratenkorruption“ sind 48 % der befragten Österreicher/innen „sehr wichtig“ (eher wichtig: 31 %), 46 % die „Stärkung des Rechtsstaats“ (eher wichtig: 34 %).&nbsp;</p><p>Immerhin 21 % der Befragten gaben an, das Rechtsstaat &amp; Anti-Korruptionsvolksbegehren „auf jeden Fall“ unterschreiben zu wollen – ein Wert, der laut Fronaschütz aber „mit Vorsicht zu genießen“ ist, da er mehr über das Potenzial als über die tatsächlich zu erwartenden Unterschriften aussage. Auch hier ist ein deutlicher Altersunterschied zu verzeichnen: Während 28 % der Befragten über 50 Jahre das Volksbegehren „auf jeden Fall“ unterschreiben möchten, gaben dies nur 11 % der bis zu 30-Jährigen an. Die höchste Unterstützungsbereitschaft zeigten Sympathisantinnen und Sympathisanten der FPÖ (32 %), gefolgt von jenen der SPÖ (28 %) und der Grünen (24 %). Am niedrigsten ist die Unterstützungsbereitschaft bei ÖVP-Sympathisanten, von denen lediglich 10 % angaben, das Volksbegehren „auf jeden Fall“ unterschreiben zu wollen.</p><p><b>Parteienvergleich: Wie stehen die Parlamentsparteien zum Volksbegehren?</b></p><p>Ebenfalls aktuell ist eine eigene Erhebung des Volksbegehrens unter den im Nationalrat vertretenen Parteien, die im Rahmen der heutigen Pressekonferenz von Em. o. Univ.-Prof. DDr. Heinz Mayer, einem der Proponenten des Volksbegehrens, vorgestellt wurde.&nbsp;</p><p>Nachdem alle Parlamentsparteien eine prinzipielle Zustimmung zu den Anliegen des Rechtsstaat &amp; Anti-Korruptionsvolksbegehrens signalisiert haben, wollten es dessen Proponentinnen und Proponenten genau wissen: Bereits am 18. Juni dieses Jahres wurden die Parlamentsfraktionen daher aufgefordert, zu den 72 Forderungen Stellung zu beziehen.&nbsp;Die Parteien sollten dabei kurz und klar darlegen, ob sie den einzelnen Forderungen grundsätzlich zustimmend oder ablehnend gegenüberstehen.&nbsp;</p><p>Die beiliegende Infografik fasst die Ergebnisse dieser Erhebung zusammen. Zur besseren Übersicht wurde die Zustimmung der Parteien mit einem Punktesystem verknüpft. Für jede ausdrückliche Zustimmung zu einer Forderung wurde ein Punkt vergeben. Da das Volksbegehren 72 Einzelforderungen hat, liegt die maximal mögliche Punkteanzahl bei 72 Punkten. Bei Forderungen, wo die jeweilige Parteiposition auf Basis der Rückmeldungen unklar, offen oder mit sachlichen Vorbehalten verbunden war, wurde lediglich ein halber Punkt vergeben. </p><p><b>Höchste Zustimmung bei SPÖ, geringste Deklarationsbereitschaft bei ÖVP</b></p><p>Auf Basis der erhaltenen Rückmeldungen erzielte die SPÖ insgesamt 70 Punkte (97,2 %), knapp gefolgt von den NEOS mit 68 Punkten (94,4 %) und den Grünen mit 64,5 Punkten (89,6 %). Die FPÖ ging nicht auf alle Forderungen im Detail ein, kam aber dennoch auf immerhin 51,5 Punkte (71,5 %). Weit abgeschlagen liegt die ÖVP, die trotz mehrfacher Urgenzen erst am vergangenen Samstag eine vage Rückmeldung abgab – dementsprechend kam die Kanzlerpartei nur auf 37 Punkte (51,4 %).&nbsp;</p><p>Die Detailergebnisse dieser Erhebung einschließlich der Stellungnahmen und Erläuterungen der einzelnen Parteien sind ab sofort auf der Website antikorruptionsbegehren.at abrufbar.&nbsp;</p><p>„<q cite=\"Em. o. Univ.-Prof. DDr. Heinz Mayer\">Wieder einmal zeigt sich, dass die ÖVP aktuell den größten Nachholbedarf hat, was den Umgang mit dem Rechtsstaat und dem Thema Antikorruption betrifft. In Interviews wird so getan, als würde man die Forderungen des Rechtsstaat &amp; Anti-Korruptionsvolksbegehrens unterstützen, aber sobald es konkret wird, ist davon wenig zu merken</q>“, kritisiert Mayer „die Doppelzüngigkeit mancher Politiker“ bei diesem Thema.&nbsp;</p><p>Mayer wünscht sich aus diesem Grund möglichst bald einen „politischen Lackmustest“ im Nationalrat: „<q cite=\"Em. o. Univ.-Prof. DDr. Heinz Mayer\">Nach dieser Erhebung müsste es bereits heute für 31 unserer 72 Forderungen eine parlamentarische Mehrheit geben. Wir hoffen, dass es nach der Sommerpause entsprechende Anträge im Nationalrat geben wird. Dann können sich die Bürgerinnen und Bürger ein konkretes Bild davon machen, wer tatsächlich für eine saubere und transparente Politik steht und wer nur so tut als ob.</q>“</p><p>Der Nationalrat könne im Herbst z. B. beschließen,&nbsp;&nbsp;</p><ul><li>die Strafbarkeit nach § 295 StGB (Beweismittelunterdrückung) auch auf Beweismittel für parlamentarische Untersuchungsausschüsse auszuweiten,</li><li>vorsätzliche Verstöße gegen die Regelungen zur Parteienfinanzierung auch auf „Geberseite“ zu sanktionieren oder</li><li>personelle und budgetäre Höchstgrenzen für die politischen Kabinette in Bundesministerien sowie die Informations- und Öffentlichkeitsarbeit der Bundesministerien per Gesetz festzulegen,&nbsp;<br></li></ul><p>verweist Mayer auf nur drei der 31 Forderungen, für die es nach den Rückmeldungen der Parteien eigentlich eine Mehrheit geben müsste.</p><p><b>Bundesländer-Tour im September</b></p><p>Aktuell hält das Volksbegehren bereits rund 33.000 Unterstützungserklärungen. Die zur Einleitung eines Volksbegehrens erforderliche Zahl an Unterschriften (ein Promille der österreichischen Wohnbevölkerung, dzt. 8.401 Personen) wurde damit bereits um rund das 4-fache überschritten. Der formelle Antrag auf Einleitung wäre also bereits möglich, soll laut Mayer aber frühestens um den Herbstbeginn herum erfolgen.&nbsp;&nbsp;</p><p>Die Zeit bis dahin soll verstärkt für die Informationsarbeit genutzt werden, so Mayer. Für den September sei u. a. eine Bundesländer-Tour mit Veranstaltungen in allen Landeshauptstädten geplant. Die entsprechenden Termine werden in den nächsten Wochen bekanntgegeben. (Schluss)</p><p><u>Linktipps:</u>&nbsp;</p><p>Die Meinungsumfrage des Österreichischen Gallup Instituts kann unter diesem Link heruntergeladen werden: <a target=\"_blank\" href=\"https://antikorruptionsbegehren.at/2021/07/27/meinungsumfrage-breite-unterstuetzung-fuer-unsere-forderungen/\">https://antikorruptionsbegehren.at/2021/07/27/meinungsumfrage-breite-unterstuetzung-fuer-unsere-forderungen/</a>&nbsp;</p><p>Die Detailergebnisse der Erhebung unter den im Nationalrat vertretenen Parteien einschließlich der Stellungnahmen und Erläuterungen der einzelnen Parteien kann hier abgerufen werden: <a target=\"_blank\" href=\"https://antikorruptionsbegehren.at/2021/07/27/parteienvergleich-wie-stehen-die-parlamentsparteien-zum-volksbegehren/\">https://antikorruptionsbegehren.at/2021/07/27/parteienvergleich-wie-stehen-die-parlamentsparteien-zum-volksbegehren/</a></p><p>Weitere Bilder in der <a target=\"_blank\" href=\"https://www.apa-fotoservice.at/galerie/25968\">APA-Fotogalerie</a></p>",
+    "inquiryHint": {
+     "content": "Jan Hofmann \nE: hofmann@skills.at \nM: +43 664 88236197",
+     "contenthtml": "Jan Hofmann <br /> E: <a href=\"mailto:hofmann@skills.at\">hofmann@skills.at</a> <br /> M: +43 664 88236197"
+    },
+    "docsrc": "OTS",
+    "subtitle": {
+     "content": "Rund 80 % der Bevölkerung sind Anliegen „sehr“ oder „eher wichtig“. 31 der 72 Forderungen haben laut Angaben der Parteien eine Mehrheit im Nationalrat – Mayer fordert „Lackmustest“.",
+     "contenthtml": "Rund 80 % der Bevölkerung sind Anliegen „sehr“ oder „eher wichtig“. 31 der 72 Forderungen haben laut Angaben der Parteien eine Mehrheit im Nationalrat – Mayer fordert „Lackmustest“."
+    },
+    "disclaimer": {
+     "content": "OTS-ORIGINALTEXT PRESSEAUSSENDUNG UNTER AUSSCHLIESSLICHER\nINHALTLICHER VERANTWORTUNG DES AUSSENDERS - WWW.OTS.AT",
+     "contenthtml": "OTS-ORIGINALTEXT PRESSEAUSSENDUNG UNTER AUSSCHLIESSLICHER<br /> INHALTLICHER VERANTWORTUNG DES AUSSENDERS - <a href=\"https://WWW.OTS.AT\" target=\"_blank\">WWW.OTS.AT</a>"
+    },
+    "lead": {
+     "content": "Rund 80 % der Bevölkerung sind Anliegen „sehr“ oder „eher wichtig“. 31 der 72 Forderungen haben laut Angaben der Parteien eine Mehrheit im Nationalrat – Mayer fordert „Lackmustest“.",
+     "contenthtml": "Rund 80 % der Bevölkerung sind Anliegen „sehr“ oder „eher wichtig“. 31 der 72 Forderungen haben laut Angaben der Parteien eine Mehrheit im Nationalrat – Mayer fordert „Lackmustest“."
+    },
+    "channel": [
+     {
+      "name": "Politik",
+      "slug": "politik"
+     },
+     {
+      "name": "Chronik",
+      "slug": "chronik"
+     }
+    ],
+    "geo": {
+     "fulladdressline": {
+      "content": "Perlhofgasse 2b/1/20,\n 2372 Gießhübl,\n Wien,\n Österreich",
+      "contenthtml": "Perlhofgasse 2b/1/20,<br /> 2372 Gießhübl,<br /> Wien,<br /> Österreich"
+     }
+    },
+    "attachment": {
+     "OBS_20210727_OBS0025": {
+      "location": "Wien / Österreich",
+      "credit": "Rechtsstaat & Anti-Korruptionsvolksbegehren/APA-Fotoservice/Tesarek",
+      "photographer": "Heinz Stephan Tesarek",
+      "motiv": "Gruppe",
+      "type": "IMAGE",
+      "file": {
+       "original": {
+        "url": "https://core2023.ots.at/api/v1/file/2021/07/27/OBS/OBS_20210727_OBS0025_1627380578.jpg",
+        "ratio": 1.5,
+        "filesize": "5.02MB",
+        "extension": "jpg"
+       },
+       "preview": {
+        "small": {
+         "url": "https://core2023.ots.at/api/v1/file/2021/07/27/OBS/OBS_20210727_OBS0025_1627380578_small.jpg",
+         "ratio": 1.5
+        },
+        "medium": {
+         "url": "https://core2023.ots.at/api/v1/file/2021/07/27/OBS/OBS_20210727_OBS0025_1627380578_medium.jpg",
+         "ratio": 1.5
+        },
+        "large": {
+         "url": "https://core2023.ots.at/api/v1/file/2021/07/27/OBS/OBS_20210727_OBS0025_1627380578_large.jpg",
+         "ratio": 1.5
+        }
+       }
+      },
+      "key": "OBS_20210727_OBS0025",
+      "title": {
+       "content": "Pressekonferenz Rechtsstaat & Anti-Korruptionsvolksbegehren",
+       "contenthtml": "Pressekonferenz Rechtsstaat & Anti-Korruptionsvolksbegehren"
+      },
+      "article": [
+       {
+        "type": "text",
+        "content": "Dr. Mag. Andrea Fronaschütz (Leiterin des Österreichischen Gallup\nInstituts), Univ.-Prof. DDr. Heinz Mayer (Proponent des\nVolksbegehrens)",
+        "contenthtml": "Dr. Mag. Andrea Fronaschütz (Leiterin des Österreichischen Gallup Instituts), Univ.-Prof. DDr. Heinz Mayer (Proponent des Volksbegehrens)"
+       }
+      ],
+      "date": "2021-07-27",
+      "time": "12:09:31",
+      "timestamp": "1627380571"
+     },
+     "OBS_20210727_OBS0026": {
+      "location": "Wien / Österreich",
+      "credit": "Rechtsstaat & Anti-Korruptionsvolksbegehren",
+      "photographer": "Rechtsstaat & Anti-Korruptionsvolksbegehren",
+      "motiv": "keine Angabe",
+      "type": "IMAGE",
+      "file": {
+       "original": {
+        "url": "https://core2023.ots.at/api/v1/file/2021/07/27/OBS/OBS_20210727_OBS0026_1627380577.jpg",
+        "ratio": 1.41,
+        "filesize": "279.63KB",
+        "extension": "jpg"
+       },
+       "preview": {
+        "small": {
+         "url": "https://core2023.ots.at/api/v1/file/2021/07/27/OBS/OBS_20210727_OBS0026_1627380577_small.jpg",
+         "ratio": 1.41
+        },
+        "medium": {
+         "url": "https://core2023.ots.at/api/v1/file/2021/07/27/OBS/OBS_20210727_OBS0026_1627380577_medium.jpg",
+         "ratio": 1.41
+        },
+        "large": {
+         "url": "https://core2023.ots.at/api/v1/file/2021/07/27/OBS/OBS_20210727_OBS0026_1627380577_large.jpg",
+         "ratio": 1.41
+        }
+       }
+      },
+      "key": "OBS_20210727_OBS0026",
+      "title": {
+       "content": "Antikorruptionsbegehren: Zustimmung der Parteien",
+       "contenthtml": "Antikorruptionsbegehren: Zustimmung der Parteien"
+      },
+      "article": [
+       {
+        "type": "text",
+        "content": "Diese Infografik zeigt die Zustimmung der Parteien\nzu den Forderungen des Volksbegehrens.",
+        "contenthtml": "Diese Infografik zeigt die Zustimmung der Parteien zu den Forderungen des Volksbegehrens."
+       }
+      ],
+      "date": "2021-07-27",
+      "time": "12:09:32",
+      "timestamp": "1627380572"
+     }
+    }
+   }
+  },
+  "h": {},
+  "s": 200,
+  "st": "OK",
+  "u": "https://core2023.ots.at/api/v1/pressrelease/OTS_20210727_OTS0075",
+  "rt": "json"
+ },
+ "__nghData__": [
+  {},
+  {
+   "n": {
+    "2": "hfn4"
+   }
+  },
+  {
+   "t": {
+    "0": "t4",
+    "4": "t5",
+    "6": "t6",
+    "7": "t7",
+    "8": "t8",
+    "10": "t9",
+    "12": "t12",
+    "13": "t13",
+    "14": "t14",
+    "16": "t15",
+    "17": "t16"
+   },
+   "c": {
+    "0": [],
+    "4": [
+     {
+      "i": "t5",
+      "r": 1
+     }
+    ],
+    "6": [],
+    "7": [
+     {
+      "i": "t7",
+      "r": 1
+     }
+    ],
+    "8": [],
+    "10": [
+     {
+      "i": "t9",
+      "r": 2,
+      "t": {
+       "0": "t10"
+      },
+      "c": {
+       "0": [
+        {
+         "i": "t4",
+         "r": 1,
+         "t": {
+          "0": "t11"
+         },
+         "c": {
+          "0": []
+         }
+        }
+       ]
+      }
+     }
+    ],
+    "12": [],
+    "13": [],
+    "14": [
+     {
+      "i": "t14",
+      "r": 1
+     }
+    ],
+    "16": [],
+    "17": [
+     {
+      "i": "t16",
+      "r": 1,
+      "t": {
+       "1": "t17"
+      },
+      "c": {
+       "1": []
+      },
+      "n": {
+       "3": "0fn"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": {
+    "1": "0f",
+    "7": "6fn",
+    "15": "14fnfn2fnf",
+    "16": "15f",
+    "17": "14fnfn2fn4fn3",
+    "22": "21f",
+    "27": "26f",
+    "32": "31f",
+    "37": "36f",
+    "42": "41f"
+   },
+   "t": {
+    "4": "t1",
+    "7": "t2",
+    "8": "t3"
+   },
+   "c": {
+    "4": [],
+    "7": [
+     {
+      "i": "t2",
+      "r": 1,
+      "n": {
+       "1": "0f"
+      }
+     }
+    ],
+    "8": []
+   }
+  },
+  {
+   "n": {
+    "2": "hfn",
+    "5": "hfn2"
+   }
+  },
+  {
+   "t": {
+    "60": "t19"
+   },
+   "c": {
+    "60": [
+     {
+      "i": "t19",
+      "r": 2,
+      "x": 8
+     }
+    ]
+   },
+   "n": {
+    "73": "72fnf"
+   }
+  },
+  {
+   "t": {
+    "0": "t0",
+    "2": "t18"
+   },
+   "c": {
+    "0": [
+     {
+      "i": "t0",
+      "r": 1
+     }
+    ],
+    "1": [
+     {
+      "i": "c3445284292",
+      "r": 1
+     }
+    ],
+    "2": [
+     {
+      "i": "t18",
+      "r": 1
+     }
+    ]
+   }
+  }
+ ]
+}

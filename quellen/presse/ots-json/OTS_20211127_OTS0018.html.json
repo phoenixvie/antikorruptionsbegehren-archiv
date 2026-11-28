@@ -1,0 +1,365 @@
+{
+ "503683294": {
+  "b": {
+   "error": [],
+   "meta": {
+    "endpoint": "pressrelease",
+    "schluessel": "OTS_20211127_OTS0018",
+    "fromCache": true
+   },
+   "result": {
+    "titleSlug": "korrektur-zu-ots0013",
+    "emittentSlug": "antikorruptionsbegehren",
+    "correctionNote": {
+     "content": "KORREKTUR ZU OTS_20211127_OTS0013\n\nKORREKTUR-HINWEIS\nDiese Meldung ist eine Korrektur",
+     "contenthtml": "KORREKTUR ZU OTS_20211127_OTS0013<br/><br/>KORREKTUR-HINWEIS<br/>Diese Meldung ist eine Korrektur"
+    },
+    "keywords": [
+     "Justiz",
+     "Rechtsstaat",
+     "WKStA",
+     "Justiz, Kriminalität"
+    ],
+    "type": "TEXT",
+    "customerCode": "SKI",
+    "articlePrefix": "Wien (OTS) -",
+    "logopath": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.sm_h",
+    "htmlMeta": {
+     "title": "Korrektur zu OTS0013",
+     "name": {
+      "description": "",
+      "keywords": "Justiz, Rechtsstaat, WKStA, APA, OTS, APA-OTS",
+      "apple-itunes-app": "app-id=360706674",
+      "twitter:card": "summary",
+      "twitter:image": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.sm_h",
+      "twitter:site": "@apaots",
+      "twitter:url": "https://www.ots.at/presseaussendung/OTS_20211127_OTS0018/korrektur-zu-ots0013",
+      "twitter:title": "Korrektur zu OTS0013",
+      "twitter:description": "Rechtsanwaltskanzlei vertritt Fleischmann, nicht Frischmann"
+     },
+     "canonicalLink": "https://www.ots.at/presseaussendung/OTS_20211127_OTS0018/korrektur-zu-ots0013",
+     "property": {
+      "fb:admins": "100000800184779",
+      "fb:pages": [
+       "175957635776999",
+       "113528797561"
+      ],
+      "og:site_name": "OTS.at",
+      "og:title": "Korrektur zu OTS0013",
+      "og:description": "Rechtsanwaltskanzlei vertritt Fleischmann, nicht Frischmann",
+      "og:url": "https://www.ots.at/presseaussendung/OTS_20211127_OTS0018/korrektur-zu-ots0013",
+      "og:type": "article",
+      "og:image": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.sm_h",
+      "og:image:type": "image/jpeg"
+     }
+    },
+    "key": "OTS_20211127_OTS0018",
+    "title": {
+     "content": "Korrektur zu OTS0013",
+     "contenthtml": "Korrektur zu OTS0013"
+    },
+    "article": [
+     {
+      "type": "text",
+      "content": "Utl.: Rechtsanwaltskanzlei vertritt Fleischmann, nicht Frischmann =",
+      "contenthtml": "Utl.: Rechtsanwaltskanzlei vertritt Fleischmann, nicht Frischmann ="
+     },
+     {
+      "type": "text",
+      "content": "Wien (OTS) - In unserer heutigen Aussendung (OTS0013) wurde\ngeschrieben, die Rechtsschutzbeauftragte der Republik, Gabriele\nAicher, habe sich bei ihrer OGH-Beschwerde gegen die\nErmittlungsarbeit der WKStA in der Causa Umfrage- und\nInseratenkorruption von einer Wiener Rechtsanwaltskanzlei „beraten“\nlassen, die im selben Verfahren u. a. den langjährigen Pressesprecher\nvon Sebastian Kurz, Johannes Frischmann, vertritt",
+      "contenthtml": "Wien (OTS) - In unserer heutigen Aussendung (OTS0013) wurde<br /> geschrieben, die Rechtsschutzbeauftragte der Republik, Gabriele<br /> Aicher, habe sich bei ihrer OGH-Beschwerde gegen die<br /> Ermittlungsarbeit der WKStA in der Causa Umfrage- und<br /> Inseratenkorruption von einer Wiener Rechtsanwaltskanzlei „beraten“<br /> lassen, die im selben Verfahren u. a. den langjährigen Pressesprecher<br /> von Sebastian Kurz, Johannes Frischmann, vertritt"
+     },
+     {
+      "type": "text",
+      "content": "Tatsächlich vertritt die Rechtsanwaltskanzlei in dieser Causa den\nlangjährigen Vertrauten und Mitarbeiter von Sebastian Kurz, Gerald\nFleischmann. Herr Frischmann wird, soweit uns bekannt ist, von einer\nanderen Kanzlei vertreten. Wir bedauern die Namensverwechslung.",
+      "contenthtml": "Tatsächlich vertritt die Rechtsanwaltskanzlei in dieser Causa den<br /> langjährigen Vertrauten und Mitarbeiter von Sebastian Kurz, Gerald<br /> Fleischmann. Herr Frischmann wird, soweit uns bekannt ist, von einer<br /> anderen Kanzlei vertreten. Wir bedauern die Namensverwechslung."
+     },
+     {
+      "type": "inquiryHint",
+      "content": "Stefan A. Sengl, The Skills Group\n   E: sengl@skills.at\n   M: +43 664 3104409",
+      "contenthtml": "Stefan A. Sengl, The Skills Group<br /> E: <a href=\"mailto:sengl@skills.at\">sengl@skills.at</a><br /> M: +43 664 3104409"
+     }
+    ],
+    "pressreleasenumber": "OTS0018",
+    "date": "2021-11-27",
+    "time": "11:25:24",
+    "timestamp": "1638008724",
+    "logoId": "12997",
+    "emittentName": "Antikorruptionsbegehren",
+    "emittentId": "34871",
+    "slugLine": "Justiz/Rechtsstaat/WKStA",
+    "articleHtml": "<p>In unserer heutigen Aussendung (OTS0013) wurde geschrieben, die Rechtsschutzbeauftragte der Republik, Gabriele Aicher, habe sich bei ihrer OGH-Beschwerde gegen die Ermittlungsarbeit der WKStA in der Causa Umfrage- und Inseratenkorruption von einer Wiener Rechtsanwaltskanzlei „beraten“ lassen, die im selben Verfahren u. a. den langjährigen Pressesprecher von Sebastian Kurz, <em>Johannes Frischmann,</em> vertritt </p><p>Tatsächlich vertritt die Rechtsanwaltskanzlei in dieser Causa den langjährigen Vertrauten und Mitarbeiter von Sebastian Kurz, <em>Gerald Fleischmann. </em>Herr Frischmann wird, soweit uns bekannt ist, von einer anderen Kanzlei vertreten. Wir bedauern die Namensverwechslung.</p>",
+    "inquiryHint": {
+     "content": "Stefan A. Sengl, The Skills Group\nE: sengl@skills.at\nM: +43 664 3104409",
+     "contenthtml": "Stefan A. Sengl, The Skills Group<br /> E: <a href=\"mailto:sengl@skills.at\">sengl@skills.at</a><br /> M: +43 664 3104409"
+    },
+    "docsrc": "OTS",
+    "subtitle": {
+     "content": "Rechtsanwaltskanzlei vertritt Fleischmann, nicht Frischmann",
+     "contenthtml": "Rechtsanwaltskanzlei vertritt Fleischmann, nicht Frischmann"
+    },
+    "disclaimer": {
+     "content": "OTS-ORIGINALTEXT PRESSEAUSSENDUNG UNTER AUSSCHLIESSLICHER\nINHALTLICHER VERANTWORTUNG DES AUSSENDERS - WWW.OTS.AT",
+     "contenthtml": "OTS-ORIGINALTEXT PRESSEAUSSENDUNG UNTER AUSSCHLIESSLICHER<br /> INHALTLICHER VERANTWORTUNG DES AUSSENDERS - <a href=\"https://WWW.OTS.AT\" target=\"_blank\">WWW.OTS.AT</a>"
+    },
+    "lead": {
+     "content": "Rechtsanwaltskanzlei vertritt Fleischmann, nicht Frischmann",
+     "contenthtml": "Rechtsanwaltskanzlei vertritt Fleischmann, nicht Frischmann"
+    },
+    "channel": [
+     {
+      "name": "Politik",
+      "slug": "politik"
+     }
+    ],
+    "geo": {
+     "fulladdressline": {
+      "content": "Perlhofgasse 2b/1/20,\n 2372 Gießhübl,\n Wien,\n Österreich",
+      "contenthtml": "Perlhofgasse 2b/1/20,<br /> 2372 Gießhübl,<br /> Wien,<br /> Österreich"
+     }
+    }
+   }
+  },
+  "h": {},
+  "s": 200,
+  "st": "OK",
+  "u": "https://core2023.ots.at/api/v1/pressrelease/OTS_20211127_OTS0018",
+  "rt": "json"
+ },
+ "3023957592": {
+  "b": {
+   "error": [],
+   "meta": {
+    "endpoint": "emittentNew",
+    "emittentId": "34871",
+    "query": "",
+    "maxCountPerPage": 15,
+    "page": 1,
+    "totalPages": 1,
+    "count": 1,
+    "totalCount": 1,
+    "fromCache": true
+   },
+   "result": [
+    {
+     "id": "fe1408e1-f537-468a-950f-6307aca92263",
+     "name": "Antikorruptionsbegehren",
+     "presskitId": "34871",
+     "status": "APPROVED",
+     "logo": {
+      "id": "a143e822-60c8-4d47-96b6-5dcfc4eb7139",
+      "logoId": "12997",
+      "filename": null,
+      "format": "GIF",
+      "logoUrls": {
+       "SM_W": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.sm_w",
+       "MD_H": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.md_h",
+       "XXS_W": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xxs_w",
+       "XL_W": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xl_w",
+       "SM_H": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.sm_h",
+       "XXS_Q": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xxs_q",
+       "ORIGINAL": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.original",
+       "XL_Q": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xl_q",
+       "LG_W": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.lg_w",
+       "XS_Q": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xs_q",
+       "MD_W": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.md_w",
+       "MD_Q": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.md_q",
+       "XL_H": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xl_h",
+       "LG_H": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.lg_h",
+       "XXS_H": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xxs_h",
+       "SM_Q": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.sm_q",
+       "XS_W": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xs_w",
+       "LG_Q": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.lg_q",
+       "XS_H": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xs_h"
+      }
+     },
+     "logoLinkUrl": null,
+     "industry": "20000575",
+     "companyInformation": {
+      "contacts": null,
+      "socialMedia": [],
+      "additionalLinks": [],
+      "info": "",
+      "empty": true
+     },
+     "contactPersons": [],
+     "valid": true,
+     "slug": "antikorruptionsbegehren"
+    }
+   ]
+  },
+  "h": {},
+  "s": 200,
+  "st": "OK",
+  "u": "https://core2023.ots.at/api/v1/emittentNew?emittentId=34871",
+  "rt": "json"
+ },
+ "__nghData__": [
+  {},
+  {
+   "n": {
+    "2": "hfn4"
+   }
+  },
+  {
+   "t": {
+    "0": "t4",
+    "4": "t5",
+    "6": "t6",
+    "7": "t7",
+    "8": "t8",
+    "10": "t9",
+    "12": "t12",
+    "13": "t13",
+    "14": "t14",
+    "16": "t15",
+    "17": "t16"
+   },
+   "c": {
+    "0": [],
+    "4": [
+     {
+      "i": "t5",
+      "r": 1
+     }
+    ],
+    "6": [],
+    "7": [
+     {
+      "i": "t7",
+      "r": 1
+     }
+    ],
+    "8": [],
+    "10": [
+     {
+      "i": "t9",
+      "r": 2,
+      "t": {
+       "0": "t10"
+      },
+      "c": {
+       "0": [
+        {
+         "i": "t4",
+         "r": 1,
+         "t": {
+          "0": "t11"
+         },
+         "c": {
+          "0": []
+         }
+        }
+       ]
+      }
+     }
+    ],
+    "12": [],
+    "13": [],
+    "14": [
+     {
+      "i": "t14",
+      "r": 1
+     }
+    ],
+    "16": [],
+    "17": [
+     {
+      "i": "t16",
+      "r": 1,
+      "t": {
+       "1": "t17"
+      },
+      "c": {
+       "1": []
+      },
+      "n": {
+       "3": "0fn"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": {
+    "1": "0f",
+    "7": "6fn",
+    "15": "14fnfn2fnf",
+    "16": "15f",
+    "17": "14fnfn2fn4fn3",
+    "22": "21f",
+    "27": "26f",
+    "32": "31f",
+    "37": "36f",
+    "42": "41f"
+   },
+   "t": {
+    "4": "t1",
+    "7": "t2",
+    "8": "t3"
+   },
+   "c": {
+    "4": [],
+    "7": [
+     {
+      "i": "t2",
+      "r": 1,
+      "n": {
+       "1": "0f"
+      }
+     }
+    ],
+    "8": []
+   }
+  },
+  {
+   "n": {
+    "2": "hfn",
+    "5": "hfn2"
+   }
+  },
+  {
+   "t": {
+    "60": "t19"
+   },
+   "c": {
+    "60": [
+     {
+      "i": "t19",
+      "r": 2,
+      "x": 8
+     }
+    ]
+   },
+   "n": {
+    "73": "72fnf"
+   }
+  },
+  {
+   "t": {
+    "0": "t0",
+    "2": "t18"
+   },
+   "c": {
+    "0": [
+     {
+      "i": "t0",
+      "r": 1
+     }
+    ],
+    "1": [
+     {
+      "i": "c3445284292",
+      "r": 1
+     }
+    ],
+    "2": [
+     {
+      "i": "t18",
+      "r": 1
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,399 @@
+{
+ "3023957592": {
+  "b": {
+   "error": [],
+   "meta": {
+    "endpoint": "emittentNew",
+    "emittentId": "34871",
+    "query": "",
+    "maxCountPerPage": 15,
+    "page": 1,
+    "totalPages": 1,
+    "count": 1,
+    "totalCount": 1,
+    "fromCache": true
+   },
+   "result": [
+    {
+     "id": "fe1408e1-f537-468a-950f-6307aca92263",
+     "name": "Antikorruptionsbegehren",
+     "presskitId": "34871",
+     "status": "APPROVED",
+     "logo": {
+      "id": "a143e822-60c8-4d47-96b6-5dcfc4eb7139",
+      "logoId": "12997",
+      "filename": null,
+      "format": "GIF",
+      "logoUrls": {
+       "SM_W": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.sm_w",
+       "MD_H": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.md_h",
+       "XXS_W": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xxs_w",
+       "XL_W": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xl_w",
+       "SM_H": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.sm_h",
+       "XXS_Q": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xxs_q",
+       "ORIGINAL": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.original",
+       "XL_Q": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xl_q",
+       "LG_W": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.lg_w",
+       "XS_Q": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xs_q",
+       "MD_W": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.md_w",
+       "MD_Q": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.md_q",
+       "XL_H": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xl_h",
+       "LG_H": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.lg_h",
+       "XXS_H": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xxs_h",
+       "SM_Q": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.sm_q",
+       "XS_W": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xs_w",
+       "LG_Q": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.lg_q",
+       "XS_H": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xs_h"
+      }
+     },
+     "logoLinkUrl": null,
+     "industry": "20000575",
+     "companyInformation": {
+      "contacts": null,
+      "socialMedia": [],
+      "additionalLinks": [],
+      "info": "",
+      "empty": true
+     },
+     "contactPersons": [],
+     "valid": true,
+     "slug": "antikorruptionsbegehren"
+    }
+   ]
+  },
+  "h": {},
+  "s": 200,
+  "st": "OK",
+  "u": "https://core2023.ots.at/api/v1/emittentNew?emittentId=34871",
+  "rt": "json"
+ },
+ "3088985085": {
+  "b": {
+   "error": [],
+   "meta": {
+    "endpoint": "pressrelease",
+    "schluessel": "OTS_20220119_OTS0089",
+    "fromCache": true
+   },
+   "result": {
+    "titleSlug": "antikorruptionsbegehren-bmi-chats-erfordern-rasche-aufklaerung",
+    "emittentSlug": "antikorruptionsbegehren",
+    "keywords": [
+     "Justiz",
+     "Rechtsstaat",
+     "Volksbegehren",
+     "Gesellschaft",
+     "Antikorruption",
+     "Justiz, Kriminalität"
+    ],
+    "type": "TEXT",
+    "quote": [
+     {
+      "content": "Die BMI Chats zeichnen ein höchst besorgniserregendes Bild, in welcher Verfassung sich die sensibelsten Institutionen unserer Republik befinden. Es braucht nun rasche und schonungslose Aufklärung – solche unsäglichen Zustände dürfen wir keinesfalls hinnehmen. Auch ist es ein neuerlicher Beweis dafür, dass insbesondere die vom Volksbegehren geforderte Bundesstaatsanwaltschaft völlig frei von jeglicher politischen Einflussnahme sein muss.",
+      "contenthtml": "Die BMI Chats zeichnen ein höchst besorgniserregendes Bild, in welcher Verfassung sich die sensibelsten Institutionen unserer Republik befinden. Es braucht nun rasche und schonungslose Aufklärung – solche unsäglichen Zustände dürfen wir keinesfalls hinnehmen. Auch ist es ein neuerlicher Beweis dafür, dass insbesondere die vom Volksbegehren geforderte Bundesstaatsanwaltschaft völlig frei von jeglicher politischen Einflussnahme sein muss.",
+      "author": "Irmgard Griss"
+     },
+     {
+      "content": "Österreich liegt in Punkto Gewaltenteilung folglich hinter Serbien, was einen unmissverständlichen Weckruf darstellt",
+      "contenthtml": "Österreich liegt in Punkto Gewaltenteilung folglich hinter Serbien, was einen unmissverständlichen Weckruf darstellt",
+      "author": "Heinz Mayer"
+     },
+     {
+      "content": "Im Sinne der Gewaltenteilung muss die Justiz vor politischer Einflussnahme geschützt werden. Politischer Postenschacher und von der Politik abhängige Karrieren sind nichts anderes als ein Angriff auf die Rechtsstaatlichkeit. Das muss endlich aufhören und im konkreten Fall Konsequenzen haben",
+      "contenthtml": "Im Sinne der Gewaltenteilung muss die Justiz vor politischer Einflussnahme geschützt werden. Politischer Postenschacher und von der Politik abhängige Karrieren sind nichts anderes als ein Angriff auf die Rechtsstaatlichkeit. Das muss endlich aufhören und im konkreten Fall Konsequenzen haben",
+      "author": "Heinz Mayer"
+     }
+    ],
+    "customerCode": "SKI",
+    "articlePrefix": "Wien (OTS) -",
+    "logopath": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.sm_h",
+    "htmlMeta": {
+     "title": "Antikorruptionsbegehren: BMI-Chats erfordern rasche Aufklärung",
+     "name": {
+      "description": "",
+      "keywords": "Justiz, Rechtsstaat, Volksbegehren, Gesellschaft, Antikorruption, APA, OTS, APA-OTS",
+      "apple-itunes-app": "app-id=360706674",
+      "twitter:card": "summary",
+      "twitter:image": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.sm_h",
+      "twitter:site": "@apaots",
+      "twitter:url": "https://www.ots.at/presseaussendung/OTS_20220119_OTS0089/antikorruptionsbegehren-bmi-chats-erfordern-rasche-aufklaerung",
+      "twitter:title": "Antikorruptionsbegehren: BMI-Chats erfordern rasche Aufklärung",
+      "twitter:description": "Postenschacher ist inakzeptabel – Justiz muss vor politischer Einflussnahme endlich geschützt werden"
+     },
+     "canonicalLink": "https://www.ots.at/presseaussendung/OTS_20220119_OTS0089/antikorruptionsbegehren-bmi-chats-erfordern-rasche-aufklaerung",
+     "property": {
+      "fb:admins": "100000800184779",
+      "fb:pages": [
+       "175957635776999",
+       "113528797561"
+      ],
+      "og:site_name": "OTS.at",
+      "og:title": "Antikorruptionsbegehren: BMI-Chats erfordern rasche Aufklärung",
+      "og:description": "Postenschacher ist inakzeptabel – Justiz muss vor politischer Einflussnahme endlich geschützt werden",
+      "og:url": "https://www.ots.at/presseaussendung/OTS_20220119_OTS0089/antikorruptionsbegehren-bmi-chats-erfordern-rasche-aufklaerung",
+      "og:type": "article",
+      "og:image": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.sm_h",
+      "og:image:type": "image/jpeg"
+     }
+    },
+    "key": "OTS_20220119_OTS0089",
+    "title": {
+     "content": "Antikorruptionsbegehren: BMI-Chats erfordern rasche Aufklärung",
+     "contenthtml": "Antikorruptionsbegehren: BMI-Chats erfordern rasche Aufklärung"
+    },
+    "article": [
+     {
+      "type": "text",
+      "content": "Utl.: Postenschacher ist inakzeptabel – Justiz muss vor politischer\n      Einflussnahme endlich geschützt werden =",
+      "contenthtml": "Utl.: Postenschacher ist inakzeptabel – Justiz muss vor politischer<br /> Einflussnahme endlich geschützt werden ="
+     },
+     {
+      "type": "text",
+      "content": "Wien (OTS) - Das Rechtsstaat & Anti-Korruptionsvolksbegehren sieht\nseine Forderungen durch die aktuellen Medienberichte zu den\n„BMI-Chats“ neuerlich bestätigt. Demnach würden Justiz bzw.\nStaatsanwaltschaften von politischen Netzwerken kontrolliert.",
+      "contenthtml": "Wien (OTS) - Das Rechtsstaat & Anti-Korruptionsvolksbegehren sieht<br /> seine Forderungen durch die aktuellen Medienberichte zu den<br /> „BMI-Chats“ neuerlich bestätigt. Demnach würden Justiz bzw.<br /> Staatsanwaltschaften von politischen Netzwerken kontrolliert."
+     },
+     {
+      "type": "text",
+      "content": "Unabhängigkeit der Justiz und Rechtsstaatlichkeit sind zentrale\nInhalte des Antikorruptionsbegehrens, zu denen bereits zahlreiche\nkonkrete Forderungen zur Verbesserung des Status quo ausgearbeitet\nund vorgestellt worden sind. „Im Sinne der Gewaltenteilung muss die\nJustiz vor politischer Einflussnahme geschützt werden. Politischer\nPostenschacher und von der Politik abhängige Karrieren sind nichts\nanderes als ein Angriff auf die Rechtsstaatlichkeit. Das muss endlich\naufhören und im konkreten Fall Konsequenzen haben“, sagt Proponent\nHeinz Mayer.",
+      "contenthtml": "Unabhängigkeit der Justiz und Rechtsstaatlichkeit sind zentrale<br /> Inhalte des Antikorruptionsbegehrens, zu denen bereits zahlreiche<br /> konkrete Forderungen zur Verbesserung des Status quo ausgearbeitet<br /> und vorgestellt worden sind. „Im Sinne der Gewaltenteilung muss die<br /> Justiz vor politischer Einflussnahme geschützt werden. Politischer<br /> Postenschacher und von der Politik abhängige Karrieren sind nichts<br /> anderes als ein Angriff auf die Rechtsstaatlichkeit. Das muss endlich<br /> aufhören und im konkreten Fall Konsequenzen haben“, sagt Proponent<br /> Heinz Mayer."
+     },
+     {
+      "type": "text",
+      "content": "Irmgard Griss ergänzt: „Die BMI Chats zeichnen ein höchst\nbesorgniserregendes Bild, in welcher Verfassung sich die sensibelsten\nInstitutionen unserer Republik befinden. Es braucht nun rasche und\nschonungslose Aufklärung – solche unsäglichen Zustände dürfen wir\nkeinesfalls hinnehmen. Auch ist es ein neuerlicher Beweis dafür, dass\ninsbesondere die vom Volksbegehren geforderte\nBundesstaatsanwaltschaft völlig frei von jeglicher politischen\nEinflussnahme sein muss.“",
+      "contenthtml": "Irmgard Griss ergänzt: „Die BMI Chats zeichnen ein höchst<br /> besorgniserregendes Bild, in welcher Verfassung sich die sensibelsten<br /> Institutionen unserer Republik befinden. Es braucht nun rasche und<br /> schonungslose Aufklärung – solche unsäglichen Zustände dürfen wir<br /> keinesfalls hinnehmen. Auch ist es ein neuerlicher Beweis dafür, dass<br /> insbesondere die vom Volksbegehren geforderte<br /> Bundesstaatsanwaltschaft völlig frei von jeglicher politischen<br /> Einflussnahme sein muss.“"
+     },
+     {
+      "type": "text",
+      "content": "Gewaltenteilung: Serbien vor Österreich",
+      "contenthtml": "Gewaltenteilung: Serbien vor Österreich"
+     },
+     {
+      "type": "text",
+      "content": "Am vergangenen Wochenende hat Serbien einen großen Schritt in\nRichtung Gewaltenteilung gesetzt: Mit einem beschlossenen „Rat der\nGerichtsbarkeit“ soll in Zukunft die Trennung von Politik und Justiz\nsichergestellt werden. Eine ähnliche Institution fehlt bislang\nhierzulande. „Österreich liegt in Punkto Gewaltenteilung folglich\nhinter Serbien, was einen unmissverständlichen Weckruf darstellt“, so\nHeinz Mayer abschließend. (Schluss)",
+      "contenthtml": "Am vergangenen Wochenende hat Serbien einen großen Schritt in<br /> Richtung Gewaltenteilung gesetzt: Mit einem beschlossenen „Rat der<br /> Gerichtsbarkeit“ soll in Zukunft die Trennung von Politik und Justiz<br /> sichergestellt werden. Eine ähnliche Institution fehlt bislang<br /> hierzulande. „Österreich liegt in Punkto Gewaltenteilung folglich<br /> hinter Serbien, was einen unmissverständlichen Weckruf darstellt“, so<br /> Heinz Mayer abschließend. (Schluss)"
+     },
+     {
+      "type": "inquiryHint",
+      "content": "Jan Hofmann, The Skills Group\n   E: hofmann@skills.at\n   M: +43 664 88236197",
+      "contenthtml": "Jan Hofmann, The Skills Group<br /> E: <a href=\"mailto:hofmann@skills.at\">hofmann@skills.at</a><br /> M: +43 664 88236197"
+     }
+    ],
+    "pressreleasenumber": "OTS0089",
+    "date": "2022-01-19",
+    "time": "11:46:00",
+    "timestamp": "1642589160",
+    "logoId": "12997",
+    "emittentName": "Antikorruptionsbegehren",
+    "emittentId": "34871",
+    "slugLine": "Justiz/Rechtsstaat/Volksbegehren/Gesellschaft/Antikorruption",
+    "articleHtml": "<p>Das Rechtsstaat &amp; Anti-Korruptionsvolksbegehren sieht seine Forderungen durch die aktuellen Medienberichte zu den „BMI-Chats“ neuerlich bestätigt. Demnach würden Justiz bzw. Staatsanwaltschaften von politischen Netzwerken kontrolliert. </p><p>Unabhängigkeit der Justiz und Rechtsstaatlichkeit sind zentrale Inhalte des Antikorruptionsbegehrens, zu denen bereits zahlreiche konkrete Forderungen zur Verbesserung des Status quo ausgearbeitet und vorgestellt worden sind. „<q cite=\"Heinz Mayer\">Im Sinne der Gewaltenteilung muss die Justiz vor politischer Einflussnahme geschützt werden. Politischer Postenschacher und von der Politik abhängige Karrieren sind nichts anderes als ein Angriff auf die Rechtsstaatlichkeit. Das muss endlich aufhören und im konkreten Fall Konsequenzen haben</q>“, sagt Proponent Heinz Mayer. </p><p>Irmgard Griss ergänzt: „<q cite=\"Irmgard Griss\">Die BMI Chats zeichnen ein höchst besorgniserregendes Bild, in welcher Verfassung sich die sensibelsten Institutionen unserer Republik befinden. Es braucht nun rasche und schonungslose Aufklärung – solche unsäglichen Zustände dürfen wir keinesfalls hinnehmen. Auch ist es ein neuerlicher Beweis dafür, dass insbesondere die vom Volksbegehren geforderte Bundesstaatsanwaltschaft völlig frei von jeglicher politischen Einflussnahme sein muss.</q>“ </p><p><b>Gewaltenteilung: Serbien vor Österreich</b></p><p>Am vergangenen Wochenende hat Serbien einen großen Schritt in Richtung Gewaltenteilung gesetzt: Mit einem beschlossenen „Rat der Gerichtsbarkeit“ soll in Zukunft die Trennung von Politik und Justiz sichergestellt werden. Eine ähnliche Institution fehlt bislang hierzulande. „<q cite=\"Heinz Mayer\">Österreich liegt in Punkto Gewaltenteilung folglich hinter Serbien, was einen unmissverständlichen Weckruf darstellt</q>“, so Heinz Mayer abschließend. (Schluss)</p>",
+    "inquiryHint": {
+     "content": "Jan Hofmann, The Skills Group\nE: hofmann@skills.at\nM: +43 664 88236197",
+     "contenthtml": "Jan Hofmann, The Skills Group<br /> E: <a href=\"mailto:hofmann@skills.at\">hofmann@skills.at</a><br /> M: +43 664 88236197"
+    },
+    "docsrc": "OTS",
+    "subtitle": {
+     "content": "Postenschacher ist inakzeptabel – Justiz muss vor politischer Einflussnahme endlich geschützt werden",
+     "contenthtml": "Postenschacher ist inakzeptabel – Justiz muss vor politischer Einflussnahme endlich geschützt werden"
+    },
+    "disclaimer": {
+     "content": "OTS-ORIGINALTEXT PRESSEAUSSENDUNG UNTER AUSSCHLIESSLICHER\nINHALTLICHER VERANTWORTUNG DES AUSSENDERS - WWW.OTS.AT",
+     "contenthtml": "OTS-ORIGINALTEXT PRESSEAUSSENDUNG UNTER AUSSCHLIESSLICHER<br /> INHALTLICHER VERANTWORTUNG DES AUSSENDERS - <a href=\"https://WWW.OTS.AT\" target=\"_blank\">WWW.OTS.AT</a>"
+    },
+    "lead": {
+     "content": "Postenschacher ist inakzeptabel – Justiz muss vor politischer Einflussnahme endlich geschützt werden",
+     "contenthtml": "Postenschacher ist inakzeptabel – Justiz muss vor politischer Einflussnahme endlich geschützt werden"
+    },
+    "channel": [
+     {
+      "name": "Politik",
+      "slug": "politik"
+     },
+     {
+      "name": "Chronik",
+      "slug": "chronik"
+     }
+    ],
+    "geo": {
+     "fulladdressline": {
+      "content": "Perlhofgasse 2b/1/20,\n 2372 Gießhübl,\n Wien,\n Österreich",
+      "contenthtml": "Perlhofgasse 2b/1/20,<br /> 2372 Gießhübl,<br /> Wien,<br /> Österreich"
+     }
+    }
+   }
+  },
+  "h": {},
+  "s": 200,
+  "st": "OK",
+  "u": "https://core2023.ots.at/api/v1/pressrelease/OTS_20220119_OTS0089",
+  "rt": "json"
+ },
+ "__nghData__": [
+  {},
+  {
+   "n": {
+    "2": "hfn4"
+   }
+  },
+  {
+   "t": {
+    "0": "t4",
+    "4": "t5",
+    "6": "t6",
+    "7": "t7",
+    "8": "t8",
+    "10": "t9",
+    "12": "t12",
+    "13": "t13",
+    "14": "t14",
+    "16": "t15",
+    "17": "t16"
+   },
+   "c": {
+    "0": [],
+    "4": [
+     {
+      "i": "t5",
+      "r": 1
+     }
+    ],
+    "6": [],
+    "7": [
+     {
+      "i": "t7",
+      "r": 1
+     }
+    ],
+    "8": [],
+    "10": [
+     {
+      "i": "t9",
+      "r": 2,
+      "t": {
+       "0": "t10"
+      },
+      "c": {
+       "0": [
+        {
+         "i": "t4",
+         "r": 1,
+         "t": {
+          "0": "t11"
+         },
+         "c": {
+          "0": []
+         }
+        }
+       ]
+      }
+     }
+    ],
+    "12": [],
+    "13": [],
+    "14": [
+     {
+      "i": "t14",
+      "r": 1
+     }
+    ],
+    "16": [],
+    "17": [
+     {
+      "i": "t16",
+      "r": 1,
+      "t": {
+       "1": "t17"
+      },
+      "c": {
+       "1": []
+      },
+      "n": {
+       "3": "0fn"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": {
+    "1": "0f",
+    "7": "6fn",
+    "15": "14fnfn2fnf",
+    "16": "15f",
+    "17": "14fnfn2fn4fn3",
+    "22": "21f",
+    "27": "26f",
+    "32": "31f",
+    "37": "36f",
+    "42": "41f"
+   },
+   "t": {
+    "4": "t1",
+    "7": "t2",
+    "8": "t3"
+   },
+   "c": {
+    "4": [],
+    "7": [
+     {
+      "i": "t2",
+      "r": 1,
+      "n": {
+       "1": "0f"
+      }
+     }
+    ],
+    "8": []
+   }
+  },
+  {
+   "n": {
+    "2": "hfn",
+    "5": "hfn2"
+   }
+  },
+  {
+   "t": {
+    "60": "t19"
+   },
+   "c": {
+    "60": [
+     {
+      "i": "t19",
+      "r": 2,
+      "x": 8
+     }
+    ]
+   },
+   "n": {
+    "73": "72fnf"
+   }
+  },
+  {
+   "t": {
+    "0": "t0",
+    "2": "t18"
+   },
+   "c": {
+    "0": [
+     {
+      "i": "t0",
+      "r": 1
+     }
+    ],
+    "1": [
+     {
+      "i": "c3445284292",
+      "r": 1
+     }
+    ],
+    "2": [
+     {
+      "i": "t18",
+      "r": 1
+     }
+    ]
+   }
+  }
+ ]
+}

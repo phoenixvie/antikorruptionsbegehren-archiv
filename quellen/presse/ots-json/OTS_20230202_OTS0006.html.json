@@ -1,0 +1,463 @@
+{
+ "3023957592": {
+  "b": {
+   "error": [],
+   "meta": {
+    "endpoint": "emittentNew",
+    "emittentId": "34871",
+    "query": "",
+    "maxCountPerPage": 15,
+    "page": 1,
+    "totalPages": 1,
+    "count": 1,
+    "totalCount": 1,
+    "fromCache": true
+   },
+   "result": [
+    {
+     "id": "fe1408e1-f537-468a-950f-6307aca92263",
+     "name": "Antikorruptionsbegehren",
+     "presskitId": "34871",
+     "status": "APPROVED",
+     "logo": {
+      "id": "a143e822-60c8-4d47-96b6-5dcfc4eb7139",
+      "logoId": "12997",
+      "filename": null,
+      "format": "GIF",
+      "logoUrls": {
+       "SM_W": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.sm_w",
+       "MD_H": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.md_h",
+       "XXS_W": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xxs_w",
+       "XL_W": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xl_w",
+       "SM_H": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.sm_h",
+       "XXS_Q": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xxs_q",
+       "ORIGINAL": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.original",
+       "XL_Q": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xl_q",
+       "LG_W": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.lg_w",
+       "XS_Q": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xs_q",
+       "MD_W": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.md_w",
+       "MD_Q": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.md_q",
+       "XL_H": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xl_h",
+       "LG_H": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.lg_h",
+       "XXS_H": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xxs_h",
+       "SM_Q": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.sm_q",
+       "XS_W": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xs_w",
+       "LG_Q": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.lg_q",
+       "XS_H": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xs_h"
+      }
+     },
+     "logoLinkUrl": null,
+     "industry": "20000575",
+     "companyInformation": {
+      "contacts": null,
+      "socialMedia": [],
+      "additionalLinks": [],
+      "info": "",
+      "empty": true
+     },
+     "contactPersons": [],
+     "valid": true,
+     "slug": "antikorruptionsbegehren"
+    }
+   ]
+  },
+  "h": {},
+  "s": 200,
+  "st": "OK",
+  "u": "https://core2023.ots.at/api/v1/emittentNew?emittentId=34871",
+  "rt": "json"
+ },
+ "3867567582": {
+  "b": {
+   "error": [],
+   "meta": {
+    "endpoint": "pressrelease",
+    "schluessel": "OTS_20230202_OTS0006",
+    "fromCache": true
+   },
+   "result": {
+    "titleSlug": "antikorruptionsbegehren-trotz-internationalem-absturz-nationale-anti-korruptionsstrategie-und-bak-so-gut-wie-unbekannt",
+    "emittentSlug": "antikorruptionsbegehren",
+    "keywords": [
+     "Gesellschaft",
+     "Bundesregierung",
+     "Justiz",
+     "Parlament",
+     "Recht",
+     "Politik",
+     "-",
+     "Justiz, Kriminalität"
+    ],
+    "type": "TEXT",
+    "quote": [
+     {
+      "content": "Die Ergebnisse des CPI und der Gallup-Umfrage können nur als Handlungsaufforderung der österreichischen Bevölkerung an die Politik verstanden werden. Wenn Skandale ohne Konsequenzen bleiben, leidet die Glaubwürdigkeit der demokratischen Institutionen: Seit Oktober 2021 ist die Zufriedenheit mit der Arbeit der Bundesregierung sukzessive gesunken, die Mehrheit zweifelt am politischen System. Korruptionsbekämpfung zählt neben Inflation, Energiekrise, Gesundheit, Pflege und Pensionen zu den dringendsten Anliegen für die Menschen im Land",
+      "contenthtml": "Die Ergebnisse des CPI und der Gallup-Umfrage können nur als Handlungsaufforderung der österreichischen Bevölkerung an die Politik verstanden werden. Wenn Skandale ohne Konsequenzen bleiben, leidet die Glaubwürdigkeit der demokratischen Institutionen: Seit Oktober 2021 ist die Zufriedenheit mit der Arbeit der Bundesregierung sukzessive gesunken, die Mehrheit zweifelt am politischen System. Korruptionsbekämpfung zählt neben Inflation, Energiekrise, Gesundheit, Pflege und Pensionen zu den dringendsten Anliegen für die Menschen im Land",
+      "author": "Andrea Fronaschütz, Institutsleiterin von Gallup"
+     },
+     {
+      "content": "Die Umfrage zeigt deutlich: das Vertrauen in Bundesregierung und Politik ist weiter stark beschädigt. Es braucht nun einen klaren Kurswechsel auch bei den größeren Vorhaben der Korruptionsbekämpfung. Die Vorschläge liegen seit über eineinhalb Jahren auf dem Tisch, die Bundesregierung muss endlich einen umfassenden Schwerpunkt in der Korruptionsbekämpfung setzen",
+      "contenthtml": "Die Umfrage zeigt deutlich: das Vertrauen in Bundesregierung und Politik ist weiter stark beschädigt. Es braucht nun einen klaren Kurswechsel auch bei den größeren Vorhaben der Korruptionsbekämpfung. Die Vorschläge liegen seit über eineinhalb Jahren auf dem Tisch, die Bundesregierung muss endlich einen umfassenden Schwerpunkt in der Korruptionsbekämpfung setzen",
+      "author": "Heinz Mayer, Proponent des Rechtsstaat- und Anti-Korruptionsvolksbegehrens"
+     }
+    ],
+    "customerCode": "SKI",
+    "articlePrefix": "Wien (OTS) -",
+    "logopath": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.sm_h",
+    "htmlMeta": {
+     "title": "Antikorruptionsbegehren: „Trotz internationalem Absturz – Nationale Anti-Korruptionsstrategie und BAK so gut wie unbekannt.“",
+     "name": {
+      "description": "",
+      "keywords": "Gesellschaft, Bundesregierung, Justiz, Parlament, Recht, APA, OTS, APA-OTS",
+      "apple-itunes-app": "app-id=360706674",
+      "twitter:card": "summary",
+      "twitter:image": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.sm_h",
+      "twitter:site": "@apaots",
+      "twitter:url": "https://www.ots.at/presseaussendung/OTS_20230202_OTS0006/antikorruptionsbegehren-trotz-internationalem-absturz-nationale-anti-korruptionsstrategie-und-bak-so-gut-wie-unbekannt",
+      "twitter:title": "Antikorruptionsbegehren: „Trotz internationalem Absturz – Nationale Anti-Korruptionsstrategie und BAK so gut wie unbekannt.“",
+      "twitter:description": "Aktuelle Umfrage zeigt: Jeder Zweite glaubt, Mitglieder der Bundesregierung seien anfällig für Korruption."
+     },
+     "canonicalLink": "https://www.ots.at/presseaussendung/OTS_20230202_OTS0006/antikorruptionsbegehren-trotz-internationalem-absturz-nationale-anti-korruptionsstrategie-und-bak-so-gut-wie-unbekannt",
+     "property": {
+      "fb:admins": "100000800184779",
+      "fb:pages": [
+       "175957635776999",
+       "113528797561"
+      ],
+      "og:site_name": "OTS.at",
+      "og:title": "Antikorruptionsbegehren: „Trotz internationalem Absturz – Nationale Anti-Korruptionsstrategie und BAK so gut wie unbekannt.“",
+      "og:description": "Aktuelle Umfrage zeigt: Jeder Zweite glaubt, Mitglieder der Bundesregierung seien anfällig für Korruption.",
+      "og:url": "https://www.ots.at/presseaussendung/OTS_20230202_OTS0006/antikorruptionsbegehren-trotz-internationalem-absturz-nationale-anti-korruptionsstrategie-und-bak-so-gut-wie-unbekannt",
+      "og:type": "article",
+      "og:image": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.sm_h",
+      "og:image:type": "image/jpeg"
+     }
+    },
+    "key": "OTS_20230202_OTS0006",
+    "title": {
+     "content": "Antikorruptionsbegehren: „Trotz internationalem Absturz – Nationale Anti-Korruptionsstrategie und BAK so gut wie unbekannt.“",
+     "contenthtml": "Antikorruptionsbegehren: „Trotz internationalem Absturz – Nationale Anti-Korruptionsstrategie und BAK so gut wie unbekannt.“"
+    },
+    "article": [
+     {
+      "type": "text",
+      "content": "Utl.: Aktuelle Umfrage zeigt: Jeder Zweite glaubt, Mitglieder der\n      Bundesregierung seien anfällig für Korruption. =",
+      "contenthtml": "Utl.: Aktuelle Umfrage zeigt: Jeder Zweite glaubt, Mitglieder der<br /> Bundesregierung seien anfällig für Korruption. ="
+     },
+     {
+      "type": "text",
+      "content": "Wien (OTS) - Das Vertrauen der österreichischen Bevölkerung in ihre\npolitischen Vertreterinnen und Vertreter ist dramatisch gering,\ngleichzeitig wächst der Unmut über Korruption – das zeigt eine\naktuelle Umfrage des [Gallup Instituts]\n(https://www.gallup.at/de/home/)*. Das Rechtsstaat und\nAnti-Korruptionsvolksbegehren fordert von der Bundesregierung bereits\nseit eineinhalb Jahren einen nachhaltigen Schwerpunkt bei der\nKorruptionsbekämpfung, bisher blieben die „großen Brocken“ der\ndrängenden Reformen allerdings aus.",
+      "contenthtml": "Wien (OTS) - Das Vertrauen der österreichischen Bevölkerung in ihre<br /> politischen Vertreterinnen und Vertreter ist dramatisch gering,<br /> gleichzeitig wächst der Unmut über Korruption – das zeigt eine<br /> aktuelle Umfrage des [Gallup Instituts]<br /> (<a href=\"https://www.gallup.at/de/home/\" target=\"_blank\">https://www.gallup.at/de/home/</a>)*. Das Rechtsstaat und<br /> Anti-Korruptionsvolksbegehren fordert von der Bundesregierung bereits<br /> seit eineinhalb Jahren einen nachhaltigen Schwerpunkt bei der<br /> Korruptionsbekämpfung, bisher blieben die „großen Brocken“ der<br /> drängenden Reformen allerdings aus."
+     },
+     {
+      "type": "text",
+      "content": "Das Gallup Institut hat vom 15. Dezember 2022 bis 8. Jänner 2023\neine repräsentative Umfrage unter 1.000 Österreicherinnen und\nÖsterreichern zu ihrer Einstellung in Sachen Korruption durchgeführt.\nDie Ergebnisse bestätigen die Forderungen des\nAntikorruptionsbegehrens deutlich: So sprechen sich etwa 80 Prozent\ndafür aus, dass Korruption bereits in seinen Ansätzen bekämpft werden\nsollte.",
+      "contenthtml": "Das Gallup Institut hat vom 15. Dezember 2022 bis 8. Jänner 2023<br /> eine repräsentative Umfrage unter 1.000 Österreicherinnen und<br /> Österreichern zu ihrer Einstellung in Sachen Korruption durchgeführt.<br /> Die Ergebnisse bestätigen die Forderungen des<br /> Antikorruptionsbegehrens deutlich: So sprechen sich etwa 80 Prozent<br /> dafür aus, dass Korruption bereits in seinen Ansätzen bekämpft werden<br /> sollte."
+     },
+     {
+      "type": "text",
+      "content": "Kurswechsel bei Korruptionsbekämpfung gefordert",
+      "contenthtml": "Kurswechsel bei Korruptionsbekämpfung gefordert"
+     },
+     {
+      "type": "text",
+      "content": "Diese Haltung geht mit einem sehr geringen Vertrauen in politische\nMandatsträger einher: So sind rund 50 Prozent aller Befragten der\nMeinung, Mitglieder der Bundesregierung seien „sehr anfällig“ oder\n„anfällig“ für Korruption, bei den Nationalräten sind es 43 Prozent.\n„Die Umfrage zeigt deutlich: das Vertrauen in Bundesregierung und\nPolitik ist weiter stark beschädigt. Es braucht nun einen klaren\nKurswechsel auch bei den größeren Vorhaben der Korruptionsbekämpfung.\nDie Vorschläge liegen seit über eineinhalb Jahren auf dem Tisch, die\nBundesregierung muss endlich einen umfassenden Schwerpunkt in der\nKorruptionsbekämpfung setzen“, sagt Heinz Mayer, Proponent des\nRechtsstaat- und Anti-Korruptionsvolksbegehrens.",
+      "contenthtml": "Diese Haltung geht mit einem sehr geringen Vertrauen in politische<br /> Mandatsträger einher: So sind rund 50 Prozent aller Befragten der<br /> Meinung, Mitglieder der Bundesregierung seien „sehr anfällig“ oder<br /> „anfällig“ für Korruption, bei den Nationalräten sind es 43 Prozent.<br /> „Die Umfrage zeigt deutlich: das Vertrauen in Bundesregierung und<br /> Politik ist weiter stark beschädigt. Es braucht nun einen klaren<br /> Kurswechsel auch bei den größeren Vorhaben der Korruptionsbekämpfung.<br /> Die Vorschläge liegen seit über eineinhalb Jahren auf dem Tisch, die<br /> Bundesregierung muss endlich einen umfassenden Schwerpunkt in der<br /> Korruptionsbekämpfung setzen“, sagt Heinz Mayer, Proponent des<br /> Rechtsstaat- und Anti-Korruptionsvolksbegehrens."
+     },
+     {
+      "type": "text",
+      "content": "Die Ergebnisse von Gallup decken sich mit dem Negativtrend\nÖsterreichs im jüngsten Bericht der Staatengruppe gegen Korruption\ndes Europarates (GRECO) sowie im aktuellen\nKorruptionswahrnehmungsindex (CPI) von Transparency International.\nDarin rutschte Österreich vom 13. auf den 22. Platz ab und zählt\ndamit – im Beobachtungszeitraum der letzten fünf Jahre und von ca.\n180 Ländern – zu den fünf Staaten mit dem größten Abstieg.",
+      "contenthtml": "Die Ergebnisse von Gallup decken sich mit dem Negativtrend<br /> Österreichs im jüngsten Bericht der Staatengruppe gegen Korruption<br /> des Europarates (GRECO) sowie im aktuellen<br /> Korruptionswahrnehmungsindex (CPI) von Transparency International.<br /> Darin rutschte Österreich vom 13. auf den 22. Platz ab und zählt<br /> damit – im Beobachtungszeitraum der letzten fünf Jahre und von ca.<br /> 180 Ländern – zu den fünf Staaten mit dem größten Abstieg."
+     },
+     {
+      "type": "text",
+      "content": "Viele Antikorruptions-Institutionen werden kaum wahrgenommen",
+      "contenthtml": "Viele Antikorruptions-Institutionen werden kaum wahrgenommen"
+     },
+     {
+      "type": "text",
+      "content": "„Die Ergebnisse des CPI und der Gallup-Umfrage können nur als\nHandlungsaufforderung der österreichischen Bevölkerung an die Politik\nverstanden werden. Wenn Skandale ohne Konsequenzen bleiben, leidet\ndie Glaubwürdigkeit der demokratischen Institutionen: Seit Oktober\n2021 ist die Zufriedenheit mit der Arbeit der Bundesregierung\nsukzessive gesunken, die Mehrheit zweifelt am politischen System.\nKorruptionsbekämpfung zählt neben Inflation, Energiekrise,\nGesundheit, Pflege und Pensionen zu den dringendsten Anliegen für die\nMenschen im Land“, so Andrea Fronaschütz, Institutsleiterin von\nGallup.",
+      "contenthtml": "„Die Ergebnisse des CPI und der Gallup-Umfrage können nur als<br /> Handlungsaufforderung der österreichischen Bevölkerung an die Politik<br /> verstanden werden. Wenn Skandale ohne Konsequenzen bleiben, leidet<br /> die Glaubwürdigkeit der demokratischen Institutionen: Seit Oktober<br /> 2021 ist die Zufriedenheit mit der Arbeit der Bundesregierung<br /> sukzessive gesunken, die Mehrheit zweifelt am politischen System.<br /> Korruptionsbekämpfung zählt neben Inflation, Energiekrise,<br /> Gesundheit, Pflege und Pensionen zu den dringendsten Anliegen für die<br /> Menschen im Land“, so Andrea Fronaschütz, Institutsleiterin von<br /> Gallup."
+     },
+     {
+      "type": "text",
+      "content": "Erst jüngst am Welt-Antikorruptionstag, 9. Dezember 2022, hat sich\ndie vom Volksbegehren ins Leben gerufene „[Allianz gegen Korruption]\n(https://www.ots.at/presseaussendung/OTS_20211207_OTS0144/antikorrupt\nionsbegehren-breite-allianz-gegen-machtmissbrauch-bild)“ in einem\noffenen Brief erneut an die Politik gewandt. Abseits von\nAnkündigungen und Lippenbekenntnissen bleiben handfeste Fortschritte\nin den großen Themen der Korruptionsbekämpfung jedoch aus. Auch bei\nder Bekanntheit von Antikorruptions-Institutionen gibt es viel Luft\nnach oben. So ist die Nationale Anti-Korruptionsstrategie faktisch\nunbekannt: Fast drei Viertel der Österreicher und Österreichinnen\ngeben an, diese „nicht“ oder „nur den Namen“ zu kennen. Beim\nBundesamt zur Korruptionsprävention und -bekämpfung (BAK) sind es\nbeinahe zwei Drittel.",
+      "contenthtml": "Erst jüngst am Welt-Antikorruptionstag, 9. Dezember 2022, hat sich<br /> die vom Volksbegehren ins Leben gerufene „[Allianz gegen Korruption]<br /> (<a href=\"https://www.ots.at/presseaussendung/OTS_20211207_OTS0144/antikorrupt\" target=\"_blank\">https://www.ots.at/presseaussendung/OTS_20211207_OTS0144/antikorrupt</a><br /> ionsbegehren-breite-allianz-gegen-machtmissbrauch-bild)“ in einem<br /> offenen Brief erneut an die Politik gewandt. Abseits von<br /> Ankündigungen und Lippenbekenntnissen bleiben handfeste Fortschritte<br /> in den großen Themen der Korruptionsbekämpfung jedoch aus. Auch bei<br /> der Bekanntheit von Antikorruptions-Institutionen gibt es viel Luft<br /> nach oben. So ist die Nationale Anti-Korruptionsstrategie faktisch<br /> unbekannt: Fast drei Viertel der Österreicher und Österreichinnen<br /> geben an, diese „nicht“ oder „nur den Namen“ zu kennen. Beim<br /> Bundesamt zur Korruptionsprävention und -bekämpfung (BAK) sind es<br /> beinahe zwei Drittel."
+     },
+     {
+      "type": "text",
+      "content": "* 1000 Personen repräsentativ für die österreichische Bevölkerung\nab 14 Jahren (Methode: Computer-Assisted Personal Interviews (CAPI)\nim Gallup Omnibus, Auffüllen von demographischen Quoten mittels\nOnline-Interviews, durchgeführt zwischen 15. Dezember 2022 und 8.\nJänner 2023)",
+      "contenthtml": "* 1000 Personen repräsentativ für die österreichische Bevölkerung<br /> ab 14 Jahren (Methode: Computer-Assisted Personal Interviews (CAPI)<br /> im Gallup Omnibus, Auffüllen von demographischen Quoten mittels<br /> Online-Interviews, durchgeführt zwischen 15. Dezember 2022 und 8.<br /> Jänner 2023)"
+     },
+     {
+      "type": "text",
+      "content": "Downloads",
+      "contenthtml": "Downloads"
+     },
+     {
+      "type": "text",
+      "content": "Einige ausgewählte Ergebnisse der Gallup-Umfrage können Sie unter\n[diesem Link] (https://we.tl/t-EBUDCEjqDe) herunterladen.",
+      "contenthtml": "Einige ausgewählte Ergebnisse der Gallup-Umfrage können Sie unter<br /> [diesem Link] (https://we.tl/t-EBUDCEjqDe) herunterladen."
+     },
+     {
+      "type": "inquiryHint",
+      "content": "Jan Hofmann, The Skills Group \n   E: hofmann@skills.at \n   M: +43 664 88236197",
+      "contenthtml": "Jan Hofmann, The Skills Group <br /> E: <a href=\"mailto:hofmann@skills.at\">hofmann@skills.at</a> <br /> M: +43 664 88236197"
+     }
+    ],
+    "pressreleasenumber": "OTS0006",
+    "date": "2023-02-02",
+    "time": "06:00:03",
+    "timestamp": "1675314003",
+    "logoId": "12997",
+    "emittentName": "Antikorruptionsbegehren",
+    "emittentId": "34871",
+    "slugLine": "Gesellschaft/Bundesregierung/Justiz/Parlament/Recht",
+    "articleHtml": "<p>Das Vertrauen der österreichischen Bevölkerung in ihre politischen Vertreterinnen und Vertreter ist dramatisch gering, gleichzeitig wächst der Unmut über Korruption – das zeigt eine aktuelle Umfrage des <a target=\"_blank\" href=\"https://www.gallup.at/de/home/\">Gallup Instituts</a>*. Das <i>Rechtsstaat und Anti-Korruptionsvolksbegehren</i> fordert von der Bundesregierung bereits seit eineinhalb Jahren einen nachhaltigen Schwerpunkt bei der Korruptionsbekämpfung, bisher blieben die „großen Brocken“ der drängenden Reformen allerdings aus.&nbsp;</p><p>Das Gallup Institut hat vom 15. Dezember 2022 bis 8. Jänner 2023 eine repräsentative Umfrage unter 1.000 Österreicherinnen und Österreichern zu ihrer Einstellung in Sachen Korruption durchgeführt. Die Ergebnisse bestätigen die Forderungen des Antikorruptionsbegehrens deutlich: So sprechen sich etwa 80 Prozent dafür aus, dass Korruption bereits in seinen Ansätzen bekämpft werden sollte.&nbsp;&nbsp;</p><p><b>Kurswechsel bei Korruptionsbekämpfung gefordert</b>&nbsp;</p><p>Diese Haltung geht mit einem sehr geringen Vertrauen in politische Mandatsträger einher: So sind rund 50 Prozent aller Befragten der Meinung, Mitglieder der Bundesregierung seien „sehr anfällig“ oder „anfällig“ für Korruption, bei den Nationalräten sind es 43 Prozent. „<q cite=\"Heinz Mayer, Proponent des Rechtsstaat- und Anti-Korruptionsvolksbegehrens\">Die Umfrage zeigt deutlich: das Vertrauen in Bundesregierung und Politik ist weiter stark beschädigt. Es braucht nun einen klaren Kurswechsel auch bei den größeren Vorhaben der Korruptionsbekämpfung. Die Vorschläge liegen seit über eineinhalb Jahren auf dem Tisch, die Bundesregierung muss endlich einen umfassenden Schwerpunkt in der Korruptionsbekämpfung setzen</q>“, sagt Heinz Mayer, Proponent des Rechtsstaat- und Anti-Korruptionsvolksbegehrens.&nbsp;&nbsp;</p><p>Die Ergebnisse von Gallup decken sich mit dem Negativtrend Österreichs im jüngsten Bericht der Staatengruppe gegen Korruption des Europarates (GRECO) sowie im aktuellen Korruptionswahrnehmungsindex (CPI) von Transparency International. Darin rutschte Österreich vom 13. auf den 22. Platz ab und zählt damit – im Beobachtungszeitraum der letzten fünf Jahre und von ca. 180 Ländern – zu den fünf Staaten mit dem größten Abstieg.&nbsp;&nbsp;</p><p><b>Viele Antikorruptions-Institutionen werden kaum wahrgenommen</b><b>&nbsp;</b></p><p>„<q cite=\"Andrea Fronaschütz, Institutsleiterin von Gallup\">Die Ergebnisse des CPI und der Gallup-Umfrage können nur als Handlungsaufforderung der österreichischen Bevölkerung an die Politik verstanden werden. Wenn Skandale ohne Konsequenzen bleiben, leidet die Glaubwürdigkeit der demokratischen Institutionen: Seit Oktober 2021 ist die Zufriedenheit mit der Arbeit der Bundesregierung sukzessive gesunken, die Mehrheit zweifelt am politischen System. Korruptionsbekämpfung zählt neben Inflation, Energiekrise, Gesundheit, Pflege und Pensionen zu den dringendsten Anliegen für die Menschen im Land</q>“, so Andrea Fronaschütz, Institutsleiterin von Gallup.&nbsp;&nbsp;</p><p>Erst jüngst am Welt-Antikorruptionstag, 9. Dezember 2022, hat sich die vom Volksbegehren ins Leben gerufene „<a target=\"_blank\" href=\"https://www.ots.at/presseaussendung/OTS_20211207_OTS0144/antikorruptionsbegehren-breite-allianz-gegen-machtmissbrauch-bild\">Allianz gegen Korruption</a>“ in einem offenen Brief erneut an die Politik gewandt. Abseits von Ankündigungen und Lippenbekenntnissen bleiben handfeste Fortschritte in den großen Themen der Korruptionsbekämpfung jedoch aus. Auch bei der Bekanntheit von Antikorruptions-Institutionen gibt es viel Luft nach oben. So ist die Nationale Anti-Korruptionsstrategie faktisch unbekannt: Fast drei Viertel der Österreicher und Österreichinnen geben an, diese „nicht“ oder „nur den Namen“ zu kennen. Beim Bundesamt zur Korruptionsprävention und -bekämpfung (BAK) sind es beinahe zwei Drittel.&nbsp;</p><p>* <i>1000 Personen repräsentativ für die österreichische Bevölkerung ab 14 Jahren (Methode: Computer-Assisted Personal Interviews (CAPI) im Gallup Omnibus, Auffüllen von demographischen Quoten mittels Online-Interviews, durchgeführt zwischen 15. Dezember 2022 und 8. Jänner 2023)</i><b>&nbsp;</b><br></p><p><b>Downloads</b>&nbsp;</p><p>Einige ausgewählte Ergebnisse der Gallup-Umfrage können Sie unter <u><a target=\"_blank\" href=\"https://we.tl/t-EBUDCEjqDe\">diesem Link</a></u> herunterladen.</p>",
+    "inquiryHint": {
+     "content": "Jan Hofmann, The Skills Group \nE: hofmann@skills.at \nM: +43 664 88236197",
+     "contenthtml": "Jan Hofmann, The Skills Group <br /> E: <a href=\"mailto:hofmann@skills.at\">hofmann@skills.at</a> <br /> M: +43 664 88236197"
+    },
+    "docsrc": "OTS",
+    "subtitle": {
+     "content": "Aktuelle Umfrage zeigt: Jeder Zweite glaubt, Mitglieder der Bundesregierung seien anfällig für Korruption.",
+     "contenthtml": "Aktuelle Umfrage zeigt: Jeder Zweite glaubt, Mitglieder der Bundesregierung seien anfällig für Korruption."
+    },
+    "disclaimer": {
+     "content": "OTS-ORIGINALTEXT PRESSEAUSSENDUNG UNTER AUSSCHLIESSLICHER\nINHALTLICHER VERANTWORTUNG DES AUSSENDERS - WWW.OTS.AT",
+     "contenthtml": "OTS-ORIGINALTEXT PRESSEAUSSENDUNG UNTER AUSSCHLIESSLICHER<br /> INHALTLICHER VERANTWORTUNG DES AUSSENDERS - <a href=\"https://WWW.OTS.AT\" target=\"_blank\">WWW.OTS.AT</a>"
+    },
+    "lead": {
+     "content": "Aktuelle Umfrage zeigt: Jeder Zweite glaubt, Mitglieder der Bundesregierung seien anfällig für Korruption.",
+     "contenthtml": "Aktuelle Umfrage zeigt: Jeder Zweite glaubt, Mitglieder der Bundesregierung seien anfällig für Korruption."
+    },
+    "channel": [
+     {
+      "name": "Politik",
+      "slug": "politik"
+     },
+     {
+      "name": "Chronik",
+      "slug": "chronik"
+     }
+    ],
+    "geo": {
+     "fulladdressline": {
+      "content": "Perlhofgasse 2b/1/20,\n 2372 Gießhübl,\n Wien,\n Österreich",
+      "contenthtml": "Perlhofgasse 2b/1/20,<br /> 2372 Gießhübl,<br /> Wien,<br /> Österreich"
+     }
+    },
+    "attachment": {
+     "PDF_20230202_OTS0006_0": {
+      "file": {
+       "original": {
+        "url": "https://core2023.ots.at/api/v1/file/2023/02/02/OTS/OTS_20230202_OTS0006_1675314037.pdf",
+        "extension": "pdf",
+        "filesize": "614.7KB"
+       },
+       "preview": {
+        "small": {
+         "url": "https://core2023.ots.at/api/v1/file/2023/02/02/OTS/OTS_20230202_OTS0006.layout_1675314037_small.jpg",
+         "ratio": 1.78
+        },
+        "medium": {
+         "url": "https://core2023.ots.at/api/v1/file/2023/02/02/OTS/OTS_20230202_OTS0006.layout_1675314037_medium.jpg",
+         "ratio": 1.78
+        },
+        "large": {
+         "url": "https://core2023.ots.at/api/v1/file/2023/02/02/OTS/OTS_20230202_OTS0006.layout_1675314037_large.jpg",
+         "ratio": 1.78
+        }
+       }
+      },
+      "type": "PDF",
+      "key": "PDF_20230202_OTS0006_0",
+      "article": [
+       {
+        "type": "text",
+        "content": "Gallup Umfrage Korruption",
+        "contenthtml": "Gallup Umfrage Korruption"
+       }
+      ],
+      "date": "2023-02-02",
+      "time": "06:00:03",
+      "timestamp": "1675314003"
+     }
+    }
+   }
+  },
+  "h": {},
+  "s": 200,
+  "st": "OK",
+  "u": "https://core2023.ots.at/api/v1/pressrelease/OTS_20230202_OTS0006",
+  "rt": "json"
+ },
+ "__nghData__": [
+  {},
+  {
+   "n": {
+    "2": "hfn4"
+   }
+  },
+  {
+   "t": {
+    "0": "t4",
+    "4": "t5",
+    "6": "t6",
+    "7": "t7",
+    "8": "t8",
+    "10": "t9",
+    "12": "t12",
+    "13": "t13",
+    "14": "t14",
+    "16": "t15",
+    "17": "t16"
+   },
+   "c": {
+    "0": [],
+    "4": [
+     {
+      "i": "t5",
+      "r": 1
+     }
+    ],
+    "6": [],
+    "7": [
+     {
+      "i": "t7",
+      "r": 1
+     }
+    ],
+    "8": [],
+    "10": [
+     {
+      "i": "t9",
+      "r": 2,
+      "t": {
+       "0": "t10"
+      },
+      "c": {
+       "0": [
+        {
+         "i": "t4",
+         "r": 1,
+         "t": {
+          "0": "t11"
+         },
+         "c": {
+          "0": []
+         }
+        }
+       ]
+      }
+     }
+    ],
+    "12": [],
+    "13": [],
+    "14": [
+     {
+      "i": "t14",
+      "r": 1
+     }
+    ],
+    "16": [],
+    "17": [
+     {
+      "i": "t16",
+      "r": 1,
+      "t": {
+       "1": "t17"
+      },
+      "c": {
+       "1": []
+      },
+      "n": {
+       "3": "0fn"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": {
+    "1": "0f",
+    "7": "6fn",
+    "15": "14fnfn2fnf",
+    "16": "15f",
+    "17": "14fnfn2fn4fn3",
+    "22": "21f",
+    "27": "26f",
+    "32": "31f",
+    "37": "36f",
+    "42": "41f"
+   },
+   "t": {
+    "4": "t1",
+    "7": "t2",
+    "8": "t3"
+   },
+   "c": {
+    "4": [],
+    "7": [
+     {
+      "i": "t2",
+      "r": 1,
+      "n": {
+       "1": "0f"
+      }
+     }
+    ],
+    "8": []
+   }
+  },
+  {
+   "n": {
+    "2": "hfn",
+    "5": "hfn2"
+   }
+  },
+  {
+   "t": {
+    "60": "t91"
+   },
+   "c": {
+    "60": [
+     {
+      "i": "t91",
+      "r": 2,
+      "x": 8
+     }
+    ]
+   },
+   "n": {
+    "73": "72fnf"
+   }
+  },
+  {
+   "t": {
+    "0": "t0",
+    "2": "t90"
+   },
+   "c": {
+    "0": [
+     {
+      "i": "t0",
+      "r": 1
+     }
+    ],
+    "1": [
+     {
+      "i": "c3445284292",
+      "r": 1
+     }
+    ],
+    "2": [
+     {
+      "i": "t90",
+      "r": 1
+     }
+    ]
+   }
+  }
+ ]
+}

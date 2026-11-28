@@ -1,0 +1,427 @@
+{
+ "3023957592": {
+  "b": {
+   "error": [],
+   "meta": {
+    "endpoint": "emittentNew",
+    "emittentId": "34871",
+    "query": "",
+    "maxCountPerPage": 15,
+    "page": 1,
+    "totalPages": 1,
+    "count": 1,
+    "totalCount": 1,
+    "fromCache": true
+   },
+   "result": [
+    {
+     "id": "fe1408e1-f537-468a-950f-6307aca92263",
+     "name": "Antikorruptionsbegehren",
+     "presskitId": "34871",
+     "status": "APPROVED",
+     "logo": {
+      "id": "a143e822-60c8-4d47-96b6-5dcfc4eb7139",
+      "logoId": "12997",
+      "filename": null,
+      "format": "GIF",
+      "logoUrls": {
+       "SM_W": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.sm_w",
+       "MD_H": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.md_h",
+       "XXS_W": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xxs_w",
+       "XL_W": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xl_w",
+       "SM_H": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.sm_h",
+       "XXS_Q": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xxs_q",
+       "ORIGINAL": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.original",
+       "XL_Q": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xl_q",
+       "LG_W": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.lg_w",
+       "XS_Q": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xs_q",
+       "MD_W": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.md_w",
+       "MD_Q": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.md_q",
+       "XL_H": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xl_h",
+       "LG_H": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.lg_h",
+       "XXS_H": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xxs_h",
+       "SM_Q": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.sm_q",
+       "XS_W": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xs_w",
+       "LG_Q": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.lg_q",
+       "XS_H": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xs_h"
+      }
+     },
+     "logoLinkUrl": null,
+     "industry": "20000575",
+     "companyInformation": {
+      "contacts": null,
+      "socialMedia": [],
+      "additionalLinks": [],
+      "info": "",
+      "empty": true
+     },
+     "contactPersons": [],
+     "valid": true,
+     "slug": "antikorruptionsbegehren"
+    }
+   ]
+  },
+  "h": {},
+  "s": 200,
+  "st": "OK",
+  "u": "https://core2023.ots.at/api/v1/emittentNew?emittentId=34871",
+  "rt": "json"
+ },
+ "3352013977": {
+  "b": {
+   "error": [],
+   "meta": {
+    "endpoint": "pressrelease",
+    "schluessel": "OTS_20210922_OTS0086",
+    "fromCache": true
+   },
+   "result": {
+    "titleSlug": "nach-ibiza-ua-machtmissbrauch-konsequent-bekaempfen",
+    "emittentSlug": "antikorruptionsbegehren",
+    "keywords": [
+     "Innenpolitik",
+     "Justiz",
+     "Nationalrat",
+     "Rechtsstaat",
+     "Politik",
+     "Regierungspolitik",
+     "Justiz, Kriminalität",
+     "-",
+     "Parlament"
+    ],
+    "type": "TEXT",
+    "quote": [
+     {
+      "content": "Dieser vorläufige Schlusspunkt muss gleichzeitig ein Startschuss für die konsequente Bekämpfung von Machtmissbrauch werden",
+      "contenthtml": "Dieser vorläufige Schlusspunkt muss gleichzeitig ein Startschuss für die konsequente Bekämpfung von Machtmissbrauch werden",
+      "author": "Martin Kreutner"
+     },
+     {
+      "content": "Wir betrachten das - nicht zuletzt nach den Ergebnissen des Ibiza-Untersuchungsausschusses - als politischen Lackmustest für die Parteien. Entsprechende Anträge werden zeigen, ob die Politik ihre Lehren aus Ibiza gezogen hat",
+      "contenthtml": "Wir betrachten das - nicht zuletzt nach den Ergebnissen des Ibiza-Untersuchungsausschusses - als politischen Lackmustest für die Parteien. Entsprechende Anträge werden zeigen, ob die Politik ihre Lehren aus Ibiza gezogen hat",
+      "author": "Martin Kreutner"
+     },
+     {
+      "content": "Politik hat sich nicht an den Grenzen des Strafrechts, sondern an Maßstäben von Anstand und Gemeinwohl zu orientieren.",
+      "contenthtml": "Politik hat sich nicht an den Grenzen des Strafrechts, sondern an Maßstäben von Anstand und Gemeinwohl zu orientieren.",
+      "author": "Martin Kreutner"
+     }
+    ],
+    "customerCode": "SKI",
+    "articlePrefix": "Wien (OTS) -",
+    "logopath": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.sm_h",
+    "htmlMeta": {
+     "title": "Nach Ibiza-UA: Machtmissbrauch konsequent bekämpfen",
+     "name": {
+      "description": "",
+      "keywords": "Innenpolitik, Justiz, Nationalrat, Rechtsstaat, APA, OTS, APA-OTS",
+      "apple-itunes-app": "app-id=360706674",
+      "twitter:card": "summary",
+      "twitter:image": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.sm_h",
+      "twitter:site": "@apaots",
+      "twitter:url": "https://www.ots.at/presseaussendung/OTS_20210922_OTS0086/nach-ibiza-ua-machtmissbrauch-konsequent-bekaempfen",
+      "twitter:title": "Nach Ibiza-UA: Machtmissbrauch konsequent bekämpfen",
+      "twitter:description": "Rechtsstaat & Anti-Korruptionsvolksbegehren rechnet mit baldigen parlamentarischen Anträgen zur „konsequenten Bekämpfung von Machtmissbrauch“"
+     },
+     "canonicalLink": "https://www.ots.at/presseaussendung/OTS_20210922_OTS0086/nach-ibiza-ua-machtmissbrauch-konsequent-bekaempfen",
+     "property": {
+      "fb:admins": "100000800184779",
+      "fb:pages": [
+       "175957635776999",
+       "113528797561"
+      ],
+      "og:site_name": "OTS.at",
+      "og:title": "Nach Ibiza-UA: Machtmissbrauch konsequent bekämpfen",
+      "og:description": "Rechtsstaat & Anti-Korruptionsvolksbegehren rechnet mit baldigen parlamentarischen Anträgen zur „konsequenten Bekämpfung von Machtmissbrauch“",
+      "og:url": "https://www.ots.at/presseaussendung/OTS_20210922_OTS0086/nach-ibiza-ua-machtmissbrauch-konsequent-bekaempfen",
+      "og:type": "article",
+      "og:image": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.sm_h",
+      "og:image:type": "image/jpeg"
+     }
+    },
+    "key": "OTS_20210922_OTS0086",
+    "title": {
+     "content": "Nach Ibiza-UA: Machtmissbrauch konsequent bekämpfen",
+     "contenthtml": "Nach Ibiza-UA: Machtmissbrauch konsequent bekämpfen"
+    },
+    "article": [
+     {
+      "type": "text",
+      "content": "Utl.: Rechtsstaat & Anti-Korruptionsvolksbegehren rechnet mit\n      baldigen parlamentarischen Anträgen zur „konsequenten\n      Bekämpfung von Machtmissbrauch“ =",
+      "contenthtml": "Utl.: Rechtsstaat & Anti-Korruptionsvolksbegehren rechnet mit<br /> baldigen parlamentarischen Anträgen zur „konsequenten<br /> Bekämpfung von Machtmissbrauch“ ="
+     },
+     {
+      "type": "text",
+      "content": "Wien (OTS) - Auf der ersten Nationalratssitzung nach der Sommerpause\nstand heute der Abschlussbericht zum Ibiza-Untersuchungsausschuss auf\nder Tagesordnung. „Dieser vorläufige Schlusspunkt muss gleichzeitig\nein Startschuss für die konsequente Bekämpfung von Machtmissbrauch\nwerden“, so Martin Kreutner seitens des Rechtstaat &\nAnti-Korruptionsvolksbegehrens.",
+      "contenthtml": "Wien (OTS) - Auf der ersten Nationalratssitzung nach der Sommerpause<br /> stand heute der Abschlussbericht zum Ibiza-Untersuchungsausschuss auf<br /> der Tagesordnung. „Dieser vorläufige Schlusspunkt muss gleichzeitig<br /> ein Startschuss für die konsequente Bekämpfung von Machtmissbrauch<br /> werden“, so Martin Kreutner seitens des Rechtstaat &<br /> Anti-Korruptionsvolksbegehrens."
+     },
+     {
+      "type": "text",
+      "content": "Kreutner bekräftigte die Erwartung des Volksbegehrens, dass es nun\nentsprechende Anträge im Nationalrat geben wird und die\nKorruptionsbekämpfung damit „zu einem zentralen Thema der nächsten\nParlamentssitzungen wird“.",
+      "contenthtml": "Kreutner bekräftigte die Erwartung des Volksbegehrens, dass es nun<br /> entsprechende Anträge im Nationalrat geben wird und die<br /> Korruptionsbekämpfung damit „zu einem zentralen Thema der nächsten<br /> Parlamentssitzungen wird“."
+     },
+     {
+      "type": "text",
+      "content": "Herbst als „politischer Lackmustest“ für Parlamentsparteien",
+      "contenthtml": "Herbst als „politischer Lackmustest“ für Parlamentsparteien"
+     },
+     {
+      "type": "text",
+      "content": "Nach einer Ende Juli präsentierten Erhebung unter den im\nNationalrat vertretenen Parteien müsste es bereits jetzt für circa\ndie Hälfte der 72 Forderungen des Rechtsstaat &\nAnti-Korruptionsvolksbegehrens parlamentarische Mehrheiten geben\n(siehe dazu OTS0075,\n[https://www.ots.at/presseaussendung/OTS_20210727_OTS0075/antikorrupt\nionsbegehren-breite-unterstuetzung-fuer-forderungen-bild]\n(https://www.ots.at/presseaussendung/OTS_20210727_OTS0075/antikorrupt\nionsbegehren-breite-unterstuetzung-fuer-forderungen-bild)).",
+      "contenthtml": "Nach einer Ende Juli präsentierten Erhebung unter den im<br /> Nationalrat vertretenen Parteien müsste es bereits jetzt für circa<br /> die Hälfte der 72 Forderungen des Rechtsstaat &<br /> Anti-Korruptionsvolksbegehrens parlamentarische Mehrheiten geben<br /> (siehe dazu OTS0075,<br /> [<a href=\"https://www.ots.at/presseaussendung/OTS_20210727_OTS0075/antikorrupt\" target=\"_blank\">https://www.ots.at/presseaussendung/OTS_20210727_OTS0075/antikorrupt</a><br /> ionsbegehren-breite-unterstuetzung-fuer-forderungen-bild]<br /> (<a href=\"https://www.ots.at/presseaussendung/OTS_20210727_OTS0075/antikorrupt\" target=\"_blank\">https://www.ots.at/presseaussendung/OTS_20210727_OTS0075/antikorrupt</a><br /> ionsbegehren-breite-unterstuetzung-fuer-forderungen-bild))."
+     },
+     {
+      "type": "text",
+      "content": "Der Nationalrat könnte z. B. noch in diesem Herbst beschließen,",
+      "contenthtml": "Der Nationalrat könnte z. B. noch in diesem Herbst beschließen,"
+     },
+     {
+      "type": "structured",
+      "content": "*   personelle      und budgetäre Höchstgrenzen für die politischen\nKabinette in      Bundesministerien sowie die Informations- und\nÖffentlichkeitsarbeit der      Bundesministerien per Gesetz\nfestzulegen,\n*   vorsätzliche      Verstöße gegen die Regelungen zur\nParteienfinanzierung auch auf      „Geberseite“ zu sanktionieren,\noder\n*   die      Strafbarkeit von Beweismittelunterdrückung (§ 295 StGB)\nauch auf      Beweismittel für parlamentarische\nUntersuchungsausschüsse auszuweiten.",
+      "contenthtml": "*   personelle      und budgetäre Höchstgrenzen für die politischen\nKabinette in      Bundesministerien sowie die Informations- und\nÖffentlichkeitsarbeit der      Bundesministerien per Gesetz\nfestzulegen,\n*   vorsätzliche      Verstöße gegen die Regelungen zur\nParteienfinanzierung auch auf      „Geberseite“ zu sanktionieren,\noder\n*   die      Strafbarkeit von Beweismittelunterdrückung (§ 295 StGB)\nauch auf      Beweismittel für parlamentarische\nUntersuchungsausschüsse auszuweiten."
+     },
+     {
+      "type": "text",
+      "content": "„Wir betrachten das - nicht zuletzt nach den Ergebnissen des\nIbiza-Untersuchungs­ausschusses - als politischen Lackmustest für die\nParteien. Entsprechende Anträge werden zeigen, ob die Politik ihre\nLehren aus Ibiza gezogen hat“, so Kreutner, der darauf verwies, dass\ndie Repräsentantinnen und Repräsentanten der Republik eine\nVorbildfunktion und Vorbildverantwortung in Sachen Integrität haben:\n„Politik hat sich nicht an den Grenzen des Strafrechts, sondern an\nMaßstäben von Anstand und Gemeinwohl zu orientieren.“",
+      "contenthtml": "„Wir betrachten das - nicht zuletzt nach den Ergebnissen des<br /> Ibiza-Untersuchungs­ausschusses - als politischen Lackmustest für die<br /> Parteien. Entsprechende Anträge werden zeigen, ob die Politik ihre<br /> Lehren aus Ibiza gezogen hat“, so Kreutner, der darauf verwies, dass<br /> die Repräsentantinnen und Repräsentanten der Republik eine<br /> Vorbildfunktion und Vorbildverantwortung in Sachen Integrität haben:<br /> „Politik hat sich nicht an den Grenzen des Strafrechts, sondern an<br /> Maßstäben von Anstand und Gemeinwohl zu orientieren.“"
+     },
+     {
+      "type": "text",
+      "content": "Bereits über 50.000 Unterstützungserklärungen",
+      "contenthtml": "Bereits über 50.000 Unterstützungserklärungen"
+     },
+     {
+      "type": "text",
+      "content": "Um Machtmissbrauch nachhaltig zu verhindern, müsse die\nGewaltenteilung verbessert, insbesondere die Unabhängigkeit der\nJustiz gestärkt, die Polizei entpolitisiert und endlich eine moderne,\numfassende Antikorruptions- und Transparenz-Gesetzgebung umgesetzt\nwerden.",
+      "contenthtml": "Um Machtmissbrauch nachhaltig zu verhindern, müsse die<br /> Gewaltenteilung verbessert, insbesondere die Unabhängigkeit der<br /> Justiz gestärkt, die Polizei entpolitisiert und endlich eine moderne,<br /> umfassende Antikorruptions- und Transparenz-Gesetzgebung umgesetzt<br /> werden."
+     },
+     {
+      "type": "text",
+      "content": "Den Forderungen des Rechtstaat & Anti-Korruptionsvolksbegehrens\nschließt sich eine stetig wachsende Zahl von Österreicherinnen und\nÖsterreichern an. Aktuell hält das Volksbegehren bereits bei über\n53.000 Unterstützungserklärungen. Sowohl diese\nUnterstützungserklärungen als auch die späteren Unterschriften in der\nEintragungswoche lassen es als sicher erscheinen, dass das\nVolksbegehren im Nationalrat behandelt werden muss.",
+      "contenthtml": "Den Forderungen des Rechtstaat & Anti-Korruptionsvolksbegehrens<br /> schließt sich eine stetig wachsende Zahl von Österreicherinnen und<br /> Österreichern an. Aktuell hält das Volksbegehren bereits bei über<br /> 53.000 Unterstützungserklärungen. Sowohl diese<br /> Unterstützungserklärungen als auch die späteren Unterschriften in der<br /> Eintragungswoche lassen es als sicher erscheinen, dass das<br /> Volksbegehren im Nationalrat behandelt werden muss."
+     },
+     {
+      "type": "inquiryHint",
+      "content": "Jan Hofmann \n   E: hofmann@skills.at \n   M: +43 664 88236197",
+      "contenthtml": "Jan Hofmann <br /> E: <a href=\"mailto:hofmann@skills.at\">hofmann@skills.at</a> <br /> M: +43 664 88236197"
+     }
+    ],
+    "pressreleasenumber": "OTS0086",
+    "date": "2021-09-22",
+    "time": "11:02:33",
+    "timestamp": "1632301353",
+    "logoId": "12997",
+    "emittentName": "Antikorruptionsbegehren",
+    "emittentId": "34871",
+    "slugLine": "Innenpolitik/Justiz/Nationalrat/Rechtsstaat",
+    "articleHtml": "<p>Auf der ersten Nationalratssitzung nach der Sommerpause stand heute der Abschlussbericht zum Ibiza-Untersuchungsausschuss auf der Tagesordnung. „<q cite=\"Martin Kreutner\">Dieser vorläufige Schlusspunkt muss gleichzeitig ein Startschuss für die konsequente Bekämpfung von Machtmissbrauch werden</q>“, so Martin Kreutner seitens des Rechtstaat &amp; Anti-Korruptionsvolksbegehrens.</p><p>Kreutner bekräftigte die Erwartung des Volksbegehrens, dass es nun entsprechende Anträge im Nationalrat geben wird und die Korruptionsbekämpfung damit „zu einem zentralen Thema der nächsten Parlamentssitzungen wird“.<br></p><p><b>Herbst als „politischer Lackmustest“ für Parlamentsparteien</b></p><p>Nach einer Ende Juli präsentierten Erhebung unter den im Nationalrat vertretenen Parteien müsste es bereits jetzt für circa die Hälfte der 72 Forderungen des Rechtsstaat &amp; Anti-Korruptionsvolksbegehrens parlamentarische Mehrheiten geben (siehe dazu OTS0075, <a target=\"_blank\" href=\"https://www.ots.at/presseaussendung/OTS_20210727_OTS0075/antikorruptionsbegehren-breite-unterstuetzung-fuer-forderungen-bild\">https://www.ots.at/presseaussendung/OTS_20210727_OTS0075/antikorruptionsbegehren-breite-unterstuetzung-fuer-forderungen-bild</a>).</p><p>Der Nationalrat könnte z. B. noch in diesem Herbst beschließen, </p><ul><li>personelle      und budgetäre Höchstgrenzen für die politischen Kabinette in      Bundesministerien sowie die Informations- und Öffentlichkeitsarbeit der      Bundesministerien per Gesetz festzulegen,</li><li>vorsätzliche      Verstöße gegen die Regelungen zur Parteienfinanzierung auch auf      „Geberseite“ zu sanktionieren, oder</li><li>die      Strafbarkeit von Beweismittelunterdrückung (§ 295 StGB) auch auf      Beweismittel für parlamentarische Untersuchungsausschüsse auszuweiten.</li></ul><p>„<q cite=\"Martin Kreutner\">Wir betrachten das - nicht zuletzt nach den Ergebnissen des Ibiza-Untersuchungs­ausschusses - als politischen Lackmustest für die Parteien. Entsprechende Anträge werden zeigen, ob die Politik ihre Lehren aus Ibiza gezogen hat</q>“, so Kreutner, der darauf verwies, dass die Repräsentantinnen und Repräsentanten der Republik eine Vorbildfunktion und Vorbildverantwortung in Sachen Integrität haben: „<q cite=\"Martin Kreutner\">Politik hat sich nicht an den Grenzen des Strafrechts, sondern an Maßstäben von Anstand und Gemeinwohl zu orientieren.</q>“</p><p><b>Bereits über 50.000 Unterstützungserklärungen</b>&nbsp;</p><p>Um Machtmissbrauch nachhaltig zu verhindern, müsse die Gewaltenteilung verbessert, insbesondere die Unabhängigkeit der Justiz gestärkt, die Polizei entpolitisiert und endlich eine moderne, umfassende Antikorruptions- und Transparenz-Gesetzgebung umgesetzt werden.&nbsp;</p><p>Den Forderungen des Rechtstaat &amp; Anti-Korruptionsvolksbegehrens schließt sich eine stetig wachsende Zahl von Österreicherinnen und Österreichern an. Aktuell hält das Volksbegehren bereits bei über 53.000 Unterstützungserklärungen. Sowohl diese Unterstützungserklärungen als auch die späteren Unterschriften in der Eintragungswoche lassen es als sicher erscheinen, dass das Volksbegehren im Nationalrat behandelt werden muss. <br></p>",
+    "inquiryHint": {
+     "content": "Jan Hofmann \nE: hofmann@skills.at \nM: +43 664 88236197",
+     "contenthtml": "Jan Hofmann <br /> E: <a href=\"mailto:hofmann@skills.at\">hofmann@skills.at</a> <br /> M: +43 664 88236197"
+    },
+    "docsrc": "OTS",
+    "subtitle": {
+     "content": "Rechtsstaat & Anti-Korruptionsvolksbegehren rechnet mit baldigen parlamentarischen Anträgen zur „konsequenten Bekämpfung von Machtmissbrauch“",
+     "contenthtml": "Rechtsstaat & Anti-Korruptionsvolksbegehren rechnet mit baldigen parlamentarischen Anträgen zur „konsequenten Bekämpfung von Machtmissbrauch“"
+    },
+    "disclaimer": {
+     "content": "OTS-ORIGINALTEXT PRESSEAUSSENDUNG UNTER AUSSCHLIESSLICHER\nINHALTLICHER VERANTWORTUNG DES AUSSENDERS - WWW.OTS.AT",
+     "contenthtml": "OTS-ORIGINALTEXT PRESSEAUSSENDUNG UNTER AUSSCHLIESSLICHER<br /> INHALTLICHER VERANTWORTUNG DES AUSSENDERS - <a href=\"https://WWW.OTS.AT\" target=\"_blank\">WWW.OTS.AT</a>"
+    },
+    "lead": {
+     "content": "Rechtsstaat & Anti-Korruptionsvolksbegehren rechnet mit baldigen parlamentarischen Anträgen zur „konsequenten Bekämpfung von Machtmissbrauch“",
+     "contenthtml": "Rechtsstaat & Anti-Korruptionsvolksbegehren rechnet mit baldigen parlamentarischen Anträgen zur „konsequenten Bekämpfung von Machtmissbrauch“"
+    },
+    "channel": [
+     {
+      "name": "Politik",
+      "slug": "politik"
+     },
+     {
+      "name": "Chronik",
+      "slug": "chronik"
+     }
+    ],
+    "geo": {
+     "fulladdressline": {
+      "content": "Perlhofgasse 2b/1/20,\n 2372 Gießhübl,\n Wien,\n Österreich",
+      "contenthtml": "Perlhofgasse 2b/1/20,<br /> 2372 Gießhübl,<br /> Wien,<br /> Österreich"
+     }
+    }
+   }
+  },
+  "h": {},
+  "s": 200,
+  "st": "OK",
+  "u": "https://core2023.ots.at/api/v1/pressrelease/OTS_20210922_OTS0086",
+  "rt": "json"
+ },
+ "__nghData__": [
+  {},
+  {
+   "n": {
+    "2": "hfn4"
+   }
+  },
+  {
+   "t": {
+    "0": "t4",
+    "4": "t5",
+    "6": "t6",
+    "7": "t7",
+    "8": "t8",
+    "10": "t9",
+    "12": "t12",
+    "13": "t13",
+    "14": "t14",
+    "16": "t15",
+    "17": "t16"
+   },
+   "c": {
+    "0": [],
+    "4": [
+     {
+      "i": "t5",
+      "r": 1
+     }
+    ],
+    "6": [],
+    "7": [
+     {
+      "i": "t7",
+      "r": 1
+     }
+    ],
+    "8": [],
+    "10": [
+     {
+      "i": "t9",
+      "r": 2,
+      "t": {
+       "0": "t10"
+      },
+      "c": {
+       "0": [
+        {
+         "i": "t4",
+         "r": 1,
+         "t": {
+          "0": "t11"
+         },
+         "c": {
+          "0": []
+         }
+        }
+       ]
+      }
+     }
+    ],
+    "12": [],
+    "13": [],
+    "14": [
+     {
+      "i": "t14",
+      "r": 1
+     }
+    ],
+    "16": [],
+    "17": [
+     {
+      "i": "t16",
+      "r": 1,
+      "t": {
+       "1": "t17"
+      },
+      "c": {
+       "1": []
+      },
+      "n": {
+       "3": "0fn"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": {
+    "1": "0f",
+    "7": "6fn",
+    "15": "14fnfn2fnf",
+    "16": "15f",
+    "17": "14fnfn2fn4fn3",
+    "22": "21f",
+    "27": "26f",
+    "32": "31f",
+    "37": "36f",
+    "42": "41f"
+   },
+   "t": {
+    "4": "t1",
+    "7": "t2",
+    "8": "t3"
+   },
+   "c": {
+    "4": [],
+    "7": [
+     {
+      "i": "t2",
+      "r": 1,
+      "n": {
+       "1": "0f"
+      }
+     }
+    ],
+    "8": []
+   }
+  },
+  {
+   "n": {
+    "2": "hfn",
+    "5": "hfn2"
+   }
+  },
+  {
+   "t": {
+    "60": "t19"
+   },
+   "c": {
+    "60": [
+     {
+      "i": "t19",
+      "r": 2,
+      "x": 8
+     }
+    ]
+   },
+   "n": {
+    "73": "72fnf"
+   }
+  },
+  {
+   "t": {
+    "0": "t0",
+    "2": "t18"
+   },
+   "c": {
+    "0": [
+     {
+      "i": "t0",
+      "r": 1
+     }
+    ],
+    "1": [
+     {
+      "i": "c3445284292",
+      "r": 1
+     }
+    ],
+    "2": [
+     {
+      "i": "t18",
+      "r": 1
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,426 @@
+{
+ "3023957592": {
+  "b": {
+   "error": [],
+   "meta": {
+    "endpoint": "emittentNew",
+    "emittentId": "34871",
+    "query": "",
+    "maxCountPerPage": 15,
+    "page": 1,
+    "totalPages": 1,
+    "count": 1,
+    "totalCount": 1,
+    "fromCache": true
+   },
+   "result": [
+    {
+     "id": "fe1408e1-f537-468a-950f-6307aca92263",
+     "name": "Antikorruptionsbegehren",
+     "presskitId": "34871",
+     "status": "APPROVED",
+     "logo": {
+      "id": "a143e822-60c8-4d47-96b6-5dcfc4eb7139",
+      "logoId": "12997",
+      "filename": null,
+      "format": "GIF",
+      "logoUrls": {
+       "SM_W": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.sm_w",
+       "MD_H": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.md_h",
+       "XXS_W": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xxs_w",
+       "XL_W": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xl_w",
+       "SM_H": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.sm_h",
+       "XXS_Q": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xxs_q",
+       "ORIGINAL": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.original",
+       "XL_Q": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xl_q",
+       "LG_W": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.lg_w",
+       "XS_Q": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xs_q",
+       "MD_W": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.md_w",
+       "MD_Q": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.md_q",
+       "XL_H": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xl_h",
+       "LG_H": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.lg_h",
+       "XXS_H": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xxs_h",
+       "SM_Q": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.sm_q",
+       "XS_W": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xs_w",
+       "LG_Q": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.lg_q",
+       "XS_H": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xs_h"
+      }
+     },
+     "logoLinkUrl": null,
+     "industry": "20000575",
+     "companyInformation": {
+      "contacts": null,
+      "socialMedia": [],
+      "additionalLinks": [],
+      "info": "",
+      "empty": true
+     },
+     "contactPersons": [],
+     "valid": true,
+     "slug": "antikorruptionsbegehren"
+    }
+   ]
+  },
+  "h": {},
+  "s": 200,
+  "st": "OK",
+  "u": "https://core2023.ots.at/api/v1/emittentNew?emittentId=34871",
+  "rt": "json"
+ },
+ "3957767163": {
+  "b": {
+   "error": [],
+   "meta": {
+    "endpoint": "pressrelease",
+    "schluessel": "OTS_20221208_OTS0043",
+    "fromCache": true
+   },
+   "result": {
+    "titleSlug": "antikorruptionsbegehren-oesterreich-braucht-einen-neustart",
+    "emittentSlug": "antikorruptionsbegehren",
+    "keywords": [
+     "Recht",
+     "Justiz",
+     "Parteien",
+     "Bundesregierung",
+     "Parlament",
+     "Justiz, Kriminalität",
+     "Politik",
+     "-"
+    ],
+    "type": "TEXT",
+    "quote": [
+     {
+      "content": "Für uns ist besonders wichtig, dass angesichts der multiplen Krisen und des besorgniserregenden Vertrauensverlustes in die Politik nun endlich glaubwürdige und handfeste Fortschritte in der Korruptionsbekämpfung gemacht werden. Österreich braucht einen Neustart, der klar und deutlich ‚So sind wir nicht‘ ruft",
+      "contenthtml": "Für uns ist besonders wichtig, dass angesichts der multiplen Krisen und des besorgniserregenden Vertrauensverlustes in die Politik nun endlich glaubwürdige und handfeste Fortschritte in der Korruptionsbekämpfung gemacht werden. Österreich braucht einen Neustart, der klar und deutlich ‚So sind wir nicht‘ ruft",
+      "author": "Irmgard Griss"
+     },
+     {
+      "content": "Es wird Zeit, dass Österreich – besonders angesichts der vielen Korruptionsskandale der letzten Jahre – dem Welt-Antikorruptionstag und dem Thema endlich die Aufmerksamkeit schenkt, die sie verdienen. Korruption destabilisiert auch Demokratien und schädigt den Wirtschaftsstandort. Dafür braucht es ein breites Bewusstsein in der Bevölkerung, zu dem dieser Tag beitragen kann",
+      "contenthtml": "Es wird Zeit, dass Österreich – besonders angesichts der vielen Korruptionsskandale der letzten Jahre – dem Welt-Antikorruptionstag und dem Thema endlich die Aufmerksamkeit schenkt, die sie verdienen. Korruption destabilisiert auch Demokratien und schädigt den Wirtschaftsstandort. Dafür braucht es ein breites Bewusstsein in der Bevölkerung, zu dem dieser Tag beitragen kann",
+      "author": "Martin Kreutner, Proponent des Rechtsstaat und Anti-Korruptionsvolksbegehrens"
+     }
+    ],
+    "customerCode": "SKI",
+    "articlePrefix": "Wien (OTS) -",
+    "logopath": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.sm_h",
+    "htmlMeta": {
+     "title": "Antikorruptionsbegehren: „Österreich braucht einen Neustart“",
+     "name": {
+      "description": "",
+      "keywords": "Recht, Justiz, Parteien, Bundesregierung, Parlament, APA, OTS, APA-OTS",
+      "apple-itunes-app": "app-id=360706674",
+      "twitter:card": "summary",
+      "twitter:image": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.sm_h",
+      "twitter:site": "@apaots",
+      "twitter:url": "https://www.ots.at/presseaussendung/OTS_20221208_OTS0043/antikorruptionsbegehren-oesterreich-braucht-einen-neustart",
+      "twitter:title": "Antikorruptionsbegehren: „Österreich braucht einen Neustart“",
+      "twitter:description": "Zum Welt-Antikorruptionstag wenden sich die Vertreter des Antikorruptionsbegehrens in einer „Allianz gegen Korruption“ mit einem offenen Brief an die politischen Entscheidungsträger."
+     },
+     "canonicalLink": "https://www.ots.at/presseaussendung/OTS_20221208_OTS0043/antikorruptionsbegehren-oesterreich-braucht-einen-neustart",
+     "property": {
+      "fb:admins": "100000800184779",
+      "fb:pages": [
+       "175957635776999",
+       "113528797561"
+      ],
+      "og:site_name": "OTS.at",
+      "og:title": "Antikorruptionsbegehren: „Österreich braucht einen Neustart“",
+      "og:description": "Zum Welt-Antikorruptionstag wenden sich die Vertreter des Antikorruptionsbegehrens in einer „Allianz gegen Korruption“ mit einem offenen Brief an die politischen Entscheidungsträger.",
+      "og:url": "https://www.ots.at/presseaussendung/OTS_20221208_OTS0043/antikorruptionsbegehren-oesterreich-braucht-einen-neustart",
+      "og:type": "article",
+      "og:image": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.sm_h",
+      "og:image:type": "image/jpeg"
+     }
+    },
+    "key": "OTS_20221208_OTS0043",
+    "title": {
+     "content": "Antikorruptionsbegehren: „Österreich braucht einen Neustart“",
+     "contenthtml": "Antikorruptionsbegehren: „Österreich braucht einen Neustart“"
+    },
+    "article": [
+     {
+      "type": "text",
+      "content": "Utl.: Zum Welt-Antikorruptionstag wenden sich die Vertreter des\n      Antikorruptionsbegehrens in einer „Allianz gegen Korruption“\n      mit einem offenen Brief an die politischen\n      Entscheidungsträger. =",
+      "contenthtml": "Utl.: Zum Welt-Antikorruptionstag wenden sich die Vertreter des<br /> Antikorruptionsbegehrens in einer „Allianz gegen Korruption“<br /> mit einem offenen Brief an die politischen<br /> Entscheidungsträger. ="
+     },
+     {
+      "type": "text",
+      "content": "Wien (OTS) - (für die Veröffentlichung am 9. Dezember 2022 bestimmt)\n– Anlässlich des Welt-Antikorruptionstags am neunten Dezember wenden\nsich die Proponentinnen und Proponenten des Rechtsstaat und\nAnti-Korruptionsvolksbegehrens gemeinsam mit den mitunterzeichnenden\nOrganisationen in einer breiten [„Allianz gegen Korruption“]\n(https://www.ots.at/presseaussendung/OTS_20211207_OTS0144/antikorrupt\nionsbegehren-breite-allianz-gegen-machtmissbrauch-bild) in einem\noffenen Brief an politische Entscheidungsträger wie den\nBundeskanzler, Vizekanzler, die zuständigen Ministerinnen und alle\nParlamentsparteien. Der öffentliche Appell fordert dazu auf, endlich\nnachhaltige Maßnahmen zur Korruptionsbekämpfung zu ergreifen, um\nÖsterreich langfristig als stabile Demokratie zu erhalten.",
+      "contenthtml": "Wien (OTS) - (für die Veröffentlichung am 9. Dezember 2022 bestimmt)<br /> – Anlässlich des Welt-Antikorruptionstags am neunten Dezember wenden<br /> sich die Proponentinnen und Proponenten des Rechtsstaat und<br /> Anti-Korruptionsvolksbegehrens gemeinsam mit den mitunterzeichnenden<br /> Organisationen in einer breiten [„Allianz gegen Korruption“]<br /> (<a href=\"https://www.ots.at/presseaussendung/OTS_20211207_OTS0144/antikorrupt\" target=\"_blank\">https://www.ots.at/presseaussendung/OTS_20211207_OTS0144/antikorrupt</a><br /> ionsbegehren-breite-allianz-gegen-machtmissbrauch-bild) in einem<br /> offenen Brief an politische Entscheidungsträger wie den<br /> Bundeskanzler, Vizekanzler, die zuständigen Ministerinnen und alle<br /> Parlamentsparteien. Der öffentliche Appell fordert dazu auf, endlich<br /> nachhaltige Maßnahmen zur Korruptionsbekämpfung zu ergreifen, um<br /> Österreich langfristig als stabile Demokratie zu erhalten."
+     },
+     {
+      "type": "text",
+      "content": "Viele Baustellen bei Korruptionsbekämpfung noch offen",
+      "contenthtml": "Viele Baustellen bei Korruptionsbekämpfung noch offen"
+     },
+     {
+      "type": "text",
+      "content": "In Österreich wären bereits einige Forderungspunkte des\nAnti-Korruptionsvolksbegehrens angegangen worden, trotzdem seien noch\n„zu viele Baustellen in der Korruptionsbekämpfung offen“, heißt es in\ndem Schreiben. Österreich müsse wieder ein Platz \"unter den führenden\nliberalen Demokratien\"  zurückgegeben werden.",
+      "contenthtml": "In Österreich wären bereits einige Forderungspunkte des<br /> Anti-Korruptionsvolksbegehrens angegangen worden, trotzdem seien noch<br /> „zu viele Baustellen in der Korruptionsbekämpfung offen“, heißt es in<br /> dem Schreiben. Österreich müsse wieder ein Platz \"unter den führenden<br /> liberalen Demokratien\" zurückgegeben werden."
+     },
+     {
+      "type": "text",
+      "content": "Bekräftigt werden erneut die Forderungen, die bereits teilweise im\nKatalog des Volksbegehrens aufgestellt wurden. Darunter ein\nglaubwürdiges Informationsfreiheitpaket, die Schaffung einer\nBundesstaatsanwaltschaft, die nachhaltige Entpolitisierung des ORF,\ndie Schließung von Lücken im Korruptionsstrafrecht sowie der Erhalt\ndes Kulturerbes Wiener Zeitung.",
+      "contenthtml": "Bekräftigt werden erneut die Forderungen, die bereits teilweise im<br /> Katalog des Volksbegehrens aufgestellt wurden. Darunter ein<br /> glaubwürdiges Informationsfreiheitpaket, die Schaffung einer<br /> Bundesstaatsanwaltschaft, die nachhaltige Entpolitisierung des ORF,<br /> die Schließung von Lücken im Korruptionsstrafrecht sowie der Erhalt<br /> des Kulturerbes Wiener Zeitung."
+     },
+     {
+      "type": "text",
+      "content": "„Für uns ist besonders wichtig, dass angesichts der multiplen\nKrisen und des besorgniserregenden Vertrauensverlustes in die Politik\nnun endlich glaubwürdige und handfeste Fortschritte in der\nKorruptionsbekämpfung gemacht werden. Österreich braucht einen\nNeustart, der klar und deutlich ‚So sind wir nicht‘ ruft“, fordert\nIrmgard Griss, anlässlich des Welt-Antikorruptionstages.",
+      "contenthtml": "„Für uns ist besonders wichtig, dass angesichts der multiplen<br /> Krisen und des besorgniserregenden Vertrauensverlustes in die Politik<br /> nun endlich glaubwürdige und handfeste Fortschritte in der<br /> Korruptionsbekämpfung gemacht werden. Österreich braucht einen<br /> Neustart, der klar und deutlich ‚So sind wir nicht‘ ruft“, fordert<br /> Irmgard Griss, anlässlich des Welt-Antikorruptionstages."
+     },
+     {
+      "type": "text",
+      "content": "Welt-Antikorruptionstag fehlt nötige Aufmerksamkeit in Österreich",
+      "contenthtml": "Welt-Antikorruptionstag fehlt nötige Aufmerksamkeit in Österreich"
+     },
+     {
+      "type": "text",
+      "content": "Seit fast zwei Jahrzehnten wird dieser Welt-Antikorruptionstag in\nvielen Staaten begangen, in Österreich ist es still dazu. Dabei ist\ndie Alpenrepublik der mittelbare Geburtsort des Tages – denn er wurde\n2003 anlässlich der Unterzeichnung der am UN-Amtssitz in Wien\nbeschlossenen UN-Konvention gegen Korruption durch die Vereinten\nNationen ins Leben gerufen. Als erster weltweit völkerrechtlich\nbindender Vertrag zur Korruptionsbekämpfung war dies ein wegweisender\nSchritt. „Es wird Zeit, dass Österreich – besonders angesichts der\nvielen Korruptionsskandale der letzten Jahre – dem\nWelt-Antikorruptionstag und dem Thema endlich die Aufmerksamkeit\nschenkt, die sie verdienen. Korruption destabilisiert auch\nDemokratien und schädigt den Wirtschaftsstandort. Dafür braucht es\nein breites Bewusstsein in der Bevölkerung, zu dem dieser Tag\nbeitragen kann“, erläutert Martin Kreutner, Proponent des Rechtsstaat\nund Anti-Korruptionsvolksbegehrens und lädt die politischen\nEntscheidungsträger ein, „die Korruptionsbekämpfung zu einem der\nzentralen und parteienübergreifenden Ziele zu machen und darüber\ngegenüber dem Souverän, der Bevölkerung Rechenschaft abzulegen“.",
+      "contenthtml": "Seit fast zwei Jahrzehnten wird dieser Welt-Antikorruptionstag in<br /> vielen Staaten begangen, in Österreich ist es still dazu. Dabei ist<br /> die Alpenrepublik der mittelbare Geburtsort des Tages – denn er wurde<br /> 2003 anlässlich der Unterzeichnung der am UN-Amtssitz in Wien<br /> beschlossenen UN-Konvention gegen Korruption durch die Vereinten<br /> Nationen ins Leben gerufen. Als erster weltweit völkerrechtlich<br /> bindender Vertrag zur Korruptionsbekämpfung war dies ein wegweisender<br /> Schritt. „Es wird Zeit, dass Österreich – besonders angesichts der<br /> vielen Korruptionsskandale der letzten Jahre – dem<br /> Welt-Antikorruptionstag und dem Thema endlich die Aufmerksamkeit<br /> schenkt, die sie verdienen. Korruption destabilisiert auch<br /> Demokratien und schädigt den Wirtschaftsstandort. Dafür braucht es<br /> ein breites Bewusstsein in der Bevölkerung, zu dem dieser Tag<br /> beitragen kann“, erläutert Martin Kreutner, Proponent des Rechtsstaat<br /> und Anti-Korruptionsvolksbegehrens und lädt die politischen<br /> Entscheidungsträger ein, „die Korruptionsbekämpfung zu einem der<br /> zentralen und parteienübergreifenden Ziele zu machen und darüber<br /> gegenüber dem Souverän, der Bevölkerung Rechenschaft abzulegen“."
+     },
+     {
+      "type": "text",
+      "content": "Unterzeichnende Organisationen:",
+      "contenthtml": "Unterzeichnende Organisationen:"
+     },
+     {
+      "type": "structured",
+      "content": "*   Rechtsstaat & Antikorruptionsvolksbegehren\n*   Amnesty International Österreich\n*   #aufstehn\n*   BürgerInnen Forum Europa\n*   Demokratiestiftung (Gründungsverein)\n*   Forum Informationsfreiheit\n*   Greenpeace Österreich\n*   Institut für Interne Revision (IAA – Austria)\n*   Österreichische Liga für Menschenrechte\n*   Presseclub Concordia\n*   Reporter ohne Grenzen (Österreich)\n*   Saubere Hände\n*   Transitforum Austria-Tirol\n*   Wiener Forum für Demokratie und Menschenrechte",
+      "contenthtml": "*   Rechtsstaat & Antikorruptionsvolksbegehren\n*   Amnesty International Österreich\n*   #aufstehn\n*   BürgerInnen Forum Europa\n*   Demokratiestiftung (Gründungsverein)\n*   Forum Informationsfreiheit\n*   Greenpeace Österreich\n*   Institut für Interne Revision (IAA – Austria)\n*   Österreichische Liga für Menschenrechte\n*   Presseclub Concordia\n*   Reporter ohne Grenzen (Österreich)\n*   Saubere Hände\n*   Transitforum Austria-Tirol\n*   Wiener Forum für Demokratie und Menschenrechte"
+     },
+     {
+      "type": "text",
+      "content": "Downloads:",
+      "contenthtml": "Downloads:"
+     },
+     {
+      "type": "text",
+      "content": "Den offenen Brief, der gleichlautend an die politischen\nEntscheidungsträgerinnen und Entscheidungsträger erging, finden Sie\n[hier] (https://we.tl/t-6hDPkZrIiC).",
+      "contenthtml": "Den offenen Brief, der gleichlautend an die politischen<br /> Entscheidungsträgerinnen und Entscheidungsträger erging, finden Sie<br /> [hier] (https://we.tl/t-6hDPkZrIiC)."
+     },
+     {
+      "type": "inquiryHint",
+      "content": "Jan Hofmann, The Skills Group\n   E: hofmann@skills.at\n   M: +43 664 88236197",
+      "contenthtml": "Jan Hofmann, The Skills Group<br /> E: <a href=\"mailto:hofmann@skills.at\">hofmann@skills.at</a><br /> M: +43 664 88236197"
+     }
+    ],
+    "pressreleasenumber": "OTS0043",
+    "date": "2022-12-08",
+    "time": "12:00:03",
+    "timestamp": "1670497203",
+    "logoId": "12997",
+    "emittentName": "Antikorruptionsbegehren",
+    "emittentId": "34871",
+    "slugLine": "Recht/Justiz/Parteien/Bundesregierung/Parlament",
+    "articleHtml": "<p>(für die Veröffentlichung am 9. Dezember 2022 bestimmt) – Anlässlich des Welt-Antikorruptionstags am neunten Dezember wenden sich die Proponentinnen und Proponenten des Rechtsstaat und Anti-Korruptionsvolksbegehrens gemeinsam mit den mitunterzeichnenden Organisationen in einer breiten <a target=\"_blank\" href=\"https://www.ots.at/presseaussendung/OTS_20211207_OTS0144/antikorruptionsbegehren-breite-allianz-gegen-machtmissbrauch-bild\">„Allianz gegen Korruption“</a> in einem offenen Brief an politische Entscheidungsträger wie den Bundeskanzler, Vizekanzler, die zuständigen Ministerinnen und alle Parlamentsparteien. Der öffentliche Appell fordert dazu auf, endlich nachhaltige Maßnahmen zur Korruptionsbekämpfung zu ergreifen, um Österreich langfristig als stabile Demokratie zu erhalten.&nbsp;&nbsp;</p><p><b>Viele Baustellen bei Korruptionsbekämpfung noch offen</b>&nbsp;</p><p>In Österreich wären bereits einige Forderungspunkte des Anti-Korruptionsvolksbegehrens angegangen worden, trotzdem seien noch „zu viele Baustellen in der Korruptionsbekämpfung offen“, heißt es in dem Schreiben. Österreich müsse wieder ein Platz \"unter den führenden liberalen Demokratien\"&nbsp; zurückgegeben werden. &nbsp;</p><p>Bekräftigt werden erneut die Forderungen, die bereits teilweise im Katalog des Volksbegehrens aufgestellt wurden. Darunter ein glaubwürdiges Informationsfreiheitpaket, die Schaffung einer Bundesstaatsanwaltschaft, die nachhaltige Entpolitisierung des ORF, die Schließung von Lücken im Korruptionsstrafrecht sowie der Erhalt des Kulturerbes Wiener Zeitung.&nbsp;</p><p><em>„<i><q cite=\"Irmgard Griss\">Für uns ist besonders wichtig, dass angesichts der multiplen Krisen und des besorgniserregenden Vertrauensverlustes in die Politik nun endlich glaubwürdige und handfeste Fortschritte in der Korruptionsbekämpfung gemacht werden. Österreich braucht einen Neustart, der klar und deutlich ‚So sind wir nicht‘ ruft</q></i>“</em>, fordert Irmgard Griss, anlässlich des Welt-Antikorruptionstages. &nbsp;&nbsp;</p><p><b>Welt-Antikorruptionstag fehlt nötige Aufmerksamkeit in Österreich&nbsp;</b></p><p>Seit fast zwei Jahrzehnten wird dieser Welt-Antikorruptionstag in vielen Staaten begangen, in Österreich ist es still dazu. Dabei ist die Alpenrepublik der mittelbare Geburtsort des Tages – denn er wurde 2003 anlässlich der Unterzeichnung der am UN-Amtssitz in Wien beschlossenen UN-Konvention gegen Korruption durch die Vereinten Nationen ins Leben gerufen. Als erster weltweit völkerrechtlich bindender Vertrag zur Korruptionsbekämpfung war dies ein wegweisender Schritt. „<q cite=\"Martin Kreutner, Proponent des Rechtsstaat und Anti-Korruptionsvolksbegehrens\">Es wird Zeit, dass Österreich – besonders angesichts der vielen Korruptionsskandale der letzten Jahre – dem Welt-Antikorruptionstag und dem Thema endlich die Aufmerksamkeit schenkt, die sie verdienen. Korruption destabilisiert auch Demokratien und schädigt den Wirtschaftsstandort. Dafür braucht es ein breites Bewusstsein in der Bevölkerung, zu dem dieser Tag beitragen kann</q>“, erläutert Martin Kreutner, Proponent des Rechtsstaat und Anti-Korruptionsvolksbegehrens und lädt die politischen Entscheidungsträger ein, „die Korruptionsbekämpfung zu einem der zentralen und parteienübergreifenden Ziele zu machen und darüber gegenüber dem Souverän, der Bevölkerung Rechenschaft abzulegen“.</p><p><b><u>Unterzeichnende Organisationen:</u></b><br> </p><ul><li>Rechtsstaat &amp; Antikorruptionsvolksbegehren</li><li>Amnesty International Österreich</li><li>#aufstehn</li><li>BürgerInnen Forum Europa</li><li>Demokratiestiftung (Gründungsverein)</li><li>Forum Informationsfreiheit</li><li>Greenpeace Österreich</li><li>Institut für Interne Revision (IAA – Austria)</li><li>Österreichische Liga für Menschenrechte</li><li>Presseclub Concordia</li><li>Reporter ohne Grenzen (Österreich)</li><li>Saubere Hände</li><li>Transitforum Austria-Tirol</li><li>Wiener Forum für Demokratie und Menschenrechte<u>&nbsp;</u></li></ul><p><u>Downloads:</u>&nbsp;</p><p>Den offenen Brief, der gleichlautend an die politischen Entscheidungsträgerinnen und Entscheidungsträger erging, finden Sie <a target=\"_blank\" href=\"https://we.tl/t-6hDPkZrIiC\">hier</a>. &nbsp;</p>",
+    "inquiryHint": {
+     "content": "Jan Hofmann, The Skills Group\nE: hofmann@skills.at\nM: +43 664 88236197",
+     "contenthtml": "Jan Hofmann, The Skills Group<br /> E: <a href=\"mailto:hofmann@skills.at\">hofmann@skills.at</a><br /> M: +43 664 88236197"
+    },
+    "docsrc": "OTS",
+    "subtitle": {
+     "content": "Zum Welt-Antikorruptionstag wenden sich die Vertreter des Antikorruptionsbegehrens in einer „Allianz gegen Korruption“ mit einem offenen Brief an die politischen Entscheidungsträger.",
+     "contenthtml": "Zum Welt-Antikorruptionstag wenden sich die Vertreter des Antikorruptionsbegehrens in einer „Allianz gegen Korruption“ mit einem offenen Brief an die politischen Entscheidungsträger."
+    },
+    "disclaimer": {
+     "content": "OTS-ORIGINALTEXT PRESSEAUSSENDUNG UNTER AUSSCHLIESSLICHER\nINHALTLICHER VERANTWORTUNG DES AUSSENDERS - WWW.OTS.AT",
+     "contenthtml": "OTS-ORIGINALTEXT PRESSEAUSSENDUNG UNTER AUSSCHLIESSLICHER<br /> INHALTLICHER VERANTWORTUNG DES AUSSENDERS - <a href=\"https://WWW.OTS.AT\" target=\"_blank\">WWW.OTS.AT</a>"
+    },
+    "lead": {
+     "content": "Zum Welt-Antikorruptionstag wenden sich die Vertreter des Antikorruptionsbegehrens in einer „Allianz gegen Korruption“ mit einem offenen Brief an die politischen Entscheidungsträger.",
+     "contenthtml": "Zum Welt-Antikorruptionstag wenden sich die Vertreter des Antikorruptionsbegehrens in einer „Allianz gegen Korruption“ mit einem offenen Brief an die politischen Entscheidungsträger."
+    },
+    "channel": [
+     {
+      "name": "Politik",
+      "slug": "politik"
+     },
+     {
+      "name": "Chronik",
+      "slug": "chronik"
+     }
+    ],
+    "geo": {
+     "fulladdressline": {
+      "content": "Perlhofgasse 2b/1/20,\n 2372 Gießhübl,\n Wien,\n Österreich",
+      "contenthtml": "Perlhofgasse 2b/1/20,<br /> 2372 Gießhübl,<br /> Wien,<br /> Österreich"
+     }
+    }
+   }
+  },
+  "h": {},
+  "s": 200,
+  "st": "OK",
+  "u": "https://core2023.ots.at/api/v1/pressrelease/OTS_20221208_OTS0043",
+  "rt": "json"
+ },
+ "__nghData__": [
+  {},
+  {
+   "n": {
+    "2": "hfn4"
+   }
+  },
+  {
+   "t": {
+    "0": "t4",
+    "4": "t5",
+    "6": "t6",
+    "7": "t7",
+    "8": "t8",
+    "10": "t9",
+    "12": "t12",
+    "13": "t13",
+    "14": "t14",
+    "16": "t15",
+    "17": "t16"
+   },
+   "c": {
+    "0": [],
+    "4": [
+     {
+      "i": "t5",
+      "r": 1
+     }
+    ],
+    "6": [],
+    "7": [
+     {
+      "i": "t7",
+      "r": 1
+     }
+    ],
+    "8": [],
+    "10": [
+     {
+      "i": "t9",
+      "r": 2,
+      "t": {
+       "0": "t10"
+      },
+      "c": {
+       "0": [
+        {
+         "i": "t4",
+         "r": 1,
+         "t": {
+          "0": "t11"
+         },
+         "c": {
+          "0": []
+         }
+        }
+       ]
+      }
+     }
+    ],
+    "12": [],
+    "13": [],
+    "14": [
+     {
+      "i": "t14",
+      "r": 1
+     }
+    ],
+    "16": [],
+    "17": [
+     {
+      "i": "t16",
+      "r": 1,
+      "t": {
+       "1": "t17"
+      },
+      "c": {
+       "1": []
+      },
+      "n": {
+       "3": "0fn"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": {
+    "1": "0f",
+    "7": "6fn",
+    "15": "14fnfn2fnf",
+    "16": "15f",
+    "17": "14fnfn2fn4fn3",
+    "22": "21f",
+    "27": "26f",
+    "32": "31f",
+    "37": "36f",
+    "42": "41f"
+   },
+   "t": {
+    "4": "t1",
+    "7": "t2",
+    "8": "t3"
+   },
+   "c": {
+    "4": [],
+    "7": [
+     {
+      "i": "t2",
+      "r": 1,
+      "n": {
+       "1": "0f"
+      }
+     }
+    ],
+    "8": []
+   }
+  },
+  {
+   "n": {
+    "2": "hfn",
+    "5": "hfn2"
+   }
+  },
+  {
+   "t": {
+    "60": "t19"
+   },
+   "c": {
+    "60": [
+     {
+      "i": "t19",
+      "r": 2,
+      "x": 8
+     }
+    ]
+   },
+   "n": {
+    "73": "72fnf"
+   }
+  },
+  {
+   "t": {
+    "0": "t0",
+    "2": "t18"
+   },
+   "c": {
+    "0": [
+     {
+      "i": "t0",
+      "r": 1
+     }
+    ],
+    "1": [
+     {
+      "i": "c3445284292",
+      "r": 1
+     }
+    ],
+    "2": [
+     {
+      "i": "t18",
+      "r": 1
+     }
+    ]
+   }
+  }
+ ]
+}

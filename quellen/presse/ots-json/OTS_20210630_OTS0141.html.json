@@ -1,0 +1,486 @@
+{
+ "3023957592": {
+  "b": {
+   "error": [],
+   "meta": {
+    "endpoint": "emittentNew",
+    "emittentId": "34871",
+    "query": "",
+    "maxCountPerPage": 15,
+    "page": 1,
+    "totalPages": 1,
+    "count": 1,
+    "totalCount": 1,
+    "fromCache": true
+   },
+   "result": [
+    {
+     "id": "fe1408e1-f537-468a-950f-6307aca92263",
+     "name": "Antikorruptionsbegehren",
+     "presskitId": "34871",
+     "status": "APPROVED",
+     "logo": {
+      "id": "a143e822-60c8-4d47-96b6-5dcfc4eb7139",
+      "logoId": "12997",
+      "filename": null,
+      "format": "GIF",
+      "logoUrls": {
+       "SM_W": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.sm_w",
+       "MD_H": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.md_h",
+       "XXS_W": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xxs_w",
+       "XL_W": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xl_w",
+       "SM_H": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.sm_h",
+       "XXS_Q": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xxs_q",
+       "ORIGINAL": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.original",
+       "XL_Q": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xl_q",
+       "LG_W": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.lg_w",
+       "XS_Q": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xs_q",
+       "MD_W": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.md_w",
+       "MD_Q": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.md_q",
+       "XL_H": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xl_h",
+       "LG_H": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.lg_h",
+       "XXS_H": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xxs_h",
+       "SM_Q": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.sm_q",
+       "XS_W": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xs_w",
+       "LG_Q": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.lg_q",
+       "XS_H": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xs_h"
+      }
+     },
+     "logoLinkUrl": null,
+     "industry": "20000575",
+     "companyInformation": {
+      "contacts": null,
+      "socialMedia": [],
+      "additionalLinks": [],
+      "info": "",
+      "empty": true
+     },
+     "contactPersons": [],
+     "valid": true,
+     "slug": "antikorruptionsbegehren"
+    }
+   ]
+  },
+  "h": {},
+  "s": 200,
+  "st": "OK",
+  "u": "https://core2023.ots.at/api/v1/emittentNew?emittentId=34871",
+  "rt": "json"
+ },
+ "3661040691": {
+  "b": {
+   "error": [],
+   "meta": {
+    "endpoint": "pressrelease",
+    "schluessel": "OTS_20210630_OTS0141",
+    "fromCache": true
+   },
+   "result": {
+    "titleSlug": "erste-unterstuetzungserklaerungen-fuer-antikorruptionsbegehren",
+    "emittentSlug": "antikorruptionsbegehren",
+    "keywords": [
+     "Fotogalerie",
+     "Volksbegehren",
+     "Korruption",
+     "Rechtsstaat",
+     "Justiz",
+     "Justiz, Kriminalität"
+    ],
+    "type": "TEXT",
+    "quote": [
+     {
+      "content": "Die starke Resonanz zeigt uns, dass die Österreicherinnen und Österreicher nicht länger bereit sind, Korruption und Angriffe auf unseren Rechtsstaat hinzunehmen. Nur weil manches angeblich ,immer schon so war‘, muss es nicht so bleiben. Es darf auch nicht so bleiben. Die Bürgerinnen und Bürger haben es nun in der Hand, für Veränderung zu sorgen",
+      "contenthtml": "Die starke Resonanz zeigt uns, dass die Österreicherinnen und Österreicher nicht länger bereit sind, Korruption und Angriffe auf unseren Rechtsstaat hinzunehmen. Nur weil manches angeblich ,immer schon so war‘, muss es nicht so bleiben. Es darf auch nicht so bleiben. Die Bürgerinnen und Bürger haben es nun in der Hand, für Veränderung zu sorgen",
+      "author": "Irmgard Griss"
+     }
+    ],
+    "customerCode": "SKI",
+    "apafsGalleryUrl": "https://www.apa-fotoservice.at/galerie/25766/",
+    "articlePrefix": "Wien (OTS) -",
+    "logopath": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.sm_h",
+    "htmlMeta": {
+     "title": "Erste Unterstützungserklärungen für Antikorruptionsbegehren",
+     "name": {
+      "description": "",
+      "keywords": "Fotogalerie, Volksbegehren, Korruption, Rechtsstaat, Justiz, APA, OTS, APA-OTS",
+      "apple-itunes-app": "app-id=360706674",
+      "twitter:card": "summary",
+      "twitter:image": "https://core2023.ots.at/api/v1/file/2021/06/30/OBS/OBS_20210630_OBS0040_1625046653_large.jpg",
+      "twitter:site": "@apaots",
+      "twitter:url": "https://www.ots.at/presseaussendung/OTS_20210630_OTS0141/erste-unterstuetzungserklaerungen-fuer-antikorruptionsbegehren",
+      "twitter:title": "Erste Unterstützungserklärungen für Antikorruptionsbegehren",
+      "twitter:description": "Seit heute können auf Gemeindeämtern Unterstützungserklärungen für das „Rechtsstaat & Anti-Korruptionsvolksbegehren“ abgegeben werden. Auch online ist dies möglich."
+     },
+     "canonicalLink": "https://www.ots.at/presseaussendung/OTS_20210630_OTS0141/erste-unterstuetzungserklaerungen-fuer-antikorruptionsbegehren",
+     "property": {
+      "fb:admins": "100000800184779",
+      "fb:pages": [
+       "175957635776999",
+       "113528797561"
+      ],
+      "og:site_name": "OTS.at",
+      "og:title": "Erste Unterstützungserklärungen für Antikorruptionsbegehren",
+      "og:description": "Seit heute können auf Gemeindeämtern Unterstützungserklärungen für das „Rechtsstaat & Anti-Korruptionsvolksbegehren“ abgegeben werden. Auch online ist dies möglich.",
+      "og:url": "https://www.ots.at/presseaussendung/OTS_20210630_OTS0141/erste-unterstuetzungserklaerungen-fuer-antikorruptionsbegehren",
+      "og:type": "article",
+      "og:image": "https://core2023.ots.at/api/v1/file/2021/06/30/OBS/OBS_20210630_OBS0040_1625046653_large.jpg",
+      "og:image:type": "image/jpeg"
+     }
+    },
+    "key": "OTS_20210630_OTS0141",
+    "title": {
+     "content": "Erste Unterstützungserklärungen für Antikorruptionsbegehren",
+     "contenthtml": "Erste Unterstützungserklärungen für Antikorruptionsbegehren"
+    },
+    "article": [
+     {
+      "type": "text",
+      "content": "Utl.: Seit heute können auf Gemeindeämtern Unterstützungserklärungen\n      für das „Rechtsstaat & Anti-Korruptionsvolksbegehren“\n      abgegeben werden. Auch online ist dies möglich. =",
+      "contenthtml": "Utl.: Seit heute können auf Gemeindeämtern Unterstützungserklärungen<br /> für das „Rechtsstaat & Anti-Korruptionsvolksbegehren“<br /> abgegeben werden. Auch online ist dies möglich. ="
+     },
+     {
+      "type": "text",
+      "content": "Wien (OTS) - Eine Reihe bekannter Persönlichkeiten machte heute von\nIhrer Möglichkeit Gebrauch, die ersten Unterstützungserklärung für\ndas „Rechtsstaat & Anti-Korruptionsvolksbegehren“ abzugeben. Unter\nden Erstunterzeichner/innen, die sich dazu im Amthaus Margareten\neinfanden, waren u. a. die ehemalige Justizministerin Maria BERGER,\ndie Kulturwissenschaftlerin Judith KOHLENBERGER, Maria MAYRHOFER von\nder zivilgesellschaftlichen Plattform #aufstehn,\nMenschenrechtsexperte Manfred NOWAK, Schriftstellerin Julya\nRABINOWICH, Unternehmerin Gexi TOSTMANN und die ehemalige\nSkirennläuferin Nicola WERDENIGG.",
+      "contenthtml": "Wien (OTS) - Eine Reihe bekannter Persönlichkeiten machte heute von<br /> Ihrer Möglichkeit Gebrauch, die ersten Unterstützungserklärung für<br /> das „Rechtsstaat & Anti-Korruptionsvolksbegehren“ abzugeben. Unter<br /> den Erstunterzeichner/innen, die sich dazu im Amthaus Margareten<br /> einfanden, waren u. a. die ehemalige Justizministerin Maria BERGER,<br /> die Kulturwissenschaftlerin Judith KOHLENBERGER, Maria MAYRHOFER von<br /> der zivilgesellschaftlichen Plattform #aufstehn,<br /> Menschenrechtsexperte Manfred NOWAK, Schriftstellerin Julya<br /> RABINOWICH, Unternehmerin Gexi TOSTMANN und die ehemalige<br /> Skirennläuferin Nicola WERDENIGG."
+     },
+     {
+      "type": "text",
+      "content": "Mit Othmar KARAS, Vizepräsident des Europäischen Parlaments, und\ndem ehemaligen EU-Kommissar Franz FISCHLER gaben heute überdies zwei\nbekannte Vertreter der ÖVP ihre Unterstützung für das „Rechtsstaat &\nAnti-Korruptionsvolksbegehren“ bekannt.",
+      "contenthtml": "Mit Othmar KARAS, Vizepräsident des Europäischen Parlaments, und<br /> dem ehemaligen EU-Kommissar Franz FISCHLER gaben heute überdies zwei<br /> bekannte Vertreter der ÖVP ihre Unterstützung für das „Rechtsstaat &<br /> Anti-Korruptionsvolksbegehren“ bekannt."
+     },
+     {
+      "type": "text",
+      "content": "8.401 Unterstützungserklärungen erforderlich",
+      "contenthtml": "8.401 Unterstützungserklärungen erforderlich"
+     },
+     {
+      "type": "text",
+      "content": "Damit geht das Antikorruptionsbegehren rund zwei Wochen nach\nseiner öffentlichen Präsentation in die nächste Phase. Der Antrag auf\nEinleitung eines Volksbegehrens muss von einem Promille der\nösterreichischen Wohnbevölkerung unterstützt werden, aktuell sind\ndaher mindestens 8.401 Unterstützungserklärungen notwendig, damit das\n„Rechtsstaat & Anti-Korruptionsvolksbegehren“ stattfinden wird. Die\nProponentinnen und Proponenten sind sehr zuversichtlich, dieses Ziel\ninnerhalb der nächsten Tage zu erreichen – und wollen deutlich mehr\nals die rechtlich erforderlichen Unterstützungserklärungen sammeln.",
+      "contenthtml": "Damit geht das Antikorruptionsbegehren rund zwei Wochen nach<br /> seiner öffentlichen Präsentation in die nächste Phase. Der Antrag auf<br /> Einleitung eines Volksbegehrens muss von einem Promille der<br /> österreichischen Wohnbevölkerung unterstützt werden, aktuell sind<br /> daher mindestens 8.401 Unterstützungserklärungen notwendig, damit das<br /> „Rechtsstaat & Anti-Korruptionsvolksbegehren“ stattfinden wird. Die<br /> Proponentinnen und Proponenten sind sehr zuversichtlich, dieses Ziel<br /> innerhalb der nächsten Tage zu erreichen – und wollen deutlich mehr<br /> als die rechtlich erforderlichen Unterstützungserklärungen sammeln."
+     },
+     {
+      "type": "text",
+      "content": "„Die starke Resonanz zeigt uns, dass die Österreicherinnen und\nÖsterreicher nicht länger bereit sind, Korruption und Angriffe auf\nunseren Rechtsstaat hinzunehmen. Nur weil manches angeblich ,immer\nschon so war‘, muss es nicht so bleiben. Es darf auch nicht so\nbleiben. Die Bürgerinnen und Bürger haben es nun in der Hand, für\nVeränderung zu sorgen“, so die ehemalige Präsidentin des Obersten\nGerichtshofs, Irmgard Griss, im Namen der Proponentinnen und\nProponenten des Volksbegehrens.",
+      "contenthtml": "„Die starke Resonanz zeigt uns, dass die Österreicherinnen und<br /> Österreicher nicht länger bereit sind, Korruption und Angriffe auf<br /> unseren Rechtsstaat hinzunehmen. Nur weil manches angeblich ,immer<br /> schon so war‘, muss es nicht so bleiben. Es darf auch nicht so<br /> bleiben. Die Bürgerinnen und Bürger haben es nun in der Hand, für<br /> Veränderung zu sorgen“, so die ehemalige Präsidentin des Obersten<br /> Gerichtshofs, Irmgard Griss, im Namen der Proponentinnen und<br /> Proponenten des Volksbegehrens."
+     },
+     {
+      "type": "text",
+      "content": "Abgabe auch online möglich",
+      "contenthtml": "Abgabe auch online möglich"
+     },
+     {
+      "type": "text",
+      "content": "Unterstützungserklärungen können mit einer persönlichen\nUnterschrift – unabhängig vom Hauptwohnsitz – vor einer beliebigen\nGemeinde (in Statutarstädten beim Magistrat, in Wien auf den\nMagistratischen Bezirksämtern) während der jeweiligen Amtsstunden\nabgegeben werden. Die Unterlagen liegen vor Ort auf, das Mitbringen\neines Unterstützungserklärung-Formulars ist daher nicht mehr\nerforderlich.",
+      "contenthtml": "Unterstützungserklärungen können mit einer persönlichen<br /> Unterschrift – unabhängig vom Hauptwohnsitz – vor einer beliebigen<br /> Gemeinde (in Statutarstädten beim Magistrat, in Wien auf den<br /> Magistratischen Bezirksämtern) während der jeweiligen Amtsstunden<br /> abgegeben werden. Die Unterlagen liegen vor Ort auf, das Mitbringen<br /> eines Unterstützungserklärung-Formulars ist daher nicht mehr<br /> erforderlich."
+     },
+     {
+      "type": "text",
+      "content": "Mit einer qualifizierten elektronischen Signatur (Handy-Signatur\noder Bürgerkarte) ist die Abgabe von Unterstützungserklärungen auch\nonline möglich. Nähere Informationen dazu finden Sie unter folgendem\nLink:\n[https://www.oesterreich.gv.at/themen/leben_in_oesterreich/buergerbet\neiligung___direkte_demokratie/2/Seite.320472.html]\n(https://www.oesterreich.gv.at/themen/leben_in_oesterreich/buergerbet\neiligung___direkte_demokratie/2/Seite.320472.html)",
+      "contenthtml": "Mit einer qualifizierten elektronischen Signatur (Handy-Signatur<br /> oder Bürgerkarte) ist die Abgabe von Unterstützungserklärungen auch<br /> online möglich. Nähere Informationen dazu finden Sie unter folgendem<br /> Link:<br /> [<a href=\"https://www.oesterreich.gv.at/themen/leben_in_oesterreich/buergerbet\" target=\"_blank\">https://www.oesterreich.gv.at/themen/leben_in_oesterreich/buergerbet</a><br /> eiligung___direkte_demokratie/2/Seite.320472.html]<br /> (<a href=\"https://www.oesterreich.gv.at/themen/leben_in_oesterreich/buergerbet\" target=\"_blank\">https://www.oesterreich.gv.at/themen/leben_in_oesterreich/buergerbet</a><br /> eiligung___direkte_demokratie/2/Seite.320472.html)"
+     },
+     {
+      "type": "text",
+      "content": "Unterstützungswillige müssen am Tag der Unterstützung das\nWahlrecht zum Nationalrat besitzen, d. h. am letzten Tag des\nEintragungszeitraums (der aus heutiger Sicht nicht vor Ende September\nliegen wird) das 16. Lebensjahr vollendet haben und in der\nWählerevidenz einer Gemeinde eingetragen sein.",
+      "contenthtml": "Unterstützungswillige müssen am Tag der Unterstützung das<br /> Wahlrecht zum Nationalrat besitzen, d. h. am letzten Tag des<br /> Eintragungszeitraums (der aus heutiger Sicht nicht vor Ende September<br /> liegen wird) das 16. Lebensjahr vollendet haben und in der<br /> Wählerevidenz einer Gemeinde eingetragen sein."
+     },
+     {
+      "type": "text",
+      "content": "Unterstützungserklärungen werden übrigens bei der Berechnung der\nAnzahl an Unterschriften für das Volksbegehren miteingerechnet – wer\njetzt eine abgibt, muss daher im Eintragungszeitraum nicht nochmals\naufs Gemeindeamt.",
+      "contenthtml": "Unterstützungserklärungen werden übrigens bei der Berechnung der<br /> Anzahl an Unterschriften für das Volksbegehren miteingerechnet – wer<br /> jetzt eine abgibt, muss daher im Eintragungszeitraum nicht nochmals<br /> aufs Gemeindeamt."
+     },
+     {
+      "type": "text",
+      "content": "Erstes Crowdfunding-Ziel wurde erreicht",
+      "contenthtml": "Erstes Crowdfunding-Ziel wurde erreicht"
+     },
+     {
+      "type": "text",
+      "content": "Schon am Montag erreichte das Antikorruptionsbegehren einen\nwichtigen Meilenstein: Der in der Vorwoche auf der\nzivilgesellschaftlichen Crowdfunding-Plattform Respekt.net gestartete\nSpendenaufruf konnte das gesetzte Ziel innerhalb weniger Tage\nerreichen. Dank der Unterstützung von über 1.400 Kleinspender/innen\nkamen bereits über 85.000 Euro zusammen.",
+      "contenthtml": "Schon am Montag erreichte das Antikorruptionsbegehren einen<br /> wichtigen Meilenstein: Der in der Vorwoche auf der<br /> zivilgesellschaftlichen Crowdfunding-Plattform Respekt.net gestartete<br /> Spendenaufruf konnte das gesetzte Ziel innerhalb weniger Tage<br /> erreichen. Dank der Unterstützung von über 1.400 Kleinspender/innen<br /> kamen bereits über 85.000 Euro zusammen."
+     },
+     {
+      "type": "text",
+      "content": "Aufgrund dieser erfreulichen Resonanz wurde das Spendenziel nun\nauf 100.000 Euro erhöht. Damit besteht auch weiterhin die\nMöglichkeit, das Volksbegehren unter\n[https://respekt.net/antikorruption]\n(https://respekt.net/antikorruption) mit einem finanziellen Beitrag\nzu unterstützen. (Schluss)",
+      "contenthtml": "Aufgrund dieser erfreulichen Resonanz wurde das Spendenziel nun<br /> auf 100.000 Euro erhöht. Damit besteht auch weiterhin die<br /> Möglichkeit, das Volksbegehren unter<br /> [https://respekt.net/antikorruption]<br /> (https://respekt.net/antikorruption) mit einem finanziellen Beitrag<br /> zu unterstützen. (Schluss)"
+     },
+     {
+      "type": "text",
+      "content": "Weitere Bilder in der [APA-Fotogalerie]\n(https://www.apa-fotoservice.at/galerie/25766)",
+      "contenthtml": "Weitere Bilder in der [APA-Fotogalerie]<br /> (<a href=\"https://www.apa-fotoservice.at/galerie/25766\" target=\"_blank\">https://www.apa-fotoservice.at/galerie/25766</a>)"
+     },
+     {
+      "type": "text",
+      "content": "Bild(er) zu dieser Aussendung finden Sie im AOM / Originalbild-Service\nsowie im OTS-Bildarchiv unter http://bild.ots.at",
+      "contenthtml": "Bild(er) zu dieser Aussendung finden Sie im AOM / Originalbild-Service<br /> sowie im OTS-Bildarchiv unter http://bild.ots.at"
+     },
+     {
+      "type": "inquiryHint",
+      "content": "Jan Hofmann\n   The Skills Group\n   E: hofmann@skills.at\n   M: +43 664 88236197",
+      "contenthtml": "Jan Hofmann<br /> The Skills Group<br /> E: <a href=\"mailto:hofmann@skills.at\">hofmann@skills.at</a><br /> M: +43 664 88236197"
+     }
+    ],
+    "pressreleasenumber": "OTS0141",
+    "date": "2021-06-30",
+    "time": "11:50:45",
+    "timestamp": "1625046645",
+    "logoId": "12997",
+    "emittentName": "Antikorruptionsbegehren",
+    "emittentId": "34871",
+    "slugLine": "Fotogalerie/Volksbegehren/Korruption/Rechtsstaat/Justiz",
+    "articleHtml": "<p>Eine Reihe bekannter Persönlichkeiten machte heute von Ihrer Möglichkeit Gebrauch, die ersten Unterstützungserklärung für das „Rechtsstaat &amp; Anti-Korruptionsvolksbegehren“ abzugeben. Unter den Erstunterzeichner/innen, die sich dazu im Amthaus Margareten einfanden, waren u. a. die ehemalige Justizministerin Maria BERGER, die Kulturwissenschaftlerin Judith KOHLENBERGER, Maria MAYRHOFER von der zivilgesellschaftlichen Plattform #aufstehn, Menschenrechtsexperte Manfred NOWAK, Schriftstellerin Julya RABINOWICH, Unternehmerin Gexi TOSTMANN und die ehemalige Skirennläuferin Nicola WERDENIGG.</p><p>Mit Othmar KARAS, Vizepräsident des Europäischen Parlaments, und dem ehemaligen EU-Kommissar Franz FISCHLER gaben heute überdies zwei bekannte Vertreter der ÖVP ihre Unterstützung für das „Rechtsstaat &amp; Anti-Korruptionsvolksbegehren“ bekannt.&nbsp;</p><p><b>8.401 Unterstützungserklärungen erforderlich</b>&nbsp;</p><p>Damit geht das Antikorruptionsbegehren rund zwei Wochen nach seiner öffentlichen Präsentation in die nächste Phase. Der Antrag auf Einleitung eines Volksbegehrens muss von einem Promille der österreichischen Wohnbevölkerung unterstützt werden, aktuell sind daher <strong>mindestens&nbsp;8.401 Unterstützungserklärungen</strong> notwendig, damit das „Rechtsstaat &amp; Anti-Korruptionsvolksbegehren“ stattfinden wird. Die Proponentinnen und Proponenten sind sehr zuversichtlich, dieses Ziel innerhalb der nächsten Tage zu erreichen –&nbsp;und wollen deutlich mehr als die rechtlich erforderlichen Unterstützungserklärungen sammeln.&nbsp;</p><p><q cite=\"Irmgard Griss\">„Die starke Resonanz zeigt uns, dass die Österreicherinnen und Österreicher nicht länger bereit sind, Korruption und Angriffe auf unseren Rechtsstaat hinzunehmen. Nur weil manches angeblich ,immer schon so war‘, muss es nicht so bleiben. Es darf auch nicht so bleiben. Die Bürgerinnen und Bürger haben es nun in der Hand, für Veränderung zu sorgen“</q>, so die ehemalige Präsidentin des Obersten Gerichtshofs, Irmgard Griss, im Namen der Proponentinnen und Proponenten des Volksbegehrens.&nbsp;</p><p><b>Abgabe auch online möglich</b>&nbsp;</p><p>Unterstützungserklärungen können mit einer persönlichen Unterschrift – unabhängig vom Hauptwohnsitz&nbsp;– vor einer beliebigen Gemeinde (in Statutarstädten beim Magistrat, in Wien auf den Magistratischen Bezirksämtern) während der jeweiligen Amtsstunden abgegeben werden. Die Unterlagen liegen vor Ort auf, das Mitbringen eines Unterstützungserklärung-Formulars ist daher nicht mehr erforderlich.&nbsp;</p><p>Mit einer qualifizierten elektronischen Signatur (Handy-Signatur oder Bürgerkarte) ist die Abgabe von Unterstützungserklärungen auch online möglich. Nähere Informationen dazu finden Sie unter folgendem Link: <a target=\"_blank\" href=\"https://www.oesterreich.gv.at/themen/leben_in_oesterreich/buergerbeteiligung___direkte_demokratie/2/Seite.320472.html\">https://www.oesterreich.gv.at/themen/leben_in_oesterreich/buergerbeteiligung___direkte_demokratie/2/Seite.320472.html</a>&nbsp;</p><p>Unterstützungswillige müssen am Tag der Unterstützung das Wahlrecht zum Nationalrat besitzen, d. h. am letzten Tag des Eintragungszeitraums (der aus heutiger Sicht nicht vor Ende September liegen wird) das 16. Lebensjahr vollendet haben und in der Wählerevidenz einer Gemeinde eingetragen sein.&nbsp;</p><p>Unterstützungserklärungen werden übrigens bei der Berechnung der Anzahl an Unterschriften für das Volksbegehren miteingerechnet –&nbsp;wer jetzt eine abgibt, muss daher im Eintragungszeitraum nicht nochmals aufs Gemeindeamt.&nbsp;</p><p><b>Erstes Crowdfunding-Ziel wurde erreicht</b>&nbsp;</p><p>Schon am Montag erreichte das Antikorruptionsbegehren einen wichtigen Meilenstein: Der in der Vorwoche auf der zivilgesellschaftlichen Crowdfunding-Plattform Respekt.net gestartete Spendenaufruf konnte das gesetzte Ziel innerhalb weniger Tage erreichen. Dank der Unterstützung von über 1.400 Kleinspender/innen kamen bereits über 85.000 Euro zusammen.&nbsp;</p><p>Aufgrund dieser erfreulichen Resonanz wurde das Spendenziel nun auf 100.000 Euro erhöht. Damit besteht auch weiterhin die Möglichkeit, das Volksbegehren unter <a target=\"_blank\" href=\"https://respekt.net/antikorruption\">https://respekt.net/antikorruption</a> mit einem finanziellen Beitrag zu unterstützen. (Schluss)</p><p>Weitere Bilder in der <a target=\"_blank\" href=\"https://www.apa-fotoservice.at/galerie/25766\">APA-Fotogalerie</a></p>",
+    "inquiryHint": {
+     "content": "Jan Hofmann\nThe Skills Group\nE: hofmann@skills.at\nM: +43 664 88236197",
+     "contenthtml": "Jan Hofmann<br /> The Skills Group<br /> E: <a href=\"mailto:hofmann@skills.at\">hofmann@skills.at</a><br /> M: +43 664 88236197"
+    },
+    "docsrc": "OTS",
+    "subtitle": {
+     "content": "Seit heute können auf Gemeindeämtern Unterstützungserklärungen für das „Rechtsstaat & Anti-Korruptionsvolksbegehren“ abgegeben werden. Auch online ist dies möglich.",
+     "contenthtml": "Seit heute können auf Gemeindeämtern Unterstützungserklärungen für das „Rechtsstaat & Anti-Korruptionsvolksbegehren“ abgegeben werden. Auch online ist dies möglich."
+    },
+    "disclaimer": {
+     "content": "OTS-ORIGINALTEXT PRESSEAUSSENDUNG UNTER AUSSCHLIESSLICHER\nINHALTLICHER VERANTWORTUNG DES AUSSENDERS - WWW.OTS.AT",
+     "contenthtml": "OTS-ORIGINALTEXT PRESSEAUSSENDUNG UNTER AUSSCHLIESSLICHER<br /> INHALTLICHER VERANTWORTUNG DES AUSSENDERS - <a href=\"https://WWW.OTS.AT\" target=\"_blank\">WWW.OTS.AT</a>"
+    },
+    "lead": {
+     "content": "Seit heute können auf Gemeindeämtern Unterstützungserklärungen für das „Rechtsstaat & Anti-Korruptionsvolksbegehren“ abgegeben werden. Auch online ist dies möglich.",
+     "contenthtml": "Seit heute können auf Gemeindeämtern Unterstützungserklärungen für das „Rechtsstaat & Anti-Korruptionsvolksbegehren“ abgegeben werden. Auch online ist dies möglich."
+    },
+    "channel": [
+     {
+      "name": "Politik",
+      "slug": "politik"
+     },
+     {
+      "name": "Chronik",
+      "slug": "chronik"
+     }
+    ],
+    "geo": {
+     "fulladdressline": {
+      "content": "Perlhofgasse 2b/1/20,\n 2372 Gießhübl,\n Wien,\n Österreich",
+      "contenthtml": "Perlhofgasse 2b/1/20,<br /> 2372 Gießhübl,<br /> Wien,<br /> Österreich"
+     }
+    },
+    "attachment": {
+     "OBS_20210630_OBS0040": {
+      "location": "Wien / Österreich",
+      "credit": "Antikorruptionsbegehren/APA-Fotoservice/Tanzer",
+      "photographer": "Richard Tanzer",
+      "motiv": "Gruppe",
+      "type": "IMAGE",
+      "file": {
+       "original": {
+        "url": "https://core2023.ots.at/api/v1/file/2021/06/30/OBS/OBS_20210630_OBS0040_1625046653.jpg",
+        "ratio": 1.5,
+        "filesize": "743.83KB",
+        "extension": "jpg"
+       },
+       "preview": {
+        "small": {
+         "url": "https://core2023.ots.at/api/v1/file/2021/06/30/OBS/OBS_20210630_OBS0040_1625046653_small.jpg",
+         "ratio": 1.5
+        },
+        "medium": {
+         "url": "https://core2023.ots.at/api/v1/file/2021/06/30/OBS/OBS_20210630_OBS0040_1625046653_medium.jpg",
+         "ratio": 1.5
+        },
+        "large": {
+         "url": "https://core2023.ots.at/api/v1/file/2021/06/30/OBS/OBS_20210630_OBS0040_1625046653_large.jpg",
+         "ratio": 1.5
+        }
+       }
+      },
+      "key": "OBS_20210630_OBS0040",
+      "title": {
+       "content": "Fototermin Antikorruptionsbegehren",
+       "contenthtml": "Fototermin Antikorruptionsbegehren"
+      },
+      "article": [
+       {
+        "type": "text",
+        "content": "https://www.apa-fotoservice.at/galerie/25766 Im Bild von links\nnach rechts: Julya Rabinowich, Maria Berger, Nicola Werdenigg, Gexi\nTostmann, Martin Kreutner, Oliver Scheiber, Judith Kohlenberger,\nMaria Mayrhofer, Michael Ikrath, Manfred Nowak",
+        "contenthtml": "<a href=\"https://www.apa-fotoservice.at/galerie/25766\" target=\"_blank\">https://www.apa-fotoservice.at/galerie/25766</a> Im Bild von links nach rechts: Julya Rabinowich, Maria Berger, Nicola Werdenigg, Gexi Tostmann, Martin Kreutner, Oliver Scheiber, Judith Kohlenberger, Maria Mayrhofer, Michael Ikrath, Manfred Nowak"
+       }
+      ],
+      "date": "2021-06-30",
+      "time": "11:50:46",
+      "timestamp": "1625046646"
+     }
+    }
+   }
+  },
+  "h": {},
+  "s": 200,
+  "st": "OK",
+  "u": "https://core2023.ots.at/api/v1/pressrelease/OTS_20210630_OTS0141",
+  "rt": "json"
+ },
+ "__nghData__": [
+  {},
+  {
+   "n": {
+    "2": "hfn4"
+   }
+  },
+  {
+   "t": {
+    "0": "t4",
+    "4": "t5",
+    "6": "t6",
+    "7": "t7",
+    "8": "t8",
+    "10": "t9",
+    "12": "t12",
+    "13": "t13",
+    "14": "t14",
+    "16": "t15",
+    "17": "t16"
+   },
+   "c": {
+    "0": [],
+    "4": [
+     {
+      "i": "t5",
+      "r": 1
+     }
+    ],
+    "6": [],
+    "7": [
+     {
+      "i": "t7",
+      "r": 1
+     }
+    ],
+    "8": [],
+    "10": [
+     {
+      "i": "t9",
+      "r": 2,
+      "t": {
+       "0": "t10"
+      },
+      "c": {
+       "0": [
+        {
+         "i": "t4",
+         "r": 1,
+         "t": {
+          "0": "t11"
+         },
+         "c": {
+          "0": []
+         }
+        }
+       ]
+      }
+     }
+    ],
+    "12": [],
+    "13": [],
+    "14": [
+     {
+      "i": "t14",
+      "r": 1
+     }
+    ],
+    "16": [],
+    "17": [
+     {
+      "i": "t16",
+      "r": 1,
+      "t": {
+       "1": "t17"
+      },
+      "c": {
+       "1": []
+      },
+      "n": {
+       "3": "0fn"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": {
+    "1": "0f",
+    "7": "6fn",
+    "15": "14fnfn2fnf",
+    "16": "15f",
+    "17": "14fnfn2fn4fn3",
+    "22": "21f",
+    "27": "26f",
+    "32": "31f",
+    "37": "36f",
+    "42": "41f"
+   },
+   "t": {
+    "4": "t1",
+    "7": "t2",
+    "8": "t3"
+   },
+   "c": {
+    "4": [],
+    "7": [
+     {
+      "i": "t2",
+      "r": 1,
+      "n": {
+       "1": "0f"
+      }
+     }
+    ],
+    "8": []
+   }
+  },
+  {
+   "n": {
+    "2": "hfn",
+    "5": "hfn2"
+   }
+  },
+  {
+   "t": {
+    "60": "t19"
+   },
+   "c": {
+    "60": [
+     {
+      "i": "t19",
+      "r": 2,
+      "x": 8
+     }
+    ]
+   },
+   "n": {
+    "73": "72fnf"
+   }
+  },
+  {
+   "t": {
+    "0": "t0",
+    "2": "t18"
+   },
+   "c": {
+    "0": [
+     {
+      "i": "t0",
+      "r": 1
+     }
+    ],
+    "1": [
+     {
+      "i": "c3445284292",
+      "r": 1
+     }
+    ],
+    "2": [
+     {
+      "i": "t18",
+      "r": 1
+     }
+    ]
+   }
+  }
+ ]
+}

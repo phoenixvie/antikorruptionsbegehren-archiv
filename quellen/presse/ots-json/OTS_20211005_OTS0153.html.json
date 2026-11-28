@@ -1,0 +1,372 @@
+{
+ "3023957592": {
+  "b": {
+   "error": [],
+   "meta": {
+    "endpoint": "emittentNew",
+    "emittentId": "34871",
+    "query": "",
+    "maxCountPerPage": 15,
+    "page": 1,
+    "totalPages": 1,
+    "count": 1,
+    "totalCount": 1,
+    "fromCache": true
+   },
+   "result": [
+    {
+     "id": "fe1408e1-f537-468a-950f-6307aca92263",
+     "name": "Antikorruptionsbegehren",
+     "presskitId": "34871",
+     "status": "APPROVED",
+     "logo": {
+      "id": "a143e822-60c8-4d47-96b6-5dcfc4eb7139",
+      "logoId": "12997",
+      "filename": null,
+      "format": "GIF",
+      "logoUrls": {
+       "SM_W": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.sm_w",
+       "MD_H": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.md_h",
+       "XXS_W": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xxs_w",
+       "XL_W": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xl_w",
+       "SM_H": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.sm_h",
+       "XXS_Q": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xxs_q",
+       "ORIGINAL": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.original",
+       "XL_Q": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xl_q",
+       "LG_W": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.lg_w",
+       "XS_Q": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xs_q",
+       "MD_W": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.md_w",
+       "MD_Q": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.md_q",
+       "XL_H": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xl_h",
+       "LG_H": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.lg_h",
+       "XXS_H": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xxs_h",
+       "SM_Q": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.sm_q",
+       "XS_W": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xs_w",
+       "LG_Q": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.lg_q",
+       "XS_H": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xs_h"
+      }
+     },
+     "logoLinkUrl": null,
+     "industry": "20000575",
+     "companyInformation": {
+      "contacts": null,
+      "socialMedia": [],
+      "additionalLinks": [],
+      "info": "",
+      "empty": true
+     },
+     "contactPersons": [],
+     "valid": true,
+     "slug": "antikorruptionsbegehren"
+    }
+   ]
+  },
+  "h": {},
+  "s": 200,
+  "st": "OK",
+  "u": "https://core2023.ots.at/api/v1/emittentNew?emittentId=34871",
+  "rt": "json"
+ },
+ "4133861461": {
+  "b": {
+   "error": [],
+   "meta": {
+    "endpoint": "pressrelease",
+    "schluessel": "OTS_20211005_OTS0153",
+    "fromCache": true
+   },
+   "result": {
+    "titleSlug": "antikorruptionsbegehren-schwere-entgleisung-der-oevp",
+    "emittentSlug": "antikorruptionsbegehren",
+    "keywords": [
+     "ÖVP",
+     "WKStA",
+     "Rechtsstaat",
+     "Justiz",
+     "Justiz, Kriminalität"
+    ],
+    "type": "TEXT",
+    "customerCode": "SKI",
+    "articlePrefix": "Wien (OTS) -",
+    "logopath": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.sm_h",
+    "htmlMeta": {
+     "title": "Antikorruptionsbegehren: Schwere Entgleisung der ÖVP",
+     "name": {
+      "description": "",
+      "keywords": "ÖVP, WKStA, Rechtsstaat, Justiz, APA, OTS, APA-OTS",
+      "apple-itunes-app": "app-id=360706674",
+      "twitter:card": "summary",
+      "twitter:image": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.sm_h",
+      "twitter:site": "@apaots",
+      "twitter:url": "https://www.ots.at/presseaussendung/OTS_20211005_OTS0153/antikorruptionsbegehren-schwere-entgleisung-der-oevp",
+      "twitter:title": "Antikorruptionsbegehren: Schwere Entgleisung der ÖVP",
+      "twitter:description": "Attacken der ÖVP auf unabhängige Ermittlungsbehörden der Justiz „demokratiepolitisch bedenklich“ – Oberste Organe der Republik gefordert, sich schützend vor Rechtstaat zu stellen"
+     },
+     "canonicalLink": "https://www.ots.at/presseaussendung/OTS_20211005_OTS0153/antikorruptionsbegehren-schwere-entgleisung-der-oevp",
+     "property": {
+      "fb:admins": "100000800184779",
+      "fb:pages": [
+       "175957635776999",
+       "113528797561"
+      ],
+      "og:site_name": "OTS.at",
+      "og:title": "Antikorruptionsbegehren: Schwere Entgleisung der ÖVP",
+      "og:description": "Attacken der ÖVP auf unabhängige Ermittlungsbehörden der Justiz „demokratiepolitisch bedenklich“ – Oberste Organe der Republik gefordert, sich schützend vor Rechtstaat zu stellen",
+      "og:url": "https://www.ots.at/presseaussendung/OTS_20211005_OTS0153/antikorruptionsbegehren-schwere-entgleisung-der-oevp",
+      "og:type": "article",
+      "og:image": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.sm_h",
+      "og:image:type": "image/jpeg"
+     }
+    },
+    "key": "OTS_20211005_OTS0153",
+    "title": {
+     "content": "Antikorruptionsbegehren: Schwere Entgleisung der ÖVP",
+     "contenthtml": "Antikorruptionsbegehren: Schwere Entgleisung der ÖVP"
+    },
+    "article": [
+     {
+      "type": "text",
+      "content": "Utl.: Attacken der ÖVP auf unabhängige Ermittlungsbehörden der\n      Justiz „demokratiepolitisch bedenklich“ – Oberste Organe der\n      Republik gefordert, sich schützend vor Rechtstaat zu stellen =",
+      "contenthtml": "Utl.: Attacken der ÖVP auf unabhängige Ermittlungsbehörden der<br /> Justiz „demokratiepolitisch bedenklich“ – Oberste Organe der<br /> Republik gefordert, sich schützend vor Rechtstaat zu stellen ="
+     },
+     {
+      "type": "text",
+      "content": "Wien (OTS) - Scharfe Kritik an der heutigen Pressekonferenz der\nÖVP-Bundespartei übte der ehemalige Justizsprecher der ÖVP, Michael\nIkrath: „Diese neuerlichen Attacken auf unabhängige\nErmittlungsbehörden der Justiz sind einer Regierungspartei unwürdig\nund demokratiepolitisch bedenklich. Diese Sprache, die\ndahinterliegende Geisteshaltung und der ungenierte Versuch, die\nJustiz zu delegitimieren, sind eine schwer erträgliche Entgleisung,\ndie in einer gefestigten Demokratie und einem entwickelten\nRechtsstaat nichts verloren haben“, so Ikrath.",
+      "contenthtml": "Wien (OTS) - Scharfe Kritik an der heutigen Pressekonferenz der<br /> ÖVP-Bundespartei übte der ehemalige Justizsprecher der ÖVP, Michael<br /> Ikrath: „Diese neuerlichen Attacken auf unabhängige<br /> Ermittlungsbehörden der Justiz sind einer Regierungspartei unwürdig<br /> und demokratiepolitisch bedenklich. Diese Sprache, die<br /> dahinterliegende Geisteshaltung und der ungenierte Versuch, die<br /> Justiz zu delegitimieren, sind eine schwer erträgliche Entgleisung,<br /> die in einer gefestigten Demokratie und einem entwickelten<br /> Rechtsstaat nichts verloren haben“, so Ikrath."
+     },
+     {
+      "type": "text",
+      "content": "Die ÖVP überschreite damit nicht nur die „Grenzen des Anstands“,\nsondern untergrabe das Vertrauen in den Rechtsstaat. Ikrath weiter:\n„Angesichts der Tatsache, dass derzeit gegen hochrangige Vertreter\nder ÖVP wegen mutmaßlicher Rechtsbrüche ermittelt wird, ist das Motiv\nhinter diesen Attacken leicht zu durchschauen, was es aber nur noch\nschlimmer macht.“",
+      "contenthtml": "Die ÖVP überschreite damit nicht nur die „Grenzen des Anstands“,<br /> sondern untergrabe das Vertrauen in den Rechtsstaat. Ikrath weiter:<br /> „Angesichts der Tatsache, dass derzeit gegen hochrangige Vertreter<br /> der ÖVP wegen mutmaßlicher Rechtsbrüche ermittelt wird, ist das Motiv<br /> hinter diesen Attacken leicht zu durchschauen, was es aber nur noch<br /> schlimmer macht.“"
+     },
+     {
+      "type": "text",
+      "content": "Ikrath forderte die obersten Organe der Republik – insbesondere den\nBundespräsidenten, den Präsidenten des Nationalrats und die\nJustizministerin – dazu auf, sich schützend vor den Rechtsstaat und\ndie Gewaltenteilung zu stellen, eine Mäßigung der Worte einzumahnen\nund klarzustellen, dass solche Angriffe auf die Justizbehörden\ninakzeptabel sind.",
+      "contenthtml": "Ikrath forderte die obersten Organe der Republik – insbesondere den<br /> Bundespräsidenten, den Präsidenten des Nationalrats und die<br /> Justizministerin – dazu auf, sich schützend vor den Rechtsstaat und<br /> die Gewaltenteilung zu stellen, eine Mäßigung der Worte einzumahnen<br /> und klarzustellen, dass solche Angriffe auf die Justizbehörden<br /> inakzeptabel sind."
+     },
+     {
+      "type": "text",
+      "content": "Als einer der Proponenten des Rechtsstaat &\nAnti-Korruptionsvolksbegehrens forderte Ikrath den ÖVP-Abgeordneten\nHanger zu einer Entschuldigung auf. Dass Hanger in Interviews erklärt\nhabe, das Volksbegehren unterschreiben zu wollen, müsse angesichts\nseiner heutigen Aussagen „als übler Scherz“ beurteilt werden, so\nIkrath abschließend. (Schluss)",
+      "contenthtml": "Als einer der Proponenten des Rechtsstaat &<br /> Anti-Korruptionsvolksbegehrens forderte Ikrath den ÖVP-Abgeordneten<br /> Hanger zu einer Entschuldigung auf. Dass Hanger in Interviews erklärt<br /> habe, das Volksbegehren unterschreiben zu wollen, müsse angesichts<br /> seiner heutigen Aussagen „als übler Scherz“ beurteilt werden, so<br /> Ikrath abschließend. (Schluss)"
+     },
+     {
+      "type": "inquiryHint",
+      "content": "Stefan A. Sengl, The Skills Group\n   E: sengl@skills.at\n   M: +43 664 3104409",
+      "contenthtml": "Stefan A. Sengl, The Skills Group<br /> E: <a href=\"mailto:sengl@skills.at\">sengl@skills.at</a><br /> M: +43 664 3104409"
+     }
+    ],
+    "pressreleasenumber": "OTS0153",
+    "date": "2021-10-05",
+    "time": "13:13:29",
+    "timestamp": "1633432409",
+    "logoId": "12997",
+    "emittentName": "Antikorruptionsbegehren",
+    "emittentId": "34871",
+    "slugLine": "ÖVP/WKStA/Rechtsstaat/Justiz",
+    "articleHtml": "<p>Scharfe Kritik an der heutigen Pressekonferenz der ÖVP-Bundespartei übte der ehemalige Justizsprecher der ÖVP, Michael Ikrath: „Diese neuerlichen Attacken auf unabhängige Ermittlungsbehörden der Justiz sind einer Regierungspartei unwürdig und demokratiepolitisch bedenklich. Diese Sprache, die dahinterliegende Geisteshaltung und der ungenierte Versuch, die Justiz zu delegitimieren, sind eine schwer erträgliche Entgleisung, die in einer gefestigten Demokratie und einem entwickelten Rechtsstaat nichts verloren haben“, so Ikrath.<br><br>Die ÖVP überschreite damit nicht nur die „Grenzen des Anstands“, sondern untergrabe das Vertrauen in den Rechtsstaat. Ikrath weiter: „Angesichts der Tatsache, dass derzeit gegen hochrangige Vertreter der ÖVP wegen mutmaßlicher Rechtsbrüche ermittelt wird, ist das Motiv hinter diesen Attacken leicht zu durchschauen, was es aber nur noch schlimmer macht.“<br><br>Ikrath forderte die obersten Organe der Republik –&nbsp;insbesondere den Bundespräsidenten, den Präsidenten des Nationalrats und die Justizministerin – dazu auf, sich schützend vor den Rechtsstaat und die Gewaltenteilung zu stellen, eine Mäßigung der Worte einzumahnen und klarzustellen, dass solche Angriffe auf die Justizbehörden inakzeptabel sind.<br><br>Als einer der Proponenten des Rechtsstaat &amp; Anti-Korruptionsvolksbegehrens forderte Ikrath den ÖVP-Abgeordneten Hanger zu einer Entschuldigung auf. Dass Hanger in Interviews erklärt habe, das Volksbegehren unterschreiben zu wollen, müsse angesichts seiner heutigen Aussagen „als übler Scherz“ beurteilt werden, so Ikrath abschließend. (Schluss)<br></p>",
+    "inquiryHint": {
+     "content": "Stefan A. Sengl, The Skills Group\nE: sengl@skills.at\nM: +43 664 3104409",
+     "contenthtml": "Stefan A. Sengl, The Skills Group<br /> E: <a href=\"mailto:sengl@skills.at\">sengl@skills.at</a><br /> M: +43 664 3104409"
+    },
+    "docsrc": "OTS",
+    "subtitle": {
+     "content": "Attacken der ÖVP auf unabhängige Ermittlungsbehörden der Justiz „demokratiepolitisch bedenklich“ – Oberste Organe der Republik gefordert, sich schützend vor Rechtstaat zu stellen",
+     "contenthtml": "Attacken der ÖVP auf unabhängige Ermittlungsbehörden der Justiz „demokratiepolitisch bedenklich“ – Oberste Organe der Republik gefordert, sich schützend vor Rechtstaat zu stellen"
+    },
+    "disclaimer": {
+     "content": "OTS-ORIGINALTEXT PRESSEAUSSENDUNG UNTER AUSSCHLIESSLICHER\nINHALTLICHER VERANTWORTUNG DES AUSSENDERS - WWW.OTS.AT",
+     "contenthtml": "OTS-ORIGINALTEXT PRESSEAUSSENDUNG UNTER AUSSCHLIESSLICHER<br /> INHALTLICHER VERANTWORTUNG DES AUSSENDERS - <a href=\"https://WWW.OTS.AT\" target=\"_blank\">WWW.OTS.AT</a>"
+    },
+    "lead": {
+     "content": "Attacken der ÖVP auf unabhängige Ermittlungsbehörden der Justiz „demokratiepolitisch bedenklich“ – Oberste Organe der Republik gefordert, sich schützend vor Rechtstaat zu stellen",
+     "contenthtml": "Attacken der ÖVP auf unabhängige Ermittlungsbehörden der Justiz „demokratiepolitisch bedenklich“ – Oberste Organe der Republik gefordert, sich schützend vor Rechtstaat zu stellen"
+    },
+    "channel": [
+     {
+      "name": "Politik",
+      "slug": "politik"
+     }
+    ],
+    "geo": {
+     "fulladdressline": {
+      "content": "Perlhofgasse 2b/1/20,\n 2372 Gießhübl,\n Wien,\n Österreich",
+      "contenthtml": "Perlhofgasse 2b/1/20,<br /> 2372 Gießhübl,<br /> Wien,<br /> Österreich"
+     }
+    }
+   }
+  },
+  "h": {},
+  "s": 200,
+  "st": "OK",
+  "u": "https://core2023.ots.at/api/v1/pressrelease/OTS_20211005_OTS0153",
+  "rt": "json"
+ },
+ "__nghData__": [
+  {},
+  {
+   "n": {
+    "2": "hfn4"
+   }
+  },
+  {
+   "t": {
+    "0": "t4",
+    "4": "t5",
+    "6": "t6",
+    "7": "t7",
+    "8": "t8",
+    "10": "t9",
+    "12": "t12",
+    "13": "t13",
+    "14": "t14",
+    "16": "t15",
+    "17": "t16"
+   },
+   "c": {
+    "0": [],
+    "4": [
+     {
+      "i": "t5",
+      "r": 1
+     }
+    ],
+    "6": [],
+    "7": [
+     {
+      "i": "t7",
+      "r": 1
+     }
+    ],
+    "8": [],
+    "10": [
+     {
+      "i": "t9",
+      "r": 2,
+      "t": {
+       "0": "t10"
+      },
+      "c": {
+       "0": [
+        {
+         "i": "t4",
+         "r": 1,
+         "t": {
+          "0": "t11"
+         },
+         "c": {
+          "0": []
+         }
+        }
+       ]
+      }
+     }
+    ],
+    "12": [],
+    "13": [],
+    "14": [
+     {
+      "i": "t14",
+      "r": 1
+     }
+    ],
+    "16": [],
+    "17": [
+     {
+      "i": "t16",
+      "r": 1,
+      "t": {
+       "1": "t17"
+      },
+      "c": {
+       "1": []
+      },
+      "n": {
+       "3": "0fn"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": {
+    "1": "0f",
+    "7": "6fn",
+    "15": "14fnfn2fnf",
+    "16": "15f",
+    "17": "14fnfn2fn4fn3",
+    "22": "21f",
+    "27": "26f",
+    "32": "31f",
+    "37": "36f",
+    "42": "41f"
+   },
+   "t": {
+    "4": "t1",
+    "7": "t2",
+    "8": "t3"
+   },
+   "c": {
+    "4": [],
+    "7": [
+     {
+      "i": "t2",
+      "r": 1,
+      "n": {
+       "1": "0f"
+      }
+     }
+    ],
+    "8": []
+   }
+  },
+  {
+   "n": {
+    "2": "hfn",
+    "5": "hfn2"
+   }
+  },
+  {
+   "t": {
+    "60": "t19"
+   },
+   "c": {
+    "60": [
+     {
+      "i": "t19",
+      "r": 2,
+      "x": 8
+     }
+    ]
+   },
+   "n": {
+    "73": "72fnf"
+   }
+  },
+  {
+   "t": {
+    "0": "t0",
+    "2": "t18"
+   },
+   "c": {
+    "0": [
+     {
+      "i": "t0",
+      "r": 1
+     }
+    ],
+    "1": [
+     {
+      "i": "c3445284292",
+      "r": 1
+     }
+    ],
+    "2": [
+     {
+      "i": "t18",
+      "r": 1
+     }
+    ]
+   }
+  }
+ ]
+}

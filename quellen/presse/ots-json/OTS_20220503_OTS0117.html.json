@@ -1,0 +1,441 @@
+{
+ "3023957592": {
+  "b": {
+   "error": [],
+   "meta": {
+    "endpoint": "emittentNew",
+    "emittentId": "34871",
+    "query": "",
+    "maxCountPerPage": 15,
+    "page": 1,
+    "totalPages": 1,
+    "count": 1,
+    "totalCount": 1,
+    "fromCache": true
+   },
+   "result": [
+    {
+     "id": "fe1408e1-f537-468a-950f-6307aca92263",
+     "name": "Antikorruptionsbegehren",
+     "presskitId": "34871",
+     "status": "APPROVED",
+     "logo": {
+      "id": "a143e822-60c8-4d47-96b6-5dcfc4eb7139",
+      "logoId": "12997",
+      "filename": null,
+      "format": "GIF",
+      "logoUrls": {
+       "SM_W": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.sm_w",
+       "MD_H": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.md_h",
+       "XXS_W": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xxs_w",
+       "XL_W": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xl_w",
+       "SM_H": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.sm_h",
+       "XXS_Q": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xxs_q",
+       "ORIGINAL": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.original",
+       "XL_Q": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xl_q",
+       "LG_W": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.lg_w",
+       "XS_Q": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xs_q",
+       "MD_W": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.md_w",
+       "MD_Q": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.md_q",
+       "XL_H": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xl_h",
+       "LG_H": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.lg_h",
+       "XXS_H": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xxs_h",
+       "SM_Q": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.sm_q",
+       "XS_W": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xs_w",
+       "LG_Q": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.lg_q",
+       "XS_H": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xs_h"
+      }
+     },
+     "logoLinkUrl": null,
+     "industry": "20000575",
+     "companyInformation": {
+      "contacts": null,
+      "socialMedia": [],
+      "additionalLinks": [],
+      "info": "",
+      "empty": true
+     },
+     "contactPersons": [],
+     "valid": true,
+     "slug": "antikorruptionsbegehren"
+    }
+   ]
+  },
+  "h": {},
+  "s": 200,
+  "st": "OK",
+  "u": "https://core2023.ots.at/api/v1/emittentNew?emittentId=34871",
+  "rt": "json"
+ },
+ "3978776962": {
+  "b": {
+   "error": [],
+   "meta": {
+    "endpoint": "pressrelease",
+    "schluessel": "OTS_20220503_OTS0117",
+    "fromCache": true
+   },
+   "result": {
+    "titleSlug": "tag-der-pressefreiheit-bund-soll-informationsfreiheitsgesetz-umsetzen",
+    "emittentSlug": "antikorruptionsbegehren",
+    "keywords": [
+     "Pressekonferenz",
+     "Medien",
+     "Gesellschaft",
+     "Bundesregierung",
+     "Justiz",
+     "Kunst & Kultur",
+     "Politik",
+     "-",
+     "Justiz, Kriminalität"
+    ],
+    "type": "TEXT",
+    "quote": [
+     {
+      "content": "Der Zugang zu Informationen muss für Journalistinnen und Journalisten wie auch für Bürgerinnen und Bürger endlich die Regel sein und nicht die Ausnahme. Wir brauchen zum Tag der Pressefreiheit keine Sonntagsreden der Regierung, sondern endlich ein modernes Informationsfreiheitsgesetz. Denn ohne Informationsfreiheit ist auch die Pressefreiheit beschränkt”",
+      "contenthtml": "Der Zugang zu Informationen muss für Journalistinnen und Journalisten wie auch für Bürgerinnen und Bürger endlich die Regel sein und nicht die Ausnahme. Wir brauchen zum Tag der Pressefreiheit keine Sonntagsreden der Regierung, sondern endlich ein modernes Informationsfreiheitsgesetz. Denn ohne Informationsfreiheit ist auch die Pressefreiheit beschränkt”",
+      "author": "Daniela Kraus"
+     },
+     {
+      "content": "Man muss es offen aussprechen: Es ist Gefahr im Verzug. Wir Österreicherinnen und Österreicher haben de facto keine Kontrolle mehr darüber, wer sich wann und wo an der Republik bedienen kann”",
+      "contenthtml": "Man muss es offen aussprechen: Es ist Gefahr im Verzug. Wir Österreicherinnen und Österreicher haben de facto keine Kontrolle mehr darüber, wer sich wann und wo an der Republik bedienen kann”",
+      "author": "Mathias Huter"
+     },
+     {
+      "content": "Wenn wir erst Jahre später durch unerwartete Zufallsfunde und aufwändige Transparenzklagen draufkommen, dass Ex-Politiker:innen zu Unrecht zu viel Geld bekommen, und in Ministerien noch viel mehr Geld eventuell veruntreut wurde, dann ist das staatliche System, so wie es ist, nicht mehr sicher.”",
+      "contenthtml": "Wenn wir erst Jahre später durch unerwartete Zufallsfunde und aufwändige Transparenzklagen draufkommen, dass Ex-Politiker:innen zu Unrecht zu viel Geld bekommen, und in Ministerien noch viel mehr Geld eventuell veruntreut wurde, dann ist das staatliche System, so wie es ist, nicht mehr sicher.”",
+      "author": "Mathias Huter"
+     },
+     {
+      "content": "Nur ein Informationsfreiheitsgesetz nach höchsten internationalen Standards kann dafür sorgen, dass dieser Missbrauch von Ämtern und Steuergeld endlich aufhört –&nbsp;und Korruption in Österreich künftig keine Chance mehr hat.",
+      "contenthtml": "Nur ein Informationsfreiheitsgesetz nach höchsten internationalen Standards kann dafür sorgen, dass dieser Missbrauch von Ämtern und Steuergeld endlich aufhört –&nbsp;und Korruption in Österreich künftig keine Chance mehr hat.",
+      "author": "Mathias Huter"
+     },
+     {
+      "content": "Der Blick ins Ausland macht deutlich, dass politische Korruption und Einschränkungen der Pressefreiheit eng miteinander verbunden sind. Österreich ist hier aber leider keine Insel der Seligen. Solange sich Behörden bei jeder Recherche bequem auf das Amtsgeheimnis ausreden können und solange der Inseratenkorruption kein Riegel vorgeschoben wird, sind die Möglichkeiten einer wirksamen Kontrolle durch die ,vierte Macht‘ im Staat begrenzt. Hier braucht es dringend mehr Transparenz",
+      "contenthtml": "Der Blick ins Ausland macht deutlich, dass politische Korruption und Einschränkungen der Pressefreiheit eng miteinander verbunden sind. Österreich ist hier aber leider keine Insel der Seligen. Solange sich Behörden bei jeder Recherche bequem auf das Amtsgeheimnis ausreden können und solange der Inseratenkorruption kein Riegel vorgeschoben wird, sind die Möglichkeiten einer wirksamen Kontrolle durch die ,vierte Macht‘ im Staat begrenzt. Hier braucht es dringend mehr Transparenz",
+      "author": "Martin Kreutner"
+     }
+    ],
+    "customerCode": "SKI",
+    "articlePrefix": "Wien (OTS) -",
+    "logopath": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.sm_h",
+    "htmlMeta": {
+     "title": "Tag der Pressefreiheit: Bund soll Informationsfreiheitsgesetz umsetzen",
+     "name": {
+      "description": "",
+      "keywords": "Pressekonferenz, Medien, Gesellschaft, Bundesregierung, Justiz, APA, OTS, APA-OTS",
+      "apple-itunes-app": "app-id=360706674",
+      "twitter:card": "summary",
+      "twitter:image": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.sm_h",
+      "twitter:site": "@apaots",
+      "twitter:url": "https://www.ots.at/presseaussendung/OTS_20220503_OTS0117/tag-der-pressefreiheit-bund-soll-informationsfreiheitsgesetz-umsetzen",
+      "twitter:title": "Tag der Pressefreiheit: Bund soll Informationsfreiheitsgesetz umsetzen",
+      "twitter:description": "Organisationen rufen zu Unterzeichnung des Antikorruptions-Volksbegehrens auf"
+     },
+     "canonicalLink": "https://www.ots.at/presseaussendung/OTS_20220503_OTS0117/tag-der-pressefreiheit-bund-soll-informationsfreiheitsgesetz-umsetzen",
+     "property": {
+      "fb:admins": "100000800184779",
+      "fb:pages": [
+       "175957635776999",
+       "113528797561"
+      ],
+      "og:site_name": "OTS.at",
+      "og:title": "Tag der Pressefreiheit: Bund soll Informationsfreiheitsgesetz umsetzen",
+      "og:description": "Organisationen rufen zu Unterzeichnung des Antikorruptions-Volksbegehrens auf",
+      "og:url": "https://www.ots.at/presseaussendung/OTS_20220503_OTS0117/tag-der-pressefreiheit-bund-soll-informationsfreiheitsgesetz-umsetzen",
+      "og:type": "article",
+      "og:image": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.sm_h",
+      "og:image:type": "image/jpeg"
+     }
+    },
+    "key": "OTS_20220503_OTS0117",
+    "title": {
+     "content": "Tag der Pressefreiheit: Bund soll Informationsfreiheitsgesetz umsetzen",
+     "contenthtml": "Tag der Pressefreiheit: Bund soll Informationsfreiheitsgesetz umsetzen"
+    },
+    "article": [
+     {
+      "type": "text",
+      "content": "Utl.: Organisationen rufen zu Unterzeichnung des\n      Antikorruptions-Volksbegehrens auf =",
+      "contenthtml": "Utl.: Organisationen rufen zu Unterzeichnung des<br /> Antikorruptions-Volksbegehrens auf ="
+     },
+     {
+      "type": "text",
+      "content": "Wien (OTS) - Am heutigen Internationalen Tag der Pressefreiheit rufen\nVertreterinnen und Vertreter des Presseclub Concordia, des\nRechtsstaat & Anti-Korruptionsvolksbegehrens, vom Forum\nInformationsfreiheit sowie von Reporter ohne Grenzen die Regierung\nauf, die längst überfällige und oftmals angekündigte Einführung eines\nGrundrechts auf Zugang zu staatlicher Information umzusetzen.\nÖsterreich sei die letzte Demokratie Europas, in der Bürgerinnen und\nBürger kein Recht auf Zugang zu staatlichen Dokumenten hätten.",
+      "contenthtml": "Wien (OTS) - Am heutigen Internationalen Tag der Pressefreiheit rufen<br /> Vertreterinnen und Vertreter des Presseclub Concordia, des<br /> Rechtsstaat & Anti-Korruptionsvolksbegehrens, vom Forum<br /> Informationsfreiheit sowie von Reporter ohne Grenzen die Regierung<br /> auf, die längst überfällige und oftmals angekündigte Einführung eines<br /> Grundrechts auf Zugang zu staatlicher Information umzusetzen.<br /> Österreich sei die letzte Demokratie Europas, in der Bürgerinnen und<br /> Bürger kein Recht auf Zugang zu staatlichen Dokumenten hätten."
+     },
+     {
+      "type": "text",
+      "content": "„Der Zugang zu Informationen muss für Journalistinnen und\nJournalisten wie auch für Bürgerinnen und Bürger endlich die Regel\nsein und nicht die Ausnahme. Wir brauchen zum Tag der Pressefreiheit\nkeine Sonntagsreden der Regierung, sondern endlich ein modernes\nInformationsfreiheitsgesetz. Denn ohne Informationsfreiheit ist auch\ndie Pressefreiheit beschränkt”, sagt Concordia-Generalsekretärin\nDaniela Kraus. Bürgerinnen und Bürger könnten den Forderungen für\nTransparenz- und Informationsfreiheit Nachdruck verleihen, in dem sie\ndas Antikorruptions-Volksbegehren diese Woche unterzeichnen.",
+      "contenthtml": "„Der Zugang zu Informationen muss für Journalistinnen und<br /> Journalisten wie auch für Bürgerinnen und Bürger endlich die Regel<br /> sein und nicht die Ausnahme. Wir brauchen zum Tag der Pressefreiheit<br /> keine Sonntagsreden der Regierung, sondern endlich ein modernes<br /> Informationsfreiheitsgesetz. Denn ohne Informationsfreiheit ist auch<br /> die Pressefreiheit beschränkt”, sagt Concordia-Generalsekretärin<br /> Daniela Kraus. Bürgerinnen und Bürger könnten den Forderungen für<br /> Transparenz- und Informationsfreiheit Nachdruck verleihen, in dem sie<br /> das Antikorruptions-Volksbegehren diese Woche unterzeichnen."
+     },
+     {
+      "type": "text",
+      "content": "Forum Informationsfreiheit: Bund muss bei Transparenz vorangehen",
+      "contenthtml": "Forum Informationsfreiheit: Bund muss bei Transparenz vorangehen"
+     },
+     {
+      "type": "text",
+      "content": "Angesichts der Affären – etwa die von Journalist:innen\naufgedeckten Inserate von staatsnahen Unternehmen in Parteimedien und\nparteipolitischen Studien auf Steuerzahlerkosten im Finanzministerium\n– sei Tempo geboten: „Man muss es offen aussprechen: Es ist Gefahr im\nVerzug. Wir Österreicherinnen und Österreicher haben de facto keine\nKontrolle mehr darüber, wer sich wann und wo an der Republik bedienen\nkann”, sagt Mathias Huter, Vorstand des Forum Informationsfreiheit.\nDie Bundesregierung müsse darum dringend handeln: „Wenn wir erst\nJahre später durch unerwartete Zufallsfunde und aufwändige\nTransparenzklagen draufkommen, dass Ex-Politiker:innen zu Unrecht zu\nviel Geld bekommen, und in Ministerien noch viel mehr Geld eventuell\nveruntreut wurde, dann ist das staatliche System, so wie es ist,\nnicht mehr sicher.” Ohne Transparenz gebe es weiterhin Korruption, so\neinfach sei das, so Huter. „Nur ein Informationsfreiheitsgesetz nach\nhöchsten internationalen Standards kann dafür sorgen, dass dieser\nMissbrauch von Ämtern und Steuergeld endlich aufhört – und Korruption\nin Österreich künftig keine Chance mehr hat.“",
+      "contenthtml": "Angesichts der Affären – etwa die von Journalist:innen<br /> aufgedeckten Inserate von staatsnahen Unternehmen in Parteimedien und<br /> parteipolitischen Studien auf Steuerzahlerkosten im Finanzministerium<br /> – sei Tempo geboten: „Man muss es offen aussprechen: Es ist Gefahr im<br /> Verzug. Wir Österreicherinnen und Österreicher haben de facto keine<br /> Kontrolle mehr darüber, wer sich wann und wo an der Republik bedienen<br /> kann”, sagt Mathias Huter, Vorstand des Forum Informationsfreiheit.<br /> Die Bundesregierung müsse darum dringend handeln: „Wenn wir erst<br /> Jahre später durch unerwartete Zufallsfunde und aufwändige<br /> Transparenzklagen draufkommen, dass Ex-Politiker:innen zu Unrecht zu<br /> viel Geld bekommen, und in Ministerien noch viel mehr Geld eventuell<br /> veruntreut wurde, dann ist das staatliche System, so wie es ist,<br /> nicht mehr sicher.” Ohne Transparenz gebe es weiterhin Korruption, so<br /> einfach sei das, so Huter. „Nur ein Informationsfreiheitsgesetz nach<br /> höchsten internationalen Standards kann dafür sorgen, dass dieser<br /> Missbrauch von Ämtern und Steuergeld endlich aufhört – und Korruption<br /> in Österreich künftig keine Chance mehr hat.“"
+     },
+     {
+      "type": "text",
+      "content": "Seit einem Jahr liege der Entwurf für das\nInformationsfreiheitsgesetz auf Eis, ein Ende der politischen\nBlockade sei nicht absehbar. Bis Sommer solle die Regierung deshalb\nnun einen finalen Zeitplan für die oft angekündigte Abschaffung des\nAmtsgeheimnisses vorlegen, fordert das Forum Informationsfreiheit.\nDie Forderung nach Informationsfreiheit in den Ländern halte die\nBürgerrechtsorganisation aufrecht, der Bund müsse aber noch dieses\nJahr mit gutem Beispiel vorangehen. „Die Lösungen liegen auf dem\nTisch. Wenn die politischen Entscheider nur zusehen, aber nicht\nhandeln, müssen sie sich vorwerfen lassen, dass sie für Korruption\nund Amtsmissbrauch sind”, so Huter.",
+      "contenthtml": "Seit einem Jahr liege der Entwurf für das<br /> Informationsfreiheitsgesetz auf Eis, ein Ende der politischen<br /> Blockade sei nicht absehbar. Bis Sommer solle die Regierung deshalb<br /> nun einen finalen Zeitplan für die oft angekündigte Abschaffung des<br /> Amtsgeheimnisses vorlegen, fordert das Forum Informationsfreiheit.<br /> Die Forderung nach Informationsfreiheit in den Ländern halte die<br /> Bürgerrechtsorganisation aufrecht, der Bund müsse aber noch dieses<br /> Jahr mit gutem Beispiel vorangehen. „Die Lösungen liegen auf dem<br /> Tisch. Wenn die politischen Entscheider nur zusehen, aber nicht<br /> handeln, müssen sie sich vorwerfen lassen, dass sie für Korruption<br /> und Amtsmissbrauch sind”, so Huter."
+     },
+     {
+      "type": "text",
+      "content": "Punktuelle Reformen, etwa beim Parteiengesetz, würden nur dann\nwirksam, wenn es zu umfassender Transparenz in Politik und Verwaltung\nkommt. Dazu gehöre auch eine verpflichtende Dokumentation von\namtlicher Kommunikation: „Es kann nicht sein, dass politische\nEntscheidungen über Privat-Handies und Messenger-Dienste ausgedealt\nwerden und Politiker und ihre Kabinette selbst über die Löschung\nihrer beruflichen Emails und Kalender entscheiden können“, so Huter.\nJournalistische und öffentliche Kontrolle werde so verunmöglicht.",
+      "contenthtml": "Punktuelle Reformen, etwa beim Parteiengesetz, würden nur dann<br /> wirksam, wenn es zu umfassender Transparenz in Politik und Verwaltung<br /> kommt. Dazu gehöre auch eine verpflichtende Dokumentation von<br /> amtlicher Kommunikation: „Es kann nicht sein, dass politische<br /> Entscheidungen über Privat-Handies und Messenger-Dienste ausgedealt<br /> werden und Politiker und ihre Kabinette selbst über die Löschung<br /> ihrer beruflichen Emails und Kalender entscheiden können“, so Huter.<br /> Journalistische und öffentliche Kontrolle werde so verunmöglicht."
+     },
+     {
+      "type": "text",
+      "content": "Seitens des Rechtstaat & Anti-Korruptionsvolksbegehrens\nunterstrich dessen Proponent Martin Kreutner die Bedeutung der\nInformationsfreiheit für Demokratie und Rechtstaat. Dass Medien ihre\ngesellschaftlich unverzichtbare Kontrollfunktion als „vierte Macht im\nStaat“ ungehindert wahrnehmen können, sei eine grundlegende\nVoraussetzung für die Wahrung demokratischer und rechtsstaatlicher\nSpielregeln. Es sei außerdem „ein nicht zu unterschätzender Schaden\nfür unseren Wirtschaftsstandort“, dass Österreich die internationalen\nStandards in diesem Bereich nicht oder nur zögerlich erfülle, so\nKreutner. Nicht zuletzt die grassierende Inseratenkorruption schaffe\neine „problematische Verflechtung zwischen Politik und Medien“, die\neine „zerstörerische Wirkung“ auf die politische Hygiene im Land\nhabe.",
+      "contenthtml": "Seitens des Rechtstaat & Anti-Korruptionsvolksbegehrens<br /> unterstrich dessen Proponent Martin Kreutner die Bedeutung der<br /> Informationsfreiheit für Demokratie und Rechtstaat. Dass Medien ihre<br /> gesellschaftlich unverzichtbare Kontrollfunktion als „vierte Macht im<br /> Staat“ ungehindert wahrnehmen können, sei eine grundlegende<br /> Voraussetzung für die Wahrung demokratischer und rechtsstaatlicher<br /> Spielregeln. Es sei außerdem „ein nicht zu unterschätzender Schaden<br /> für unseren Wirtschaftsstandort“, dass Österreich die internationalen<br /> Standards in diesem Bereich nicht oder nur zögerlich erfülle, so<br /> Kreutner. Nicht zuletzt die grassierende Inseratenkorruption schaffe<br /> eine „problematische Verflechtung zwischen Politik und Medien“, die<br /> eine „zerstörerische Wirkung“ auf die politische Hygiene im Land<br /> habe."
+     },
+     {
+      "type": "text",
+      "content": "„Der Blick ins Ausland macht deutlich, dass politische Korruption\nund Einschränkungen der Pressefreiheit eng miteinander verbunden\nsind. Österreich ist hier aber leider keine Insel der Seligen.\nSolange sich Behörden bei jeder Recherche bequem auf das\nAmtsgeheimnis ausreden können und solange der Inseratenkorruption\nkein Riegel vorgeschoben wird, sind die Möglichkeiten einer wirksamen\nKontrolle durch die ,vierte Macht‘ im Staat begrenzt. Hier braucht es\ndringend mehr Transparenz“, so Kreutner.",
+      "contenthtml": "„Der Blick ins Ausland macht deutlich, dass politische Korruption<br /> und Einschränkungen der Pressefreiheit eng miteinander verbunden<br /> sind. Österreich ist hier aber leider keine Insel der Seligen.<br /> Solange sich Behörden bei jeder Recherche bequem auf das<br /> Amtsgeheimnis ausreden können und solange der Inseratenkorruption<br /> kein Riegel vorgeschoben wird, sind die Möglichkeiten einer wirksamen<br /> Kontrolle durch die ,vierte Macht‘ im Staat begrenzt. Hier braucht es<br /> dringend mehr Transparenz“, so Kreutner."
+     },
+     {
+      "type": "text",
+      "content": "Web-Tipp:",
+      "contenthtml": "Web-Tipp:"
+     },
+     {
+      "type": "text",
+      "content": "Das Rechtsstaat & Anti-Korruptionsvolksbegehren kann noch bis zum\n9. Mai unterschrieben werden. Weiterführende Informationen dazu\nerhalten Sie unter: https://antikorruptionsbegehren.at/unterstuetzen",
+      "contenthtml": "Das Rechtsstaat & Anti-Korruptionsvolksbegehren kann noch bis zum<br /> 9. Mai unterschrieben werden. Weiterführende Informationen dazu<br /> erhalten Sie unter: https://antikorruptionsbegehren.at/unterstuetzen"
+     },
+     {
+      "type": "inquiryHint",
+      "content": "Jan Hofmann, The Skills Group\n   E: hofmann@skills.at\n   M: +43 664 88236197",
+      "contenthtml": "Jan Hofmann, The Skills Group<br /> E: <a href=\"mailto:hofmann@skills.at\">hofmann@skills.at</a><br /> M: +43 664 88236197"
+     }
+    ],
+    "pressreleasenumber": "OTS0117",
+    "date": "2022-05-03",
+    "time": "11:31:06",
+    "timestamp": "1651570266",
+    "logoId": "12997",
+    "emittentName": "Antikorruptionsbegehren",
+    "emittentId": "34871",
+    "slugLine": "Pressekonferenz/Medien/Gesellschaft/Bundesregierung/Justiz",
+    "articleHtml": "<p>Am heutigen Internationalen Tag der Pressefreiheit rufen Vertreterinnen und Vertreter des Presseclub Concordia, des Rechtsstaat &amp; Anti-Korruptionsvolksbegehrens, vom Forum Informationsfreiheit sowie von Reporter ohne Grenzen die Regierung auf, die längst überfällige und oftmals angekündigte Einführung eines Grundrechts auf Zugang zu staatlicher Information umzusetzen. Österreich sei die letzte Demokratie Europas, in der Bürgerinnen und Bürger kein Recht auf Zugang zu staatlichen Dokumenten hätten.&nbsp;</p><p><q cite=\"Daniela Kraus\">„Der Zugang zu Informationen muss für Journalistinnen und Journalisten wie auch für Bürgerinnen und Bürger endlich die Regel sein und nicht die Ausnahme. Wir brauchen zum Tag der Pressefreiheit keine Sonntagsreden der Regierung, sondern endlich ein modernes Informationsfreiheitsgesetz. Denn ohne Informationsfreiheit ist auch die Pressefreiheit beschränkt”</q>, sagt Concordia-Generalsekretärin Daniela Kraus. Bürgerinnen und Bürger könnten den Forderungen für Transparenz- und Informationsfreiheit Nachdruck verleihen, in dem sie das Antikorruptions-Volksbegehren diese Woche unterzeichnen.&nbsp;</p><p><strong>Forum Informationsfreiheit: Bund muss bei Transparenz vorangehen</strong></p><p>Angesichts der Affären – etwa die von Journalist:innen aufgedeckten Inserate von staatsnahen Unternehmen in Parteimedien und parteipolitischen Studien auf Steuerzahlerkosten im Finanzministerium – sei Tempo geboten: <q cite=\"Mathias Huter\">„Man muss es offen aussprechen: Es ist Gefahr im Verzug. Wir Österreicherinnen und Österreicher haben de facto keine Kontrolle mehr darüber, wer sich wann und wo an der Republik bedienen kann”</q>, sagt Mathias Huter, Vorstand des Forum Informationsfreiheit. Die Bundesregierung müsse darum dringend handeln: <q cite=\"Mathias Huter\">„Wenn wir erst Jahre später durch unerwartete Zufallsfunde und aufwändige Transparenzklagen draufkommen, dass Ex-Politiker:innen zu Unrecht zu viel Geld bekommen, und in Ministerien noch viel mehr Geld eventuell veruntreut wurde, dann ist das staatliche System, so wie es ist, nicht mehr sicher.”</q> Ohne Transparenz gebe es weiterhin Korruption, so einfach sei das, so Huter. <q cite=\"Mathias Huter\">„Nur ein Informationsfreiheitsgesetz nach höchsten internationalen Standards kann dafür sorgen, dass dieser Missbrauch von Ämtern und Steuergeld endlich aufhört –&nbsp;und Korruption in Österreich künftig keine Chance mehr hat.“</q>&nbsp;</p><p>Seit einem Jahr liege der Entwurf für das Informationsfreiheitsgesetz auf Eis, ein Ende der politischen Blockade sei nicht absehbar. Bis Sommer solle die Regierung deshalb nun einen finalen Zeitplan für die oft angekündigte Abschaffung des Amtsgeheimnisses vorlegen, fordert das Forum Informationsfreiheit. Die Forderung nach Informationsfreiheit in den Ländern halte die Bürgerrechtsorganisation aufrecht, der Bund müsse aber noch dieses Jahr mit gutem Beispiel vorangehen. „Die Lösungen liegen auf dem Tisch. Wenn die politischen Entscheider nur zusehen, aber nicht handeln, müssen sie sich vorwerfen lassen, dass sie für Korruption und Amtsmissbrauch sind”, so Huter.</p><p>Punktuelle Reformen, etwa beim Parteiengesetz, würden nur dann wirksam, wenn es zu umfassender Transparenz in Politik und Verwaltung kommt. Dazu gehöre auch eine verpflichtende Dokumentation von amtlicher Kommunikation: „Es kann nicht sein, dass politische Entscheidungen über Privat-Handies und Messenger-Dienste ausgedealt werden und Politiker und ihre Kabinette selbst über die Löschung ihrer beruflichen Emails und Kalender entscheiden können“, so Huter. Journalistische und öffentliche Kontrolle werde so verunmöglicht.&nbsp;</p><p>Seitens des Rechtstaat &amp; Anti-Korruptionsvolksbegehrens unterstrich dessen Proponent Martin Kreutner die Bedeutung der Informationsfreiheit für Demokratie und Rechtstaat. Dass Medien ihre gesellschaftlich unverzichtbare Kontrollfunktion als „vierte Macht im Staat“ ungehindert wahrnehmen können, sei eine grundlegende Voraussetzung für die Wahrung demokratischer und rechtsstaatlicher Spielregeln. Es sei außerdem „ein nicht zu unterschätzender Schaden für unseren Wirtschaftsstandort“, dass Österreich die internationalen Standards in diesem Bereich nicht oder nur zögerlich erfülle, so Kreutner. Nicht zuletzt die grassierende Inseratenkorruption schaffe eine „problematische Verflechtung zwischen Politik und Medien“, die eine „zerstörerische Wirkung“ auf die politische Hygiene im Land habe.</p><p><q cite=\"Martin Kreutner\">„Der Blick ins Ausland macht deutlich, dass politische Korruption und Einschränkungen der Pressefreiheit eng miteinander verbunden sind. Österreich ist hier aber leider keine Insel der Seligen. Solange sich Behörden bei jeder Recherche bequem auf das Amtsgeheimnis ausreden können und solange der Inseratenkorruption kein Riegel vorgeschoben wird, sind die Möglichkeiten einer wirksamen Kontrolle durch die ,vierte Macht‘ im Staat begrenzt. Hier braucht es dringend mehr Transparenz“</q>, so Kreutner.&nbsp;&nbsp;</p><p><strong>Web-Tipp:</strong></p><p>Das Rechtsstaat &amp; Anti-Korruptionsvolksbegehren kann noch bis zum 9. Mai unterschrieben werden. Weiterführende Informationen dazu erhalten Sie unter: https://antikorruptionsbegehren.at/unterstuetzen</p>",
+    "inquiryHint": {
+     "content": "Jan Hofmann, The Skills Group\nE: hofmann@skills.at\nM: +43 664 88236197",
+     "contenthtml": "Jan Hofmann, The Skills Group<br /> E: <a href=\"mailto:hofmann@skills.at\">hofmann@skills.at</a><br /> M: +43 664 88236197"
+    },
+    "docsrc": "OTS",
+    "subtitle": {
+     "content": "Organisationen rufen zu Unterzeichnung des Antikorruptions-Volksbegehrens auf",
+     "contenthtml": "Organisationen rufen zu Unterzeichnung des Antikorruptions-Volksbegehrens auf"
+    },
+    "disclaimer": {
+     "content": "OTS-ORIGINALTEXT PRESSEAUSSENDUNG UNTER AUSSCHLIESSLICHER\nINHALTLICHER VERANTWORTUNG DES AUSSENDERS - WWW.OTS.AT",
+     "contenthtml": "OTS-ORIGINALTEXT PRESSEAUSSENDUNG UNTER AUSSCHLIESSLICHER<br /> INHALTLICHER VERANTWORTUNG DES AUSSENDERS - <a href=\"https://WWW.OTS.AT\" target=\"_blank\">WWW.OTS.AT</a>"
+    },
+    "lead": {
+     "content": "Organisationen rufen zu Unterzeichnung des Antikorruptions-Volksbegehrens auf",
+     "contenthtml": "Organisationen rufen zu Unterzeichnung des Antikorruptions-Volksbegehrens auf"
+    },
+    "channel": [
+     {
+      "name": "Politik",
+      "slug": "politik"
+     },
+     {
+      "name": "Chronik",
+      "slug": "chronik"
+     },
+     {
+      "name": "Medien",
+      "slug": "medien"
+     }
+    ],
+    "geo": {
+     "fulladdressline": {
+      "content": "Perlhofgasse 2b/1/20,\n 2372 Gießhübl,\n Wien,\n Österreich",
+      "contenthtml": "Perlhofgasse 2b/1/20,<br /> 2372 Gießhübl,<br /> Wien,<br /> Österreich"
+     }
+    }
+   }
+  },
+  "h": {},
+  "s": 200,
+  "st": "OK",
+  "u": "https://core2023.ots.at/api/v1/pressrelease/OTS_20220503_OTS0117",
+  "rt": "json"
+ },
+ "__nghData__": [
+  {},
+  {
+   "n": {
+    "2": "hfn4"
+   }
+  },
+  {
+   "t": {
+    "0": "t4",
+    "4": "t5",
+    "6": "t6",
+    "7": "t7",
+    "8": "t8",
+    "10": "t9",
+    "12": "t12",
+    "13": "t13",
+    "14": "t14",
+    "16": "t15",
+    "17": "t16"
+   },
+   "c": {
+    "0": [],
+    "4": [
+     {
+      "i": "t5",
+      "r": 1
+     }
+    ],
+    "6": [],
+    "7": [
+     {
+      "i": "t7",
+      "r": 1
+     }
+    ],
+    "8": [],
+    "10": [
+     {
+      "i": "t9",
+      "r": 2,
+      "t": {
+       "0": "t10"
+      },
+      "c": {
+       "0": [
+        {
+         "i": "t4",
+         "r": 1,
+         "t": {
+          "0": "t11"
+         },
+         "c": {
+          "0": []
+         }
+        }
+       ]
+      }
+     }
+    ],
+    "12": [],
+    "13": [],
+    "14": [
+     {
+      "i": "t14",
+      "r": 1
+     }
+    ],
+    "16": [],
+    "17": [
+     {
+      "i": "t16",
+      "r": 1,
+      "t": {
+       "1": "t17"
+      },
+      "c": {
+       "1": []
+      },
+      "n": {
+       "3": "0fn"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": {
+    "1": "0f",
+    "7": "6fn",
+    "15": "14fnfn2fnf",
+    "16": "15f",
+    "17": "14fnfn2fn4fn3",
+    "22": "21f",
+    "27": "26f",
+    "32": "31f",
+    "37": "36f",
+    "42": "41f"
+   },
+   "t": {
+    "4": "t1",
+    "7": "t2",
+    "8": "t3"
+   },
+   "c": {
+    "4": [],
+    "7": [
+     {
+      "i": "t2",
+      "r": 1,
+      "n": {
+       "1": "0f"
+      }
+     }
+    ],
+    "8": []
+   }
+  },
+  {
+   "n": {
+    "2": "hfn",
+    "5": "hfn2"
+   }
+  },
+  {
+   "t": {
+    "60": "t19"
+   },
+   "c": {
+    "60": [
+     {
+      "i": "t19",
+      "r": 2,
+      "x": 8
+     }
+    ]
+   },
+   "n": {
+    "73": "72fnf"
+   }
+  },
+  {
+   "t": {
+    "0": "t0",
+    "2": "t18"
+   },
+   "c": {
+    "0": [
+     {
+      "i": "t0",
+      "r": 1
+     }
+    ],
+    "1": [
+     {
+      "i": "c3445284292",
+      "r": 1
+     }
+    ],
+    "2": [
+     {
+      "i": "t18",
+      "r": 1
+     }
+    ]
+   }
+  }
+ ]
+}

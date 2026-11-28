@@ -1,0 +1,484 @@
+{
+ "3023957592": {
+  "b": {
+   "error": [],
+   "meta": {
+    "endpoint": "emittentNew",
+    "emittentId": "34871",
+    "query": "",
+    "maxCountPerPage": 15,
+    "page": 1,
+    "totalPages": 1,
+    "count": 1,
+    "totalCount": 1,
+    "fromCache": true
+   },
+   "result": [
+    {
+     "id": "fe1408e1-f537-468a-950f-6307aca92263",
+     "name": "Antikorruptionsbegehren",
+     "presskitId": "34871",
+     "status": "APPROVED",
+     "logo": {
+      "id": "a143e822-60c8-4d47-96b6-5dcfc4eb7139",
+      "logoId": "12997",
+      "filename": null,
+      "format": "GIF",
+      "logoUrls": {
+       "SM_W": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.sm_w",
+       "MD_H": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.md_h",
+       "XXS_W": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xxs_w",
+       "XL_W": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xl_w",
+       "SM_H": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.sm_h",
+       "XXS_Q": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xxs_q",
+       "ORIGINAL": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.original",
+       "XL_Q": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xl_q",
+       "LG_W": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.lg_w",
+       "XS_Q": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xs_q",
+       "MD_W": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.md_w",
+       "MD_Q": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.md_q",
+       "XL_H": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xl_h",
+       "LG_H": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.lg_h",
+       "XXS_H": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xxs_h",
+       "SM_Q": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.sm_q",
+       "XS_W": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xs_w",
+       "LG_Q": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.lg_q",
+       "XS_H": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xs_h"
+      }
+     },
+     "logoLinkUrl": null,
+     "industry": "20000575",
+     "companyInformation": {
+      "contacts": null,
+      "socialMedia": [],
+      "additionalLinks": [],
+      "info": "",
+      "empty": true
+     },
+     "contactPersons": [],
+     "valid": true,
+     "slug": "antikorruptionsbegehren"
+    }
+   ]
+  },
+  "h": {},
+  "s": 200,
+  "st": "OK",
+  "u": "https://core2023.ots.at/api/v1/emittentNew?emittentId=34871",
+  "rt": "json"
+ },
+ "4248091195": {
+  "b": {
+   "error": [],
+   "meta": {
+    "endpoint": "pressrelease",
+    "schluessel": "OTS_20211207_OTS0144",
+    "fromCache": true
+   },
+   "result": {
+    "titleSlug": "antikorruptionsbegehren-breite-allianz-gegen-machtmissbrauch",
+    "emittentSlug": "antikorruptionsbegehren",
+    "keywords": [
+     "Innenpolitik",
+     "Fotogalerie",
+     "Politik",
+     "Regierungspolitik"
+    ],
+    "type": "TEXT",
+    "quote": [
+     {
+      "content": "Es ist bezeichnend, dass der Welt-Antikorruptionstag in Österreich nahezu unbekannt ist, obwohl die dafür zuständige UNO-Behörde, UNODC, ihren Sitz in Wien hat",
+      "contenthtml": "Es ist bezeichnend, dass der Welt-Antikorruptionstag in Österreich nahezu unbekannt ist, obwohl die dafür zuständige UNO-Behörde, UNODC, ihren Sitz in Wien hat",
+      "author": "Martin Kreutner"
+     }
+    ],
+    "customerCode": "SKI",
+    "apafsGalleryUrl": "https://www.apa-fotoservice.at/galerie/27524/",
+    "articlePrefix": "Wien (OTS) -",
+    "logopath": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.sm_h",
+    "htmlMeta": {
+     "title": "Antikorruptionsbegehren: Breite Allianz gegen Machtmissbrauch",
+     "name": {
+      "description": "",
+      "keywords": "Innenpolitik, Fotogalerie, APA, OTS, APA-OTS",
+      "apple-itunes-app": "app-id=360706674",
+      "twitter:card": "summary",
+      "twitter:image": "https://core2023.ots.at/api/v1/file/2021/12/07/OBS/OBS_20211207_OBS0055_1638879952_large.jpg",
+      "twitter:site": "@apaots",
+      "twitter:url": "https://www.ots.at/presseaussendung/OTS_20211207_OTS0144/antikorruptionsbegehren-breite-allianz-gegen-machtmissbrauch",
+      "twitter:title": "Antikorruptionsbegehren: Breite Allianz gegen Machtmissbrauch",
+      "twitter:description": "Gemeinsamer Appell von 13 Organisationen zum Welt-Antikorruptionstag am 9. Dezember – Volksbegehren vor Einleitung"
+     },
+     "canonicalLink": "https://www.ots.at/presseaussendung/OTS_20211207_OTS0144/antikorruptionsbegehren-breite-allianz-gegen-machtmissbrauch",
+     "property": {
+      "fb:admins": "100000800184779",
+      "fb:pages": [
+       "175957635776999",
+       "113528797561"
+      ],
+      "og:site_name": "OTS.at",
+      "og:title": "Antikorruptionsbegehren: Breite Allianz gegen Machtmissbrauch",
+      "og:description": "Gemeinsamer Appell von 13 Organisationen zum Welt-Antikorruptionstag am 9. Dezember – Volksbegehren vor Einleitung",
+      "og:url": "https://www.ots.at/presseaussendung/OTS_20211207_OTS0144/antikorruptionsbegehren-breite-allianz-gegen-machtmissbrauch",
+      "og:type": "article",
+      "og:image": "https://core2023.ots.at/api/v1/file/2021/12/07/OBS/OBS_20211207_OBS0055_1638879952_large.jpg",
+      "og:image:type": "image/jpeg"
+     }
+    },
+    "key": "OTS_20211207_OTS0144",
+    "title": {
+     "content": "Antikorruptionsbegehren: Breite Allianz gegen Machtmissbrauch",
+     "contenthtml": "Antikorruptionsbegehren: Breite Allianz gegen Machtmissbrauch"
+    },
+    "article": [
+     {
+      "type": "text",
+      "content": "Utl.: Gemeinsamer Appell von 13 Organisationen zum\n      Welt-Antikorruptionstag am 9. Dezember – Volksbegehren vor\n      Einleitung =",
+      "contenthtml": "Utl.: Gemeinsamer Appell von 13 Organisationen zum<br /> Welt-Antikorruptionstag am 9. Dezember – Volksbegehren vor<br /> Einleitung ="
+     },
+     {
+      "type": "text",
+      "content": "Wien (OTS) - Anlässlich des Welt-Antikorruptionstags am 9. Dezember\nund des Internationalen Tags der Menschenrechte am 10. Dezember\nstellte das Rechtsstaat & Anti-Korruptionsvolksbegehren heute eine\nbreite Allianz aus zivilgesellschaftlichen Organisationen und\nInitiativen vor, die gemeinsam gegen Machtmissbrauch und Korruption\nantreten.",
+      "contenthtml": "Wien (OTS) - Anlässlich des Welt-Antikorruptionstags am 9. Dezember<br /> und des Internationalen Tags der Menschenrechte am 10. Dezember<br /> stellte das Rechtsstaat & Anti-Korruptionsvolksbegehren heute eine<br /> breite Allianz aus zivilgesellschaftlichen Organisationen und<br /> Initiativen vor, die gemeinsam gegen Machtmissbrauch und Korruption<br /> antreten."
+     },
+     {
+      "type": "text",
+      "content": "Neben dem Rechtsstaat & Anti-Korruptionsvolksbegehren haben sich\nGreenpeace Österreich, Amnesty International Österreich, die\nÖsterreichische Liga für Menschenrechte, Reporter ohne Grenzen\nÖsterreich, der Presseclub Concordia, das Institut für Interne\nRevision Österreich, die Initiativen Saubere Hände und #aufstehn, die\nDemokratiestiftung (Gründungsverein), das BürgerInnen Forum Europa,\ndas Wiener Forum für Demokratie und Menschenrechte sowie das\nTransitforum Austria-Tirol der Allianz angeschlossen und heute eine\ngemeinsame Erklärung dazu unterzeichnet.",
+      "contenthtml": "Neben dem Rechtsstaat & Anti-Korruptionsvolksbegehren haben sich<br /> Greenpeace Österreich, Amnesty International Österreich, die<br /> Österreichische Liga für Menschenrechte, Reporter ohne Grenzen<br /> Österreich, der Presseclub Concordia, das Institut für Interne<br /> Revision Österreich, die Initiativen Saubere Hände und #aufstehn, die<br /> Demokratiestiftung (Gründungsverein), das BürgerInnen Forum Europa,<br /> das Wiener Forum für Demokratie und Menschenrechte sowie das<br /> Transitforum Austria-Tirol der Allianz angeschlossen und heute eine<br /> gemeinsame Erklärung dazu unterzeichnet."
+     },
+     {
+      "type": "text",
+      "content": "„Es ist genug – so wollen wir nicht sein!\"",
+      "contenthtml": "„Es ist genug – so wollen wir nicht sein!\""
+     },
+     {
+      "type": "text",
+      "content": "Darin heißt es: „Unser Land hat in seiner jüngeren und längeren\nGeschichte (viele Verdachtslagen von) systemischer Korruption, von\nillegaler Postenschacherei, von Bau- und Bankenskandalen, von\nwahlbeeinflussenden Umfragemanipulationen, grassierender\nInseratenkorruption, manipulierten Ausschreibungen sowie von\nAngriffen auf Ermittlungsbehörden und Kontrollinstanzen erdulden\nmüssen. Anerkannte Institutionen, wie der Europarat oder die\nEuropäische Union, aber auch viele andere internationale Beobachter\nhaben Österreich deswegen erst jüngst zum Teil vernichtende Testate\nund Urteile ausgestellt und gravierenden Nachholbedarf in\nessenziellen Punkten attestiert. Es ist genug – so wollen wir nicht\nsein! Wir haben daher mit heutigem Tag diese breite Allianz gegen\nKorruption gebildet und richten anlässlich des\nWelt-Antikorruptionstages am 9. Dezember einen eindringlichen Appell\nan alle Entscheidungsträger und Entscheidungsträgerinnen […], die\nForderungen und Vorschläge des Rechtsstaat &\nAnti-Korruptionsvolksbegehrens im jeweiligen Verantwortungsbereich\nohne weiteren Verzug, vollinhaltlich und glaubwürdig umzusetzen.“",
+      "contenthtml": "Darin heißt es: „Unser Land hat in seiner jüngeren und längeren<br /> Geschichte (viele Verdachtslagen von) systemischer Korruption, von<br /> illegaler Postenschacherei, von Bau- und Bankenskandalen, von<br /> wahlbeeinflussenden Umfragemanipulationen, grassierender<br /> Inseratenkorruption, manipulierten Ausschreibungen sowie von<br /> Angriffen auf Ermittlungsbehörden und Kontrollinstanzen erdulden<br /> müssen. Anerkannte Institutionen, wie der Europarat oder die<br /> Europäische Union, aber auch viele andere internationale Beobachter<br /> haben Österreich deswegen erst jüngst zum Teil vernichtende Testate<br /> und Urteile ausgestellt und gravierenden Nachholbedarf in<br /> essenziellen Punkten attestiert. Es ist genug – so wollen wir nicht<br /> sein! Wir haben daher mit heutigem Tag diese breite Allianz gegen<br /> Korruption gebildet und richten anlässlich des<br /> Welt-Antikorruptionstages am 9. Dezember einen eindringlichen Appell<br /> an alle Entscheidungsträger und Entscheidungsträgerinnen […], die<br /> Forderungen und Vorschläge des Rechtsstaat &<br /> Anti-Korruptionsvolksbegehrens im jeweiligen Verantwortungsbereich<br /> ohne weiteren Verzug, vollinhaltlich und glaubwürdig umzusetzen.“"
+     },
+     {
+      "type": "text",
+      "content": "Die Allianz fordert, „die Korruptionsbekämpfung für die nächsten\ndrei Jahre zu einem der zentralen und parteienübergreifenden Ziele,\ninsbesondere der Exekutive und der Legislative, zu machen und darüber\ngegenüber der Bevölkerung, institutionell und individuell,\nentsprechende Rechenschaft abzulegen“. Erste Ergebnisse sollen durch\nRegierung und Parlament bereits im 1. Quartal 2022, danach mindestens\nhalbjährlich vorgelegt werden.",
+      "contenthtml": "Die Allianz fordert, „die Korruptionsbekämpfung für die nächsten<br /> drei Jahre zu einem der zentralen und parteienübergreifenden Ziele,<br /> insbesondere der Exekutive und der Legislative, zu machen und darüber<br /> gegenüber der Bevölkerung, institutionell und individuell,<br /> entsprechende Rechenschaft abzulegen“. Erste Ergebnisse sollen durch<br /> Regierung und Parlament bereits im 1. Quartal 2022, danach mindestens<br /> halbjährlich vorgelegt werden."
+     },
+     {
+      "type": "text",
+      "content": "9. Dezember: Welt-Antikorruptionstag",
+      "contenthtml": "9. Dezember: Welt-Antikorruptionstag"
+     },
+     {
+      "type": "text",
+      "content": "Die Anliegen des Rechtsstaat & Anti-Korruptionsvolksbegehrens seien\n„wichtig für die Stabilität unseres Landes“, betonte dabei Martin\nKreutner als einer der Proponenten: „Damit Österreich aus dem\nDauerkrisenmodus herausfindet, in dem sich unserer Land seit geraumer\nZeit befindet, muss das angeschlagene Vertrauen der Bevölkerung in\ndie Politik und die politischen Institutionen wiederhergestellt\nwerden. Die Forderungen unseres Volksbegehrens bieten eine solide\nGrundlage, ja eine Handlungsanleitung dafür“, so Kreutner, der es als\nAufgabe der gemeinsamen Allianz sieht, „mehr öffentliches\nProblembewusstsein für die negativen Auswirkungen von Korruption auf\nunser aller Leben“ zu schaffen.",
+      "contenthtml": "Die Anliegen des Rechtsstaat & Anti-Korruptionsvolksbegehrens seien<br /> „wichtig für die Stabilität unseres Landes“, betonte dabei Martin<br /> Kreutner als einer der Proponenten: „Damit Österreich aus dem<br /> Dauerkrisenmodus herausfindet, in dem sich unserer Land seit geraumer<br /> Zeit befindet, muss das angeschlagene Vertrauen der Bevölkerung in<br /> die Politik und die politischen Institutionen wiederhergestellt<br /> werden. Die Forderungen unseres Volksbegehrens bieten eine solide<br /> Grundlage, ja eine Handlungsanleitung dafür“, so Kreutner, der es als<br /> Aufgabe der gemeinsamen Allianz sieht, „mehr öffentliches<br /> Problembewusstsein für die negativen Auswirkungen von Korruption auf<br /> unser aller Leben“ zu schaffen."
+     },
+     {
+      "type": "text",
+      "content": "„Es ist bezeichnend, dass der Welt-Antikorruptionstag in\nÖsterreich nahezu unbekannt ist, obwohl die dafür zuständige\nUNO-Behörde, UNODC, ihren Sitz in Wien hat“, so Kreutner. Der 9.\nDezember erinnert an die Eröffnung jener Konferenz, in deren Rahmen\n2003 die Unterzeichnung des Übereinkommens der Vereinten Nationen\ngegen Korruption stattgefunden hat. Diese UN-Konvention ist als\nerster weltweit völkerrechtlich bindender Vertrag zur Bekämpfung der\nKorruption international wegweisend, und auch die erfolgreichen\nVerhandlungen zu diesem Übereinkommen fanden in Wien statt.\nÖsterreich selbst hat die Konvention am 10. Dezember 2003\nunterzeichnet und am 11. Jänner 2006 ratifiziert.",
+      "contenthtml": "„Es ist bezeichnend, dass der Welt-Antikorruptionstag in<br /> Österreich nahezu unbekannt ist, obwohl die dafür zuständige<br /> UNO-Behörde, UNODC, ihren Sitz in Wien hat“, so Kreutner. Der 9.<br /> Dezember erinnert an die Eröffnung jener Konferenz, in deren Rahmen<br /> 2003 die Unterzeichnung des Übereinkommens der Vereinten Nationen<br /> gegen Korruption stattgefunden hat. Diese UN-Konvention ist als<br /> erster weltweit völkerrechtlich bindender Vertrag zur Bekämpfung der<br /> Korruption international wegweisend, und auch die erfolgreichen<br /> Verhandlungen zu diesem Übereinkommen fanden in Wien statt.<br /> Österreich selbst hat die Konvention am 10. Dezember 2003<br /> unterzeichnet und am 11. Jänner 2006 ratifiziert."
+     },
+     {
+      "type": "text",
+      "content": "Letzte Möglichkeit zur Abgabe von Unterstützungserklärungen",
+      "contenthtml": "Letzte Möglichkeit zur Abgabe von Unterstützungserklärungen"
+     },
+     {
+      "type": "text",
+      "content": "Auch aus diesem Grund wurde der 9. Dezember als letzter Tag zur\nAbgabe von Unterstützungserklärungen für das Rechtsstaat &\nAnti-Korruptionsvolksbegehren ausgewählt. Um den 10. Dezember wird\nder formelle Antrag auf Einleitung des Volksbegehrens gestellt, die\ndafür notwendige Zahl an Unterstützungserklärungen wurde bereits im\nJuni erreicht. Innerhalb von drei Wochen – also noch heuer – wird das\nInnenministerium über diesen Antrag entscheiden und die\nEintragungswoche für das Volksbegehren festlegen. Aufgrund der\ngesetzlichen Vorgaben wird diese im Zeitraum zwischen Februar und\nJuni 2022 liegen.",
+      "contenthtml": "Auch aus diesem Grund wurde der 9. Dezember als letzter Tag zur<br /> Abgabe von Unterstützungserklärungen für das Rechtsstaat &<br /> Anti-Korruptionsvolksbegehren ausgewählt. Um den 10. Dezember wird<br /> der formelle Antrag auf Einleitung des Volksbegehrens gestellt, die<br /> dafür notwendige Zahl an Unterstützungserklärungen wurde bereits im<br /> Juni erreicht. Innerhalb von drei Wochen – also noch heuer – wird das<br /> Innenministerium über diesen Antrag entscheiden und die<br /> Eintragungswoche für das Volksbegehren festlegen. Aufgrund der<br /> gesetzlichen Vorgaben wird diese im Zeitraum zwischen Februar und<br /> Juni 2022 liegen."
+     },
+     {
+      "type": "text",
+      "content": "Downloads:",
+      "contenthtml": "Downloads:"
+     },
+     {
+      "type": "text",
+      "content": "Den Gesamttext der gemeinsamen Erklärung können Sie [hier]\n(https://antikorruptionsbegehren.at/wp-content/uploads/2021/12/O%CC%8\n8ffentlicher-Appell_Erkla%CC%88rung-2.pdf) herunterladen.",
+      "contenthtml": "Den Gesamttext der gemeinsamen Erklärung können Sie [hier]<br /> (https://antikorruptionsbegehren.at/wp-content/uploads/2021/12/O%CC%8<br /> 8ffentlicher-Appell_Erkla%CC%88rung-2.pdf) herunterladen."
+     },
+     {
+      "type": "text",
+      "content": "In unserer Foto-Galerie finden Sie sowohl Aufnahmen von der\nheutigen Pressekonferenz als auch von der Aktion der Initiative\n„Saubere Hände“, die kurz davor am Ballhausplatz stattgefunden hat:",
+      "contenthtml": "In unserer Foto-Galerie finden Sie sowohl Aufnahmen von der<br /> heutigen Pressekonferenz als auch von der Aktion der Initiative<br /> „Saubere Hände“, die kurz davor am Ballhausplatz stattgefunden hat:"
+     },
+     {
+      "type": "text",
+      "content": "[https://www.apa-fotoservice.at/galerie/27524/]\n(https://www.apa-fotoservice.at/galerie/27524/\n\"https://www.apa-fotoservice.at/galerie/27524/\")",
+      "contenthtml": "[<a href=\"https://www.apa-fotoservice.at/galerie/27524/\" target=\"_blank\">https://www.apa-fotoservice.at/galerie/27524/</a>]<br /> (<a href=\"https://www.apa-fotoservice.at/galerie/27524/\" target=\"_blank\">https://www.apa-fotoservice.at/galerie/27524/</a><br /> \"<a href=\"https://www.apa-fotoservice.at/galerie/27524/\" target=\"_blank\">https://www.apa-fotoservice.at/galerie/27524/</a>\")"
+     },
+     {
+      "type": "text",
+      "content": "Bild(er) zu dieser Aussendung finden Sie im AOM / Originalbild-Service\nsowie im OTS-Bildarchiv unter http://bild.ots.at",
+      "contenthtml": "Bild(er) zu dieser Aussendung finden Sie im AOM / Originalbild-Service<br /> sowie im OTS-Bildarchiv unter http://bild.ots.at"
+     },
+     {
+      "type": "inquiryHint",
+      "content": "Jan Hofmann, The Skills Group \n   E: hofmann@skills.at \n   M: +43 664 88236197",
+      "contenthtml": "Jan Hofmann, The Skills Group <br /> E: <a href=\"mailto:hofmann@skills.at\">hofmann@skills.at</a> <br /> M: +43 664 88236197"
+     }
+    ],
+    "pressreleasenumber": "OTS0144",
+    "date": "2021-12-07",
+    "time": "13:25:45",
+    "timestamp": "1638879945",
+    "logoId": "12997",
+    "emittentName": "Antikorruptionsbegehren",
+    "emittentId": "34871",
+    "slugLine": "Innenpolitik/Fotogalerie",
+    "articleHtml": "<p>Anlässlich des Welt-Antikorruptionstags am 9. Dezember und des Internationalen Tags der Menschenrechte am 10. Dezember stellte das <i>Rechtsstaat &amp; Anti-Korruptionsvolksbegehren</i> heute eine breite Allianz aus zivilgesellschaftlichen Organisationen und Initiativen vor, die gemeinsam gegen Machtmissbrauch und Korruption antreten.</p><p>Neben dem <i>Rechtsstaat &amp; Anti-Korruptionsvolksbegehren</i> haben sich <i>Greenpeace Österreich,&nbsp;Amnesty International Österreich,</i> die <i>Österreichische Liga für Menschenrechte, Reporter ohne Grenzen Österreich,</i> der <i>Presseclub Concordia,</i> das <i>Institut für Interne Revision Österreich,</i> die Initiativen <i>Saubere Hände</i> und <i>#aufstehn, </i>die <i>Demokratiestiftung</i> (Gründungsverein)<i>, </i>das<i> BürgerInnen Forum Europa,</i> das <i>Wiener Forum für Demokratie und Menschenrechte </i>sowie das <i>Transitforum Austria-Tirol</i> der Allianz angeschlossen und heute eine gemeinsame Erklärung dazu unterzeichnet. </p><p><b>„Es ist genug – so wollen wir nicht sein!\"</b> <br></p><p>Darin heißt es: „Unser Land hat in seiner jüngeren und längeren Geschichte (viele Verdachtslagen von) systemischer Korruption, von illegaler Postenschacherei, von Bau- und Bankenskandalen, von wahlbeeinflussenden Umfragemanipulationen, grassierender Inseratenkorruption, manipulierten Ausschreibungen sowie von Angriffen auf Ermittlungsbehörden und Kontrollinstanzen erdulden müssen. Anerkannte Institutionen, wie der Europarat oder die Europäische Union, aber auch viele andere internationale Beobachter haben Österreich deswegen erst jüngst zum Teil vernichtende Testate und Urteile ausgestellt und gravierenden Nachholbedarf in essenziellen Punkten attestiert. Es ist genug – so wollen wir nicht sein! Wir haben daher mit heutigem Tag diese breite Allianz gegen Korruption gebildet und richten anlässlich des Welt-Antikorruptionstages am 9. Dezember einen eindringlichen Appell an alle Entscheidungsträger und Entscheidungsträgerinnen […], die Forderungen und Vorschläge des Rechtsstaat &amp; Anti-Korruptionsvolksbegehrens im jeweiligen Verantwortungsbereich ohne weiteren Verzug, vollinhaltlich und glaubwürdig umzusetzen.“&nbsp;</p><p>Die Allianz fordert, „die Korruptionsbekämpfung für die nächsten drei Jahre zu einem der zentralen und parteienübergreifenden Ziele, insbesondere der Exekutive und der Legislative, zu machen und darüber gegenüber der Bevölkerung, institutionell und individuell, entsprechende Rechenschaft abzulegen“. Erste Ergebnisse sollen durch Regierung und Parlament bereits im 1. Quartal 2022, danach mindestens halbjährlich vorgelegt werden.</p><p><b>9. Dezember: Welt-Antikorruptionstag<br>&nbsp;</b><br>Die Anliegen des Rechtsstaat &amp; Anti-Korruptionsvolksbegehrens seien „wichtig für die Stabilität unseres Landes“, betonte dabei Martin Kreutner als einer der Proponenten: „Damit Österreich aus dem Dauerkrisenmodus herausfindet, in dem sich unserer Land seit geraumer Zeit befindet, muss das angeschlagene Vertrauen der Bevölkerung in die Politik und die politischen Institutionen wiederhergestellt werden. Die Forderungen unseres Volksbegehrens bieten eine solide Grundlage, ja eine Handlungsanleitung dafür“, so Kreutner, der es als Aufgabe der gemeinsamen Allianz sieht, „mehr öffentliches Problembewusstsein für die negativen Auswirkungen von Korruption auf unser aller Leben“ zu schaffen.<b>&nbsp;</b></p><p>„<q cite=\"Martin Kreutner\">Es ist bezeichnend, dass der Welt-Antikorruptionstag in Österreich nahezu unbekannt ist, obwohl die dafür zuständige UNO-Behörde, UNODC, ihren Sitz in Wien hat</q>“, so Kreutner. Der 9. Dezember erinnert an die Eröffnung jener Konferenz, in deren Rahmen 2003 die Unterzeichnung des Übereinkommens der Vereinten Nationen gegen Korruption stattgefunden hat. Diese UN-Konvention ist als erster weltweit völkerrechtlich bindender Vertrag zur Bekämpfung der Korruption international wegweisend, und auch die erfolgreichen Verhandlungen zu diesem Übereinkommen fanden in Wien statt. Österreich selbst hat die Konvention am 10. Dezember 2003 unterzeichnet und am 11. Jänner 2006 ratifiziert.<b><br><br> Letzte Möglichkeit zur Abgabe von Unterstützungserklärungen</b>&nbsp;</p><p>Auch aus diesem Grund wurde der 9. Dezember als letzter Tag zur Abgabe von Unterstützungserklärungen für das Rechtsstaat &amp; Anti-Korruptionsvolksbegehren ausgewählt. Um den 10. Dezember wird der formelle Antrag auf Einleitung des Volksbegehrens gestellt, die dafür notwendige Zahl an Unterstützungserklärungen wurde bereits im Juni erreicht. Innerhalb von drei Wochen – also noch heuer –&nbsp;wird das Innenministerium über diesen Antrag entscheiden und die Eintragungswoche für das Volksbegehren festlegen. Aufgrund der gesetzlichen Vorgaben wird diese im Zeitraum zwischen Februar und Juni 2022 liegen.</p><p><u>Downloads:</u>&nbsp;</p><p>Den Gesamttext der gemeinsamen Erklärung können Sie <a target=\"_blank\" href=\"https://antikorruptionsbegehren.at/wp-content/uploads/2021/12/O%CC%88ffentlicher-Appell_Erkla%CC%88rung-2.pdf\">hier</a> herunterladen.<br></p><p>In unserer Foto-Galerie finden Sie sowohl Aufnahmen von der heutigen Pressekonferenz als auch von der Aktion der Initiative „Saubere Hände“, die kurz davor am Ballhausplatz stattgefunden hat:</p><p><a target=\"_blank\" href=\"https://www.apa-fotoservice.at/galerie/27524/\" title=\"https://www.apa-fotoservice.at/galerie/27524/\" style=\"color: rgb(5, 99, 193); text-decoration: underline; font-family: Calibri, sans-serif; font-size: 14.666666984558105px; font-style: normal; font-variant-caps: normal; font-weight: normal; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px;\" contenteditable=\"false\">https://www.apa-fotoservice.at/galerie/27524/</a></p>",
+    "inquiryHint": {
+     "content": "Jan Hofmann, The Skills Group \nE: hofmann@skills.at \nM: +43 664 88236197",
+     "contenthtml": "Jan Hofmann, The Skills Group <br /> E: <a href=\"mailto:hofmann@skills.at\">hofmann@skills.at</a> <br /> M: +43 664 88236197"
+    },
+    "docsrc": "OTS",
+    "subtitle": {
+     "content": "Gemeinsamer Appell von 13 Organisationen zum Welt-Antikorruptionstag am 9. Dezember – Volksbegehren vor Einleitung",
+     "contenthtml": "Gemeinsamer Appell von 13 Organisationen zum Welt-Antikorruptionstag am 9. Dezember – Volksbegehren vor Einleitung"
+    },
+    "disclaimer": {
+     "content": "OTS-ORIGINALTEXT PRESSEAUSSENDUNG UNTER AUSSCHLIESSLICHER\nINHALTLICHER VERANTWORTUNG DES AUSSENDERS - WWW.OTS.AT",
+     "contenthtml": "OTS-ORIGINALTEXT PRESSEAUSSENDUNG UNTER AUSSCHLIESSLICHER<br /> INHALTLICHER VERANTWORTUNG DES AUSSENDERS - <a href=\"https://WWW.OTS.AT\" target=\"_blank\">WWW.OTS.AT</a>"
+    },
+    "lead": {
+     "content": "Gemeinsamer Appell von 13 Organisationen zum Welt-Antikorruptionstag am 9. Dezember – Volksbegehren vor Einleitung",
+     "contenthtml": "Gemeinsamer Appell von 13 Organisationen zum Welt-Antikorruptionstag am 9. Dezember – Volksbegehren vor Einleitung"
+    },
+    "channel": [
+     {
+      "name": "Politik",
+      "slug": "politik"
+     },
+     {
+      "name": "Chronik",
+      "slug": "chronik"
+     }
+    ],
+    "geo": {
+     "fulladdressline": {
+      "content": "Perlhofgasse 2b/1/20,\n 2372 Gießhübl,\n Wien,\n Österreich",
+      "contenthtml": "Perlhofgasse 2b/1/20,<br /> 2372 Gießhübl,<br /> Wien,<br /> Österreich"
+     }
+    },
+    "attachment": {
+     "OBS_20211207_OBS0055": {
+      "location": "Wien / Österreich",
+      "credit": "Rechtsstaat & Anti-Korruptionsvolksbegehren/APA-Fotoservice/Juhasz",
+      "photographer": "Krisztian Juhasz",
+      "motiv": "Gruppe",
+      "type": "IMAGE",
+      "file": {
+       "original": {
+        "url": "https://core2023.ots.at/api/v1/file/2021/12/07/OBS/OBS_20211207_OBS0055_1638879952.jpg",
+        "ratio": 1.5,
+        "filesize": "1.52MB",
+        "extension": "jpg"
+       },
+       "preview": {
+        "small": {
+         "url": "https://core2023.ots.at/api/v1/file/2021/12/07/OBS/OBS_20211207_OBS0055_1638879952_small.jpg",
+         "ratio": 1.5
+        },
+        "medium": {
+         "url": "https://core2023.ots.at/api/v1/file/2021/12/07/OBS/OBS_20211207_OBS0055_1638879952_medium.jpg",
+         "ratio": 1.5
+        },
+        "large": {
+         "url": "https://core2023.ots.at/api/v1/file/2021/12/07/OBS/OBS_20211207_OBS0055_1638879952_large.jpg",
+         "ratio": 1.5
+        }
+       }
+      },
+      "key": "OBS_20211207_OBS0055",
+      "title": {
+       "content": "PK Anti-Korruptionsvolksbegehren & Medienaktion",
+       "contenthtml": "PK Anti-Korruptionsvolksbegehren & Medienaktion"
+      },
+      "article": [
+       {
+        "type": "text",
+        "content": "Breite Allianz gegen Korruption.",
+        "contenthtml": "Breite Allianz gegen Korruption."
+       }
+      ],
+      "date": "2021-12-07",
+      "time": "13:25:46",
+      "timestamp": "1638879946"
+     }
+    }
+   }
+  },
+  "h": {},
+  "s": 200,
+  "st": "OK",
+  "u": "https://core2023.ots.at/api/v1/pressrelease/OTS_20211207_OTS0144",
+  "rt": "json"
+ },
+ "__nghData__": [
+  {},
+  {
+   "n": {
+    "2": "hfn4"
+   }
+  },
+  {
+   "t": {
+    "0": "t4",
+    "4": "t5",
+    "6": "t6",
+    "7": "t7",
+    "8": "t8",
+    "10": "t9",
+    "12": "t12",
+    "13": "t13",
+    "14": "t14",
+    "16": "t15",
+    "17": "t16"
+   },
+   "c": {
+    "0": [],
+    "4": [
+     {
+      "i": "t5",
+      "r": 1
+     }
+    ],
+    "6": [],
+    "7": [
+     {
+      "i": "t7",
+      "r": 1
+     }
+    ],
+    "8": [],
+    "10": [
+     {
+      "i": "t9",
+      "r": 2,
+      "t": {
+       "0": "t10"
+      },
+      "c": {
+       "0": [
+        {
+         "i": "t4",
+         "r": 1,
+         "t": {
+          "0": "t11"
+         },
+         "c": {
+          "0": []
+         }
+        }
+       ]
+      }
+     }
+    ],
+    "12": [],
+    "13": [],
+    "14": [
+     {
+      "i": "t14",
+      "r": 1
+     }
+    ],
+    "16": [],
+    "17": [
+     {
+      "i": "t16",
+      "r": 1,
+      "t": {
+       "1": "t17"
+      },
+      "c": {
+       "1": []
+      },
+      "n": {
+       "3": "0fn"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": {
+    "1": "0f",
+    "7": "6fn",
+    "15": "14fnfn2fnf",
+    "16": "15f",
+    "17": "14fnfn2fn4fn3",
+    "22": "21f",
+    "27": "26f",
+    "32": "31f",
+    "37": "36f",
+    "42": "41f"
+   },
+   "t": {
+    "4": "t1",
+    "7": "t2",
+    "8": "t3"
+   },
+   "c": {
+    "4": [],
+    "7": [
+     {
+      "i": "t2",
+      "r": 1,
+      "n": {
+       "1": "0f"
+      }
+     }
+    ],
+    "8": []
+   }
+  },
+  {
+   "n": {
+    "2": "hfn",
+    "5": "hfn2"
+   }
+  },
+  {
+   "t": {
+    "60": "t19"
+   },
+   "c": {
+    "60": [
+     {
+      "i": "t19",
+      "r": 2,
+      "x": 8
+     }
+    ]
+   },
+   "n": {
+    "73": "72fnf"
+   }
+  },
+  {
+   "t": {
+    "0": "t0",
+    "2": "t18"
+   },
+   "c": {
+    "0": [
+     {
+      "i": "t0",
+      "r": 1
+     }
+    ],
+    "1": [
+     {
+      "i": "c3445284292",
+      "r": 1
+     }
+    ],
+    "2": [
+     {
+      "i": "t18",
+      "r": 1
+     }
+    ]
+   }
+  }
+ ]
+}

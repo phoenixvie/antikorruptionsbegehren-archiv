@@ -1,0 +1,384 @@
+{
+ "3023957592": {
+  "b": {
+   "error": [],
+   "meta": {
+    "endpoint": "emittentNew",
+    "emittentId": "34871",
+    "query": "",
+    "maxCountPerPage": 15,
+    "page": 1,
+    "totalPages": 1,
+    "count": 1,
+    "totalCount": 1,
+    "fromCache": true
+   },
+   "result": [
+    {
+     "id": "fe1408e1-f537-468a-950f-6307aca92263",
+     "name": "Antikorruptionsbegehren",
+     "presskitId": "34871",
+     "status": "APPROVED",
+     "logo": {
+      "id": "a143e822-60c8-4d47-96b6-5dcfc4eb7139",
+      "logoId": "12997",
+      "filename": null,
+      "format": "GIF",
+      "logoUrls": {
+       "SM_W": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.sm_w",
+       "MD_H": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.md_h",
+       "XXS_W": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xxs_w",
+       "XL_W": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xl_w",
+       "SM_H": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.sm_h",
+       "XXS_Q": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xxs_q",
+       "ORIGINAL": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.original",
+       "XL_Q": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xl_q",
+       "LG_W": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.lg_w",
+       "XS_Q": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xs_q",
+       "MD_W": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.md_w",
+       "MD_Q": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.md_q",
+       "XL_H": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xl_h",
+       "LG_H": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.lg_h",
+       "XXS_H": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xxs_h",
+       "SM_Q": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.sm_q",
+       "XS_W": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xs_w",
+       "LG_Q": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.lg_q",
+       "XS_H": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.xs_h"
+      }
+     },
+     "logoLinkUrl": null,
+     "industry": "20000575",
+     "companyInformation": {
+      "contacts": null,
+      "socialMedia": [],
+      "additionalLinks": [],
+      "info": "",
+      "empty": true
+     },
+     "contactPersons": [],
+     "valid": true,
+     "slug": "antikorruptionsbegehren"
+    }
+   ]
+  },
+  "h": {},
+  "s": 200,
+  "st": "OK",
+  "u": "https://core2023.ots.at/api/v1/emittentNew?emittentId=34871",
+  "rt": "json"
+ },
+ "4157054583": {
+  "b": {
+   "error": [],
+   "meta": {
+    "endpoint": "pressrelease",
+    "schluessel": "OTS_20220201_OTS0034",
+    "fromCache": true
+   },
+   "result": {
+    "titleSlug": "unruehmliches-jubilaeum-leitung-des-bundesamts-zur-korruptionsbekaempfung-seit-zwei-jahren-nicht-nachbesetzt",
+    "emittentSlug": "antikorruptionsbegehren",
+    "keywords": [
+     "BAK",
+     "BMI",
+     "Bundesregierung",
+     "Parteien",
+     "Antikorruption",
+     "Politik",
+     "-"
+    ],
+    "type": "TEXT",
+    "customerCode": "SKI",
+    "articlePrefix": "Wien (OTS) -",
+    "logopath": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.sm_h",
+    "htmlMeta": {
+     "title": "„Unrühmliches Jubiläum“: Leitung des Bundesamts zur Korruptionsbekämpfung seit zwei Jahren nicht nachbesetzt",
+     "name": {
+      "description": "",
+      "keywords": "BAK, BMI, Bundesregierung, Parteien, Antikorruption, APA, OTS, APA-OTS",
+      "apple-itunes-app": "app-id=360706674",
+      "twitter:card": "summary",
+      "twitter:image": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.sm_h",
+      "twitter:site": "@apaots",
+      "twitter:url": "https://www.ots.at/presseaussendung/OTS_20220201_OTS0034/unruehmliches-jubilaeum-leitung-des-bundesamts-zur-korruptionsbekaempfung-seit-zwei-jahren-nicht-nachbesetzt",
+      "twitter:title": "„Unrühmliches Jubiläum“: Leitung des Bundesamts zur Korruptionsbekämpfung seit zwei Jahren nicht nachbesetzt",
+      "twitter:description": "Nach wie vor fehlende Ausschreibung reiht sich ein in „bemerkenswerte Häufung ungewöhnlicher Vorgänge“, die Aufklärung von Korruptionsvorwürfen erschweren"
+     },
+     "canonicalLink": "https://www.ots.at/presseaussendung/OTS_20220201_OTS0034/unruehmliches-jubilaeum-leitung-des-bundesamts-zur-korruptionsbekaempfung-seit-zwei-jahren-nicht-nachbesetzt",
+     "property": {
+      "fb:admins": "100000800184779",
+      "fb:pages": [
+       "175957635776999",
+       "113528797561"
+      ],
+      "og:site_name": "OTS.at",
+      "og:title": "„Unrühmliches Jubiläum“: Leitung des Bundesamts zur Korruptionsbekämpfung seit zwei Jahren nicht nachbesetzt",
+      "og:description": "Nach wie vor fehlende Ausschreibung reiht sich ein in „bemerkenswerte Häufung ungewöhnlicher Vorgänge“, die Aufklärung von Korruptionsvorwürfen erschweren",
+      "og:url": "https://www.ots.at/presseaussendung/OTS_20220201_OTS0034/unruehmliches-jubilaeum-leitung-des-bundesamts-zur-korruptionsbekaempfung-seit-zwei-jahren-nicht-nachbesetzt",
+      "og:type": "article",
+      "og:image": "https://ots-assets.cdn.apa.at/sender/fe1408e1-f537-468a-950f-6307aca92263/logos/a143e822-60c8-4d47-96b6-5dcfc4eb7139.sm_h",
+      "og:image:type": "image/jpeg"
+     }
+    },
+    "key": "OTS_20220201_OTS0034",
+    "title": {
+     "content": "„Unrühmliches Jubiläum“: Leitung des Bundesamts zur Korruptionsbekämpfung seit zwei Jahren nicht nachbesetzt",
+     "contenthtml": "„Unrühmliches Jubiläum“: Leitung des Bundesamts zur Korruptionsbekämpfung seit zwei Jahren nicht nachbesetzt"
+    },
+    "article": [
+     {
+      "type": "text",
+      "content": "Utl.: Nach wie vor fehlende Ausschreibung reiht sich ein in\n      „bemerkenswerte Häufung ungewöhnlicher Vorgänge“, die\n      Aufklärung von Korruptionsvorwürfen erschweren =",
+      "contenthtml": "Utl.: Nach wie vor fehlende Ausschreibung reiht sich ein in<br /> „bemerkenswerte Häufung ungewöhnlicher Vorgänge“, die<br /> Aufklärung von Korruptionsvorwürfen erschweren ="
+     },
+     {
+      "type": "text",
+      "content": "Wien (OTS) - Als „unrühmliches Jubiläum“ bezeichnete Martin Kreutner,\nProponent des Rechtsstaat & Anti-Korruptionsvolksbegehrens, dass die\nLeitung des Bundesamts zur Korruptionsprävention und\nKorruptionsbekämpfung (BAK) im Innenministerium seit nunmehr zwei\nJahren nicht ausgeschrieben wurde. Nach dem Rücktritt und der\nVersetzung des damaligen BAK-Direktors Ende Jänner 2020 wurde die\nStelle lediglich interimistisch nachbesetzt – bis heute.",
+      "contenthtml": "Wien (OTS) - Als „unrühmliches Jubiläum“ bezeichnete Martin Kreutner,<br /> Proponent des Rechtsstaat & Anti-Korruptionsvolksbegehrens, dass die<br /> Leitung des Bundesamts zur Korruptionsprävention und<br /> Korruptionsbekämpfung (BAK) im Innenministerium seit nunmehr zwei<br /> Jahren nicht ausgeschrieben wurde. Nach dem Rücktritt und der<br /> Versetzung des damaligen BAK-Direktors Ende Jänner 2020 wurde die<br /> Stelle lediglich interimistisch nachbesetzt – bis heute."
+     },
+     {
+      "type": "text",
+      "content": "Kreutner war selbst über neun Jahre lang Leiter der\nVorgängerorganisation des BAK, des Büros für Interne Angelegenheiten\n(BIA) im Innenministerium, und hält es als Kenner des Hauses „für\nmehr als bedenklich, dass eine derart zentrale Funktion nicht schon\nlängst öffentlich ausgeschrieben wurde“. Immerhin sei das BAK\nbundesweit für die Vorbeugung, Verhinderung und Bekämpfung von\nKorruption zuständig und als kriminalpolizeilicher Arm der\nWirtschafts- und Korruptionsstaatsanwaltschaft (WKStA) in Fällen von\nAmtsmissbrauch, Bestechlichkeit oder Vorteilszuwendungen „von\nzentraler Bedeutung“ für bestimmte Ermittlungen.",
+      "contenthtml": "Kreutner war selbst über neun Jahre lang Leiter der<br /> Vorgängerorganisation des BAK, des Büros für Interne Angelegenheiten<br /> (BIA) im Innenministerium, und hält es als Kenner des Hauses „für<br /> mehr als bedenklich, dass eine derart zentrale Funktion nicht schon<br /> längst öffentlich ausgeschrieben wurde“. Immerhin sei das BAK<br /> bundesweit für die Vorbeugung, Verhinderung und Bekämpfung von<br /> Korruption zuständig und als kriminalpolizeilicher Arm der<br /> Wirtschafts- und Korruptionsstaatsanwaltschaft (WKStA) in Fällen von<br /> Amtsmissbrauch, Bestechlichkeit oder Vorteilszuwendungen „von<br /> zentraler Bedeutung“ für bestimmte Ermittlungen."
+     },
+     {
+      "type": "text",
+      "content": "Für Kreutner stehe „dieser nachlässige Umgang mit einer der\nwichtigsten Einrichtungen zur Korruptionsbekämpfung in einem krassen\nWiderspruch zum türkis-grünen Regierungsübereinkommen“, in dem die\nKoalitionsparteien eine „Stärkung der Korruptionsbekämpfung“\nversprochen hätten.",
+      "contenthtml": "Für Kreutner stehe „dieser nachlässige Umgang mit einer der<br /> wichtigsten Einrichtungen zur Korruptionsbekämpfung in einem krassen<br /> Widerspruch zum türkis-grünen Regierungsübereinkommen“, in dem die<br /> Koalitionsparteien eine „Stärkung der Korruptionsbekämpfung“<br /> versprochen hätten."
+     },
+     {
+      "type": "text",
+      "content": "„Bemerkenswerte Häufung ungewöhnlicher Vorgänge“ im Jänner 2020",
+      "contenthtml": "„Bemerkenswerte Häufung ungewöhnlicher Vorgänge“ im Jänner 2020"
+     },
+     {
+      "type": "text",
+      "content": "Kreutner verwies in diesem Zusammenhang auf eine „bemerkenswerte\nHäufung von ungewöhnlichen Vorgängen“ Ende Jänner 2020, wenige Wochen\nnach der Angelobung der türkis-grünen Bundesregierung: Nicht nur die\nEntscheidung des damaligen Innenministers, Karl Nehammer, das BAK\nlediglich interimistisch nachzubesetzen, würde in diesen Zeitraum\nfallen, sondern auch die ersten Angriffe des damaligen Bundeskanzlers\nSebastian Kurz auf die WKStA (im Rahmen eines Hintergrundgesprächs\nmit Medienvertreter/innen) sowie der – später vom VfGH aufgehobene –\nBeschluss zur Einschränkung des Untersuchungsgegenstands des\nIbiza-Untersuchungsausschusses durch die Regierungsmehrheit im\nGeschäftsordnungsausschuss des Nationalrats.",
+      "contenthtml": "Kreutner verwies in diesem Zusammenhang auf eine „bemerkenswerte<br /> Häufung von ungewöhnlichen Vorgängen“ Ende Jänner 2020, wenige Wochen<br /> nach der Angelobung der türkis-grünen Bundesregierung: Nicht nur die<br /> Entscheidung des damaligen Innenministers, Karl Nehammer, das BAK<br /> lediglich interimistisch nachzubesetzen, würde in diesen Zeitraum<br /> fallen, sondern auch die ersten Angriffe des damaligen Bundeskanzlers<br /> Sebastian Kurz auf die WKStA (im Rahmen eines Hintergrundgesprächs<br /> mit Medienvertreter/innen) sowie der – später vom VfGH aufgehobene –<br /> Beschluss zur Einschränkung des Untersuchungsgegenstands des<br /> Ibiza-Untersuchungsausschusses durch die Regierungsmehrheit im<br /> Geschäftsordnungsausschuss des Nationalrats."
+     },
+     {
+      "type": "text",
+      "content": "Im Lichte der heutigen Erkenntnisse „verhärtet sich der Eindruck,\ndass im Frühjahr 2020 höchste Regierungskreise aktiv daran beteiligt\nwaren, die Aufklärung von Korruptionsvorwürfen zu erschweren“, so\nKreutner, der auch daran erinnerte, dass später „im Zuge einer\nNovelle der Strafprozessordnung sogar versucht wurde, ein\n,Razzienverbot‘ im öffentlichen Dienst zu beschließen“. Wäre das\nalles so gekommen, wäre es laut Kreutner „mehr als fraglich, ob die\nseither bekannt gewordenen Missstände jemals aufgedeckt worden wären.\nNach den zuletzt aufgetauchten Sidelettern stellt sich die Frage,\nwelche Absprachen es in diesem Zusammenhang gegeben hat und wer darin\ninvolviert war“, so Kreutner abschließend. (Schluss)",
+      "contenthtml": "Im Lichte der heutigen Erkenntnisse „verhärtet sich der Eindruck,<br /> dass im Frühjahr 2020 höchste Regierungskreise aktiv daran beteiligt<br /> waren, die Aufklärung von Korruptionsvorwürfen zu erschweren“, so<br /> Kreutner, der auch daran erinnerte, dass später „im Zuge einer<br /> Novelle der Strafprozessordnung sogar versucht wurde, ein<br /> ,Razzienverbot‘ im öffentlichen Dienst zu beschließen“. Wäre das<br /> alles so gekommen, wäre es laut Kreutner „mehr als fraglich, ob die<br /> seither bekannt gewordenen Missstände jemals aufgedeckt worden wären.<br /> Nach den zuletzt aufgetauchten Sidelettern stellt sich die Frage,<br /> welche Absprachen es in diesem Zusammenhang gegeben hat und wer darin<br /> involviert war“, so Kreutner abschließend. (Schluss)"
+     },
+     {
+      "type": "inquiryHint",
+      "content": "Stefan A. Sengl\n   E: sengl@skills.at\n   M: +43-664-3104409",
+      "contenthtml": "Stefan A. Sengl<br /> E: <a href=\"mailto:sengl@skills.at\">sengl@skills.at</a><br /> M: +43-664-3104409"
+     }
+    ],
+    "pressreleasenumber": "OTS0034",
+    "date": "2022-02-01",
+    "time": "08:55:42",
+    "timestamp": "1643702142",
+    "logoId": "12997",
+    "emittentName": "Antikorruptionsbegehren",
+    "emittentId": "34871",
+    "slugLine": "BAK/BMI/Bundesregierung/Parteien/Antikorruption",
+    "articleHtml": "<p>Als „unrühmliches Jubiläum“ bezeichnete Martin Kreutner, Proponent des Rechtsstaat &amp; Anti-Korruptionsvolksbegehrens, dass die Leitung des Bundesamts zur Korruptionsprävention und Korruptionsbekämpfung (BAK) im Innenministerium seit nunmehr zwei Jahren nicht ausgeschrieben wurde. Nach dem Rücktritt und der Versetzung des damaligen BAK-Direktors Ende Jänner 2020 wurde die Stelle lediglich interimistisch nachbesetzt – bis heute.<br><br>Kreutner war selbst über neun Jahre lang Leiter der Vorgängerorganisation des BAK, des Büros für Interne Angelegenheiten (BIA) im Innenministerium, und hält es als Kenner des Hauses „für mehr als bedenklich, dass eine derart zentrale Funktion nicht schon längst öffentlich ausgeschrieben wurde“. Immerhin sei das BAK bundesweit für die Vorbeugung, Verhinderung und Bekämpfung von Korruption zuständig und als kriminalpolizeilicher Arm der Wirtschafts- und Korruptionsstaatsanwaltschaft (WKStA) in Fällen von Amtsmissbrauch, Bestechlichkeit oder Vorteilszuwendungen „von zentraler Bedeutung“ für bestimmte Ermittlungen.<br><br>Für Kreutner stehe „dieser nachlässige Umgang mit einer der wichtigsten Einrichtungen zur Korruptionsbekämpfung in einem krassen Widerspruch zum türkis-grünen Regierungsübereinkommen“, in dem die Koalitionsparteien eine „Stärkung der Korruptionsbekämpfung“ versprochen hätten.<br><br><strong>„Bemerkenswerte Häufung ungewöhnlicher Vorgänge“ im Jänner 2020<br></strong><br>Kreutner verwies in diesem Zusammenhang auf eine „bemerkenswerte Häufung von ungewöhnlichen Vorgängen“ Ende Jänner 2020, wenige Wochen nach der Angelobung der türkis-grünen Bundesregierung: Nicht nur die Entscheidung des damaligen Innenministers, Karl Nehammer, das BAK lediglich interimistisch nachzubesetzen, würde in diesen Zeitraum fallen, sondern auch die ersten Angriffe des damaligen Bundeskanzlers Sebastian Kurz auf die WKStA (im Rahmen eines Hintergrundgesprächs mit Medienvertreter/innen) sowie der – später vom VfGH aufgehobene – Beschluss zur Einschränkung des Untersuchungsgegenstands des Ibiza-Untersuchungsausschusses durch die Regierungsmehrheit im Geschäftsordnungsausschuss des Nationalrats. <br><br>Im Lichte der heutigen Erkenntnisse „verhärtet sich der Eindruck, dass im Frühjahr 2020 höchste Regierungskreise aktiv daran beteiligt waren, die Aufklärung von Korruptionsvorwürfen zu erschweren“, so Kreutner, der auch daran erinnerte, dass später „im Zuge einer Novelle der Strafprozessordnung sogar versucht wurde, ein ,Razzienverbot‘ im öffentlichen Dienst zu beschließen“. Wäre das alles so gekommen, wäre es laut Kreutner „mehr als fraglich, ob die seither bekannt gewordenen Missstände jemals aufgedeckt worden wären. Nach den zuletzt aufgetauchten Sidelettern stellt sich die Frage, welche Absprachen es in diesem Zusammenhang gegeben hat und wer darin involviert war“, so Kreutner abschließend. (Schluss)<br></p>",
+    "inquiryHint": {
+     "content": "Stefan A. Sengl\nE: sengl@skills.at\nM: +43-664-3104409",
+     "contenthtml": "Stefan A. Sengl<br /> E: <a href=\"mailto:sengl@skills.at\">sengl@skills.at</a><br /> M: +43-664-3104409"
+    },
+    "docsrc": "OTS",
+    "subtitle": {
+     "content": "Nach wie vor fehlende Ausschreibung reiht sich ein in „bemerkenswerte Häufung ungewöhnlicher Vorgänge“, die Aufklärung von Korruptionsvorwürfen erschweren",
+     "contenthtml": "Nach wie vor fehlende Ausschreibung reiht sich ein in „bemerkenswerte Häufung ungewöhnlicher Vorgänge“, die Aufklärung von Korruptionsvorwürfen erschweren"
+    },
+    "disclaimer": {
+     "content": "OTS-ORIGINALTEXT PRESSEAUSSENDUNG UNTER AUSSCHLIESSLICHER\nINHALTLICHER VERANTWORTUNG DES AUSSENDERS - WWW.OTS.AT",
+     "contenthtml": "OTS-ORIGINALTEXT PRESSEAUSSENDUNG UNTER AUSSCHLIESSLICHER<br /> INHALTLICHER VERANTWORTUNG DES AUSSENDERS - <a href=\"https://WWW.OTS.AT\" target=\"_blank\">WWW.OTS.AT</a>"
+    },
+    "lead": {
+     "content": "Nach wie vor fehlende Ausschreibung reiht sich ein in „bemerkenswerte Häufung ungewöhnlicher Vorgänge“, die Aufklärung von Korruptionsvorwürfen erschweren",
+     "contenthtml": "Nach wie vor fehlende Ausschreibung reiht sich ein in „bemerkenswerte Häufung ungewöhnlicher Vorgänge“, die Aufklärung von Korruptionsvorwürfen erschweren"
+    },
+    "channel": [
+     {
+      "name": "Politik",
+      "slug": "politik"
+     }
+    ],
+    "geo": {
+     "fulladdressline": {
+      "content": "Perlhofgasse 2b/1/20,\n 2372 Gießhübl,\n Wien,\n Österreich",
+      "contenthtml": "Perlhofgasse 2b/1/20,<br /> 2372 Gießhübl,<br /> Wien,<br /> Österreich"
+     }
+    }
+   }
+  },
+  "h": {},
+  "s": 200,
+  "st": "OK",
+  "u": "https://core2023.ots.at/api/v1/pressrelease/OTS_20220201_OTS0034",
+  "rt": "json"
+ },
+ "__nghData__": [
+  {},
+  {
+   "n": {
+    "2": "hfn4"
+   }
+  },
+  {
+   "t": {
+    "0": "t4",
+    "4": "t5",
+    "6": "t6",
+    "7": "t7",
+    "8": "t8",
+    "10": "t9",
+    "12": "t12",
+    "13": "t13",
+    "14": "t14",
+    "16": "t15",
+    "17": "t16"
+   },
+   "c": {
+    "0": [],
+    "4": [
+     {
+      "i": "t5",
+      "r": 1
+     }
+    ],
+    "6": [],
+    "7": [
+     {
+      "i": "t7",
+      "r": 1
+     }
+    ],
+    "8": [],
+    "10": [
+     {
+      "i": "t9",
+      "r": 2,
+      "t": {
+       "0": "t10"
+      },
+      "c": {
+       "0": [
+        {
+         "i": "t4",
+         "r": 1,
+         "t": {
+          "0": "t11"
+         },
+         "c": {
+          "0": []
+         }
+        }
+       ]
+      }
+     }
+    ],
+    "12": [],
+    "13": [],
+    "14": [
+     {
+      "i": "t14",
+      "r": 1
+     }
+    ],
+    "16": [],
+    "17": [
+     {
+      "i": "t16",
+      "r": 1,
+      "t": {
+       "1": "t17"
+      },
+      "c": {
+       "1": []
+      },
+      "n": {
+       "3": "0fn"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": {
+    "1": "0f",
+    "7": "6fn",
+    "15": "14fnfn2fnf",
+    "16": "15f",
+    "17": "14fnfn2fn4fn3",
+    "22": "21f",
+    "27": "26f",
+    "32": "31f",
+    "37": "36f",
+    "42": "41f"
+   },
+   "t": {
+    "4": "t1",
+    "7": "t2",
+    "8": "t3"
+   },
+   "c": {
+    "4": [],
+    "7": [
+     {
+      "i": "t2",
+      "r": 1,
+      "n": {
+       "1": "0f"
+      }
+     }
+    ],
+    "8": []
+   }
+  },
+  {
+   "n": {
+    "2": "hfn",
+    "5": "hfn2"
+   }
+  },
+  {
+   "t": {
+    "60": "t19"
+   },
+   "c": {
+    "60": [
+     {
+      "i": "t19",
+      "r": 2,
+      "x": 8
+     }
+    ]
+   },
+   "n": {
+    "73": "72fnf"
+   }
+  },
+  {
+   "t": {
+    "0": "t0",
+    "2": "t18"
+   },
+   "c": {
+    "0": [
+     {
+      "i": "t0",
+      "r": 1
+     }
+    ],
+    "1": [
+     {
+      "i": "c3445284292",
+      "r": 1
+     }
+    ],
+    "2": [
+     {
+      "i": "t18",
+      "r": 1
+     }
+    ]
+   }
+  }
+ ]
+}
