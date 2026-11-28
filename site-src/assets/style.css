@@ -83,10 +83,10 @@ p { margin: 0 0 1em; }
 .brand-text { font: 700 1.05rem/1.05 var(--head); letter-spacing: -.01em; }
 .brand-text span { display: block; font-weight: 500; font-size: .78rem; color: var(--muted); letter-spacing: .02em; margin-top: 3px; }
 .nav { display: flex; gap: 1.5rem; align-items: center; }
-.nav a { font: 500 .98rem/1 var(--head); text-decoration: none; padding: 8px 0; border-bottom: 2px solid transparent; }
+.nav a { font: 500 .98rem/1 var(--head); text-decoration: none; padding: 8px 0; border-bottom: 2px solid transparent; white-space: nowrap; }
 .nav a[aria-current="page"] { border-bottom-color: var(--blue); }
 .nav-toggle { display: none; background: none; border: 1px solid var(--line); padding: 8px 10px; font: 600 .9rem var(--head); color: var(--ink); cursor: pointer; }
-@media (max-width: 960px) {
+@media (max-width: 1020px) {
   .nav-toggle { display: inline-flex; gap: .4rem; align-items: center; }
   .nav { display: none; position: absolute; left: 0; right: 0; top: 100%; background: var(--bg); flex-direction: column; align-items: stretch; gap: 0; padding: 8px 16px 16px; box-shadow: 0 8px 16px rgba(0,0,0,.08); }
   .nav.open { display: flex; }

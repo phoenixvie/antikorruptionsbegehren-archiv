@@ -72,7 +72,7 @@ def pct(x):
     return (f"{x:.1f}" if x != int(x) else f"{int(x)}").replace(".", ",") + " %"
 
 NAV = [("forderungen.html", "Forderungen"), ("parteien.html", "Parteien"), ("chronik.html", "Chronik"),
-       ("menschen.html", "Menschen"), ("ergebnis.html", "Ergebnis & Bilanz"), ("material.html", "Dokumente & Videos"), ("ueber.html", "Über")]
+       ("menschen.html", "Menschen"), ("ergebnis.html", "Bilanz"), ("material.html", "Dokumente"), ("ueber.html", "Über")]
 
 def page(path, title, body, desc, current=None):
     depth = path.count("/")
