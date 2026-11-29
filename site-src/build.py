@@ -22,11 +22,20 @@ WEB = _load("website_beitraege", [])
 TERMINE = _load("termine", [])
 UNTERST = _load("unterstuetzer", [])
 NEOS = _load("neos_antwort", None)
+MATRIX = _load("parteien_matrix", None)
+MX = {r["id"]: r for r in MATRIX["forderungen"]} if MATRIX else {}
+POS_CLS = {"Ja": "ja", "o/mV": "omv", "Nein": "nein"}
+POS_SYM = {"Ja": "✓", "o/mV": "~", "Nein": "✕"}
+POS_TXT = {"Ja": "Zustimmung", "o/mV": "offen oder mit Vorbehalt", "Nein": "Ablehnung"}
+def pos_chip(partei, wert, label=False):
+    lab = f'<b>{e(partei)}</b>' if label else ""
+    return f'<span class="pchip">{lab}<span class="pos {POS_CLS[wert]}" title="{e(partei)}: {POS_TXT[wert]}" aria-label="{e(partei)}: {POS_TXT[wert]}">{POS_SYM[wert]}</span></span>'
 
 DOKUMENTE = [
     ("text-volksbegehren.pdf", "Text des Volksbegehrens", "Juni 2021", "Begründung, fünf Themen und Forderungen in der ursprünglichen Fassung (6 Seiten)."),
     ("72-forderungen.pdf", "Die 72 Forderungen / Vorschläge", "Oktober 2021", "Alle Detailvorschläge, Ergänzungen und Erläuterungen als Druckversion (14 Seiten)."),
-    ("parteien-check-antwort-neos.pdf", "Parteien-Check: Antwort der NEOS", "1. Juli 2021", "Die einzige im Archiv erhaltene Partei-Antwort auf die Anfrage zu den 72 Forderungen."),
+    ("parteien-check-2021.xlsx", "Parteien-Check: Detailtabelle", "Stand 28. Juli 2021", "Position von ÖVP, SPÖ, FPÖ, Grünen und NEOS zu allen 72 Forderungen, mit Auswertung nach Thema und Mehrheiten."),
+    ("parteien-check-antwort-neos.pdf", "Parteien-Check: Antwort der NEOS", "1. Juli 2021", "Begleitschreiben der NEOS mit Begründungen zu sechs Forderungen; das einzige erhaltene Partei-Schreiben."),
     ("oeffentlicher-appell-2021-12.pdf", "Öffentlicher Appell der Allianz gegen Machtmissbrauch", "Dezember 2021", "Gemeinsame Erklärung von 13 Organisationen zum Welt-Antikorruptionstag."),
     ("urgenz-appell-2022-04.pdf", "Öffentlicher Appell – Urgenz!", "4. April 2022", "Brief an Regierung und Parteien: „Das erste Quartal ist vorbei – Ergebnisse fehlen.“"),
     ("popularbeschwerde-orf-2022-06.pdf", "Popularbeschwerde zur Unabhängigkeit des ORF", "Juni 2022", "Unterstützungserklärung zur Beschwerde von Presseclub Concordia und Walter Strobl bei der KommAustria."),
@@ -266,8 +275,13 @@ def build_forderungen():
         f'<a class="chip" href="#thema-{t["nr"]}">{t["nr"]}. {e(KURZ[t["nr"]])} <span class="n">{len(t["forderungen"])}</span></a>' for t in THEMEN)
     blocks = ""
     for t in THEMEN:
-        neos_ids = {v["id"] for v in NEOS["vorbehalte"]} if NEOS else set()
-        note = lambda f: f'<a class="tag" style="margin:8px 0 0" href="parteien.html#neos">NEOS-Vorbehalt</a>' if f["id"] in neos_ids else ""
+        def note(f):
+            m = MX.get(f["id"])
+            if not m: return ""
+            chips = "".join(pos_chip(p, m["positionen"][p], True) for p in MATRIX["parteien"])
+            mehr = '<span class="tag mehr">Mehrheit 2021</span>' if m["mehrheit"] else ""
+            neos = f' <a class="small" href="parteien.html#neos-{f["id"].replace(".", "-")}">NEOS-Begründung</a>' if m.get("neos_begruendung") else ""
+            return f'<a class="partyline" href="parteien.html#m-{f["id"].replace(".", "-")}" aria-label="Positionen der Parteien 2021 zu Forderung {f["id"]}">{chips}{mehr}</a>{neos}'
         items = "".join(f'''<li class="demand" id="f-{t["nr"]}-{f["nr"]}"><span class="nr"><a href="#f-{t["nr"]}-{f["nr"]}" aria-label="Link zu Forderung {f["id"]}">{f["id"]}</a></span><div><p>{e(f["text"])}</p>{note(f)}</div></li>''' for f in t["forderungen"])
         intro = "".join(f"<p>{e(p)}</p>" for p in t["einleitung"])
         blocks += f'''<section class="theme-block" id="thema-{t["nr"]}" data-theme-block>
@@ -317,6 +331,8 @@ def build_parteien():
  </figure>
 </div></section>
 
+{matrix_block()}
+
 <section class="band band-alt"><div class="wrap">
  <h2>Die Zahlen im Überblick</h2>
  <div class="table-wrap"><table><thead><tr><th>Partei</th><th>Punkte</th><th>Übereinstimmung</th><th style="text-align:left">Anmerkung des Volksbegehrens</th></tr></thead><tbody>{rows}</tbody></table></div>
@@ -344,9 +360,55 @@ def build_parteien():
 </div></section>'''
     page("parteien.html", "Parteien-Check", body, "Wie die Parlamentsparteien 2021 zu den 72 Forderungen des Antikorruptionsvolksbegehrens standen – plus Gallup-Umfrage.", "parteien.html")
 
+def matrix_block():
+    if not MATRIX: return ""
+    P_ = MATRIX["parteien"]
+    S = MATRIX["zusammenfassung"]
+    # Themen-Heatmap
+    hrows = ""
+    for t_ in THEMEN:
+        cells = ""
+        for p in P_:
+            z = S[p]["themen"][str(t_["nr"])]
+            n = len(t_["forderungen"]); val = (z["ja"] + 0.5 * z["omv"]) / n
+            cells += f'<td class="heat" style="--v:{val:.3f}"><b>{round(val*100)} %</b><small>{z["ja"]}✓ {z["omv"]}~ {z["nein"]}✕</small></td>'
+        hrows += f'<tr><th scope="row"><a href="#mt-{t_["nr"]}">{t_["nr"]}. {e(KURZ[t_["nr"]])}</a></th>{cells}</tr>'
+    tot = "".join(f'<td class="heat" style="--v:{S[p]["punkte"]/72:.3f}"><b>{pct(round(S[p]["punkte"]/72*100,1))}</b><small>{S[p]["ja"]}✓ {S[p]["omv"]}~ {S[p]["nein"]}✕</small></td>' for p in P_)
+    heat = f'''<div class="table-wrap"><table class="heat-table"><thead><tr><th>Thema</th>{"".join(f"<th>{e(p)}</th>" for p in P_)}</tr></thead><tbody>{hrows}</tbody><tfoot><tr><td>Gesamt</td>{tot}</tr></tfoot></table></div>'''
+    # Detailmatrix
+    blocks = ""
+    for t_ in THEMEN:
+        trs = ""
+        for f in t_["forderungen"]:
+            m = MX[f["id"]]
+            nein = any(v == "Nein" for v in m["positionen"].values())
+            short = f["text"] if len(f["text"]) <= 150 else f["text"][:150].rsplit(" ", 1)[0] + " …"
+            cells = "".join(f'<td>{pos_chip(p, m["positionen"][p])}</td>' for p in P_)
+            trs += f'''<tr id="m-{f["id"].replace(".", "-")}" data-mehr="{int(m["mehrheit"])}" data-nein="{int(nein)}"><th scope="row"><a href="forderungen.html#f-{f["id"].replace(".", "-")}">{f["id"]}</a></th><td class="mt-text">{e(short)}</td>{cells}<td>{'<span class="tag mehr">Mehrheit</span>' if m["mehrheit"] else ""}</td></tr>'''
+        blocks += f'''<h3 id="mt-{t_["nr"]}" class="mt-head" data-mt-head>{t_["nr"]}. {e(t_["titel"])}</h3>
+<div class="table-wrap"><table class="matrix"><thead><tr><th>Nr.</th><th class="mt-text">Forderung</th>{"".join(f"<th>{e(p)}</th>" for p in P_)}<th>Parl.<br>Mehrheit</th></tr></thead><tbody>{trs}</tbody></table></div>'''
+    nn = sum(1 for r in MATRIX["forderungen"] if any(v == "Nein" for v in r["positionen"].values()))
+    return f'''<section class="band band-soft" id="matrix"><div class="wrap">
+ <span class="eyebrow">Wiedergefunden · Stand 28. Juli 2021</span>
+ <h2>Jede Partei, jede Forderung</h2>
+ <p class="lead">Die Detailauswertung des Volksbegehrens: wie ÖVP, SPÖ, FPÖ, Grüne und NEOS zu jeder einzelnen der 72 Forderungen standen.</p>
+ <div class="legend" style="margin:6px 0 22px"><span>{pos_chip("", "Ja")} Zustimmung</span><span>{pos_chip("", "o/mV")} offen oder mit Vorbehalt</span><span>{pos_chip("", "Nein")} Ablehnung</span><span><span class="tag mehr" style="margin:0">Mehrheit</span> die Ja-Parteien hatten zusammen eine Mehrheit im Nationalrat</span></div>
+ <h3>Übereinstimmung nach Thema</h3>
+ {heat}
+ <p class="btns" style="margin:22px 0 34px"><a class="btn btn-primary" href="assets/dokumente/parteien-check-2021.xlsx">{icon("arrow-down")}Als Excel herunterladen</a></p>
+ <div class="chips" role="toolbar" aria-label="Filter" style="margin-bottom:8px">
+  <button class="chip" type="button" data-mfilter="all" aria-pressed="true">Alle <span class="n">72</span></button>
+  <button class="chip" type="button" data-mfilter="mehr" aria-pressed="false">Mit Mehrheit <span class="n">{MATRIX["mehrheit_anzahl"]}</span></button>
+  <button class="chip" type="button" data-mfilter="nein" aria-pressed="false">Mit Ablehnung <span class="n">{nn}</span></button>
+ </div>
+ <p class="mt-hint small muted">Tipp: Die Nummer führt zum vollständigen Text der Forderung.</p>
+ {blocks}
+ <div class="source-box"><p><strong>Quelle:</strong> {e(MATRIX["quelle"])} Kontrolle: Die übertragenen Positionen ergeben für alle fünf Parteien exakt die veröffentlichten Punktzahlen und genau die 31 als „Parl. Mehrheit“ markierten Forderungen.</p></div>
+</div></section>'''
+
 def neos_block():
     pa = A["parteien"]
-    lost = f'''<div class="callout" id="detail"><h3>Die Antworten der anderen Parteien sind verloren</h3><p>Auf der alten Website standen die Stellungnahmen aller fünf Parteien als PDF, dazu eine Datei mit den Detailergebnissen. Das Internet Archive hat davon nur die Antwort der NEOS gesichert. Die Antworten von ÖVP, SPÖ, FPÖ und Grünen und die Detailtabelle wurden nie archiviert und sind nach heutigem Stand nicht wiederherstellbar. Wer sie noch hat, möge sich bitte melden. Ursprüngliche Seite: <a href="{e("https://web.archive.org/web/2023/" + pa["detail_url_alt"])}" rel="noopener">Parteienvergleich in der Wayback Machine</a>.</p></div>'''
+    lost = f'''<div class="callout" id="detail"><h3>Die Begleitschreiben von ÖVP, SPÖ, FPÖ und Grünen fehlen noch</h3><p>Auf der alten Website standen die schriftlichen Stellungnahmen aller fünf Parteien als PDF. Das Internet Archive hat nur die der NEOS gesichert. Die Positionen aller Parteien zu jeder Forderung sind über die wiedergefundene Detailtabelle oben vollständig erhalten; es fehlen nur die Begründungstexte. Wer sie noch hat, möge sich bitte melden. Ursprüngliche Seite: <a href="{e("https://web.archive.org/web/2023/" + pa["detail_url_alt"])}" rel="noopener">Parteienvergleich in der Wayback Machine</a>.</p></div>'''
     if not NEOS:
         return lost
     intro = "".join(f"<p>{e(p)}</p>" for p in NEOS["einleitung"])
@@ -354,11 +416,11 @@ def neos_block():
     by_id = {f["id"]: f for t in THEMEN for f in t["forderungen"]}
     for v in NEOS["vorbehalte"]:
         f = by_id.get(v["id"])
-        vb += f'''<li class="demand" style="grid-template-columns:58px 1fr"><span class="nr"><a href="forderungen.html#f-{v["id"].replace(".", "-")}">{v["id"]}</a></span><div><p class="small muted" style="margin-bottom:.5em"><strong>Forderung:</strong> {e(f["text"]) if f else ""}</p><p><strong>NEOS:</strong> {e(v["stellungnahme"])}</p></div></li>'''
+        vb += f'''<li class="demand" id="neos-{v["id"].replace(".", "-")}" style="grid-template-columns:58px 1fr"><span class="nr"><a href="forderungen.html#f-{v["id"].replace(".", "-")}">{v["id"]}</a></span><div><p class="small muted" style="margin-bottom:.5em"><strong>Forderung:</strong> {e(f["text"]) if f else ""}</p><p><strong>NEOS:</strong> {e(v["stellungnahme"])}</p></div></li>'''
     return f'''<div id="neos" style="margin-top:40px">
  <span class="eyebrow">Einzige erhaltene Partei-Antwort</span>
  <h2>Die Antwort der NEOS</h2>
- <p class="muted">Eingelangt am {e(NEOS["eingelangt"])}. Die NEOS stimmten fast allen Forderungen zu und begründeten nur ihre Vorbehalte.</p>
+ <p class="muted">Eingelangt am {e(NEOS["eingelangt"])}. Die NEOS stimmten 66 Forderungen zu und begründeten ihre Haltung zu den übrigen sechs (in der Tabelle: viermal „offen“, zweimal „Nein“).</p>
  <div class="two-col">
   <div class="prose">{intro}<p><a class="btn btn-sm" href="assets/dokumente/{NEOS["pdf"]}">{icon("doc")}Antwort als PDF</a></p></div>
   <div><h3 style="font-size:1.05rem">Vorbehalte zu {len(NEOS["vorbehalte"])} Forderungen</h3><ol class="demands" style="margin:0">{vb}</ol></div>
@@ -467,7 +529,7 @@ def build_material():
  <span class="meta">{icon("doc")}{e(d)}</span>
  <h3><a href="assets/dokumente/{f}">{e(t)}</a></h3>
  <p class="muted small" style="margin:0">{e(desc)}</p>
- <div class="card-foot"><span class="meta">PDF · {(SRC / "assets/dokumente" / f).stat().st_size // 1024} KB</span>{icon("arrow-down")}</div>
+ <div class="card-foot"><span class="meta">{"Excel" if f.endswith(".xlsx") else "PDF"} · {(SRC / "assets/dokumente" / f).stat().st_size // 1024} KB</span>{icon("arrow-down")}</div>
 </div></article>''' for f, t, d, desc in DOKUMENTE)
     vids = "".join(f'''<article class="video"><div class="video-frame" data-yt="{v["id"]}"><button type="button" aria-label="Video abspielen: {e(v["titel"])}"><span><span class="play">{icon("play")}</span><small>Beim Abspielen wird eine Verbindung zu YouTube hergestellt.</small></span></button></div><div class="card-body"><h3>{e(v["titel"])}</h3><a class="meta" href="https://www.youtube.com/watch?v={v["id"]}" rel="noopener">{icon("external")}Auf YouTube ansehen</a></div></article>''' for v in A["videos"])
     k = A["kanaele"]
@@ -599,7 +661,7 @@ def build_ueber():
   <p>Wer an Inhalten Rechte hat und eine Änderung oder Entfernung wünscht, möge sich bitte über das <a href="{REPO_URL}" rel="noopener">GitHub-Projekt</a> melden. Das wird umgehend umgesetzt.</p>
   <h2 id="fehlt">Was noch fehlt</h2>
   <ul>
-   <li>Die <strong>Antworten von ÖVP, SPÖ, FPÖ und Grünen</strong> zum Parteien-Check und die <strong>Detailtabelle</strong> dazu. Sie wurden nie vom Internet Archive gesichert; erhalten ist nur die Antwort der NEOS.</li>
+   <li>Die <strong>schriftlichen Begleitschreiben von ÖVP, SPÖ, FPÖ und Grünen</strong> zum Parteien-Check. Ihre Positionen zu allen 72 Forderungen sind über die wiedergefundene Detailtabelle erhalten; nur die Begründungstexte fehlen.</li>
    <li>Die <strong>Fotos</strong> der Website (Porträts, Veranstaltungen) wurden bewusst nicht übernommen, weil die Bildrechte bei den Fotograf:innen liegen.</li>
    <li><strong>Interviews und Medienberichte</strong> über das Volksbegehren</li>
   </ul>
@@ -613,7 +675,7 @@ def build_ueber():
    <li>{icon("doc")}<span><strong>Ausschussbericht &amp; Bilanz:</strong> <a href="https://www.parlament.gv.at/gegenstand/XXVII/I/1910" rel="noopener">1910 d.B., Parlament Österreich</a></span></li>
    <li>{icon("megaphone")}<span><strong>{len(P)} Presseaussendungen:</strong> <a href="https://www.ots.at/pressemappe/34871/antikorruptionsbegehren" rel="noopener">Pressemappe „Antikorruptionsbegehren“ bei APA-OTS</a></span></li>
    <li>{icon("archive")}<span><strong>Website antikorruptionsbegehren.at:</strong> {len(WEB)} Beiträge, {len(TERMINE)} Termine, {len(UNTERST)} Unterstützer:innen-Zitate und {len(DOKUMENTE)} PDFs, gesichert aus dem <a href="https://web.archive.org/web/2023/https://antikorruptionsbegehren.at/" rel="noopener">Internet Archive</a> (Stände 2021–2023); Startseite April 2022 zusätzlich über <a href="https://arquivo.pt/wayback/20220430232817/https://antikorruptionsbegehren.at/" rel="noopener">Arquivo.pt</a></span></li>
-   <li>{icon("pie")}<span><strong>Parteien-Infografik:</strong> Bildmaterial zur OTS-Aussendung vom 27. Juli 2021</span></li>
+   <li>{icon("pie")}<span><strong>Parteien-Check:</strong> Infografik zur OTS-Aussendung vom 27. Juli 2021; Detailtabelle (Stand 28. Juli 2021) von einem erhaltenen Ausdruck übertragen und gegen die veröffentlichten Punktzahlen geprüft</span></li>
    <li>{icon("video")}<span><strong>Videos:</strong> <a href="{A["kanaele"]["youtube"]}" rel="noopener">YouTube-Kanal des Volksbegehrens</a></span></li>
   </ul>
   <div class="callout blue" style="margin-top:28px"><h3>Datenschutz</h3><p>Diese Website setzt keine Cookies, verwendet kein Tracking und lädt Schriften von hier. YouTube-Videos werden erst geladen, wenn du sie anklickst. Gehostet wird sie bei GitHub Pages; GitHub verarbeitet dabei technisch notwendige Verbindungsdaten.</p></div>

@@ -11,7 +11,7 @@ alle Presseaussendungen, das Ergebnis, die parlamentarische Behandlung und die B
 |---|---|
 | `quellen/` | Rohmaterial: Parlaments-PDFs (1626 d.B., 1910 d.B.), 42 APA-OTS-Aussendungen, archivierte Startseite, Infografik, `wayback/` (219 HTML-Seiten und alle PDFs der alten Website aus dem Internet Archive, ohne Fotos) |
 | `tools/` | Parser, die aus den Quellen strukturierte Daten erzeugen |
-| `data/` | Strukturierte Daten (JSON): `forderungen.json`, `presse.json`, `archiv.json`, `website_beitraege.json`, `termine.json`, `unterstuetzer.json`, `neos_antwort.json` |
+| `data/` | Strukturierte Daten (JSON): `forderungen.json`, `presse.json`, `archiv.json`, `website_beitraege.json`, `termine.json`, `unterstuetzer.json`, `neos_antwort.json`, `parteien_matrix.json` (+ Übertragung `parteien_matrix_quelle.py`) |
 | `site-src/` | Generator (`build.py`), Icons, CSS, JS, Schriften |
 | `docs/` | Fertige statische Website (wird von GitHub Pages ausgeliefert) |
 
@@ -21,6 +21,7 @@ alle Presseaussendungen, das Ergebnis, die parlamentarische Behandlung und die B
 python3 tools/parse_volksbegehren.py   # nur nötig, wenn sich die Quellen ändern
 python3 tools/parse_presse.py
 python3 tools/parse_wayback.py quellen/wayback
+python3 tools/build_parteien_matrix.py # Parteien-Matrix (JSON) und Excel
 python3 site-src/build.py              # schreibt docs/
 ```
 
@@ -43,8 +44,16 @@ Presseaussendungen, Zitate, Infografik und Videos stammen vom Volksbegehren; die
 Urheberinnen und Urhebern. Wiedergabe nicht kommerziell zu Dokumentationszwecken. Wünsche nach Änderung
 oder Entfernung bitte als Issue melden.
 
+## Parteien-Check: Detailtabelle
+
+Die Detailtabelle des Parteien-Checks (Stand 28. Juli 2021) wurde nie vom Internet Archive gesichert. Sie ist von einem
+erhaltenen Ausdruck übertragen (Fotos in `quellen/parteien-tabelle/`, Übertragung in `data/parteien_matrix_quelle.py`).
+Kontrolle: Die Werte ergeben für alle fünf Parteien exakt die 2021 veröffentlichten Punktzahlen (ÖVP 37, SPÖ 70,
+FPÖ 51,5, Grüne 64,5, NEOS 68), genau die 31 als „Parl. Mehrheit“ markierten Forderungen (nachgerechnet aus der
+Sitzverteilung) und decken sich mit dem NEOS-Brief (Begründungen genau zu den 6 Forderungen ohne „Ja“).
+
 ## Noch offen
 
-- Antworten von ÖVP, SPÖ, FPÖ und Grünen zum Parteien-Check sowie die Detailtabelle: nie vom Internet Archive gesichert
-  (nur die NEOS-Antwort ist erhalten). Wer sie noch hat, bitte als Issue melden.
+- Begleitschreiben von ÖVP, SPÖ, FPÖ und Grünen zum Parteien-Check (die Positionen selbst sind über die Detailtabelle erhalten).
+  Wer sie noch hat, bitte als Issue melden.
 - Interviews und Medienberichte

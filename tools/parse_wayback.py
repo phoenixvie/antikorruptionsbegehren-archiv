@@ -202,7 +202,7 @@ def neos(forderungen):
     intro = [re.sub(r"\s*\n\s*", " ", p).strip() for p in re.split(r"\n\s*\n", head.split(")", 1)[1]) if p.strip()]
     by_nr = {f["gesamt_nr"]: f for t in forderungen["themen"] for f in t["forderungen"]}
     items = []
-    for m in re.finditer(r"Forderung (\d+):\s*„(.*?)\"\s*\n(.*?)(?=\nForderung \d+:|\Z)", anhang, re.S):
+    for m in re.finditer(r"Forderung (\d+):\s*„(.*?)[\"“]\s*\n(.*?)(?=\nForderung \d+:|\Z)", anhang, re.S):
         nr = int(m.group(1))
         f = by_nr.get(nr)
         stellung = re.sub(r"\s*\n\s*", " ", m.group(3)).strip()

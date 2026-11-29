@@ -88,3 +88,24 @@
     });
   }
 })();
+
+// Parteien-Matrix: Filter
+(function () {
+  var btns = Array.prototype.slice.call(document.querySelectorAll("[data-mfilter]"));
+  if (!btns.length) return;
+  btns.forEach(function (b) {
+    b.addEventListener("click", function () {
+      var k = b.getAttribute("data-mfilter");
+      btns.forEach(function (o) { o.setAttribute("aria-pressed", o === b ? "true" : "false"); });
+      document.querySelectorAll("table.matrix").forEach(function (tbl) {
+        var any = false;
+        tbl.querySelectorAll("tbody tr").forEach(function (tr) {
+          var show = k === "all" || (k === "mehr" && tr.dataset.mehr === "1") || (k === "nein" && tr.dataset.nein === "1");
+          tr.hidden = !show; if (show) any = true;
+        });
+        var wrap = tbl.closest(".table-wrap"); wrap.hidden = !any;
+        var h = wrap.previousElementSibling; if (h && h.hasAttribute("data-mt-head")) h.hidden = !any;
+      });
+    });
+  });
+})();

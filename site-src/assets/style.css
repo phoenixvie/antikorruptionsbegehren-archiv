@@ -351,3 +351,42 @@ h1, h2, h3 { overflow-wrap: break-word; hyphens: auto; -webkit-hyphens: auto; }
 .quote-grid { columns: 3 300px; column-gap: 26px; }
 .quote-grid .person { break-inside: avoid; margin-bottom: 26px; }
 .quote-grid .person .who { margin-top: 6px; }
+
+/* ---------- Parteien-Matrix ---------- */
+.pchip { display: inline-flex; align-items: center; gap: 4px; }
+.pchip b { font: 600 .78rem var(--head); color: var(--ink-2); }
+.pos { display: inline-grid; place-items: center; width: 26px; height: 26px; border: 1px solid rgba(0,0,0,.45); font: 700 .85rem/1 var(--head); color: #111; flex: none; }
+.pos.ja { background: var(--yes); }
+.pos.omv { background: var(--open); }
+.pos.nein { background: var(--no); color: #fff; }
+.partyline { display: flex; flex-wrap: wrap; gap: 6px 12px; margin-top: 10px; text-decoration: none; width: fit-content; }
+.partyline .pos { width: 20px; height: 20px; font-size: .72rem; }
+.partyline:hover b { color: var(--ink); text-decoration: underline; }
+.tag.mehr { border-color: var(--yes); color: var(--ink); background: var(--bg); margin: 0; }
+table.matrix { font-variant-numeric: tabular-nums; }
+table.matrix th, table.matrix td { text-align: center; white-space: nowrap; vertical-align: middle; padding: 8px 10px; }
+table.matrix .mt-text { text-align: left; white-space: normal; min-width: 260px; max-width: 520px; font-size: .9rem; color: var(--ink-2); }
+table.matrix th[scope="row"] a { text-decoration: none; color: var(--blue-ink); font: 700 .95rem var(--head); }
+table.matrix tbody tr:target { outline: 3px solid var(--blue); outline-offset: -3px; }
+table.matrix tr[hidden] { display: none; }
+.mt-head { margin: 34px 0 10px; font-size: 1.1rem; }
+.mt-head[hidden] { display: none; }
+.heat-table th, .heat-table td { text-align: center; vertical-align: middle; }
+.heat-table th[scope="row"], .heat-table td:first-child { text-align: left; white-space: normal; min-width: 200px; }
+.heat-table th[scope="row"] a { text-decoration: none; font-weight: 600; }
+.heat { background: color-mix(in srgb, var(--yes) clamp(0%, calc((var(--v) - 0.5) * 200%), 100%), var(--open)); color: #111; min-width: 84px; }
+.heat b { display: block; font: 700 1rem var(--head); }
+.heat small { display: block; font-size: .72rem; opacity: .8; letter-spacing: .02em; }
+.mt-hint { display: none; }
+@media (max-width: 640px) {
+  table.matrix .mt-text { display: none; }
+  table.matrix th, table.matrix td { padding: 7px 5px; }
+  table.matrix .pos { width: 24px; height: 24px; }
+  table.matrix .tag.mehr { font-size: .62rem; padding: 3px 4px; letter-spacing: .02em; }
+  .mt-hint { display: block; }
+  .heat-table th[scope="row"], .heat-table td:first-child { min-width: 90px; font-size: .78rem; padding: 8px 6px; }
+  .heat-table thead th { padding: 8px 4px; font-size: .74rem; }
+  .heat { min-width: 40px; padding: 8px 1px; }
+  .heat b { font-size: .8rem; }
+  .heat small { display: none; }
+}
