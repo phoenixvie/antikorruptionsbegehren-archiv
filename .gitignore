@@ -1,0 +1,7 @@
+video/out/
+video/audio/proc/
+video/audio/*.wav
+video/audio/stimme.mp3
+video/audio/musik.log
+video/video-*.html
+__pycache__/

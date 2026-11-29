@@ -209,6 +209,32 @@ FAQ = [
  ("Ist diese Website offiziell?",
   "Nein. Das Antikorruptionsbegehren-Archiv ist eine inoffizielle, private Sammlung. Die ursprüngliche Website antikorruptionsbegehren.at wurde Ende April 2023 geschlossen. Alle Texte stammen aus öffentlichen Quellen wie dem Parlament, APA-OTS und dem Internet Archive und sind mit ihrer Quelle verlinkt."),
 ]
+VIDEO_OK = (SRC / "assets/video/erklaervideo-querformat.mp4").exists()
+def _transkript():
+    p = ROOT / "video/transkript.txt"
+    return [l for l in p.read_text(encoding="utf-8").splitlines() if l.strip()] if p.exists() else []
+def video_ld():
+    return {"@type": "VideoObject", "name": "Das Antikorruptionsvolksbegehren in 76 Sekunden erklärt",
+            "description": "Erklärvideo zum österreichischen Rechtsstaat & Anti-Korruptionsvolksbegehren: 72 Forderungen, 307.629 Unterschriften, Positionen der Parteien und die Umsetzungsbilanz bis 2026.",
+            "thumbnailUrl": SITE_URL + "assets/video/erklaervideo-poster.jpg", "uploadDate": "2026-11-29", "duration": "PT1M16S",
+            "contentUrl": SITE_URL + "assets/video/erklaervideo-querformat.mp4", "inLanguage": "de-AT", "transcript": " ".join(_transkript())}
+def video_html():
+    if not VIDEO_OK: return ""
+    tr = "".join(f"<p>{e(l)}</p>" for l in _transkript())
+    return f'''<section class="band band-soft" id="video" style="padding:56px 0"><div class="wrap video-row">
+ <div class="video-box"><video controls preload="none" playsinline poster="assets/video/erklaervideo-poster.jpg" width="1920" height="1080" aria-label="Erklärvideo: Das Antikorruptionsvolksbegehren in 76 Sekunden">
+  <source src="assets/video/erklaervideo-querformat.mp4" type="video/mp4">
+  <a href="assets/video/erklaervideo-querformat.mp4">Video ansehen (MP4)</a></video></div>
+ <div>
+  <span class="eyebrow">Erklärvideo · 76 Sekunden</span>
+  <h2>Das Volksbegehren kurz erklärt</h2>
+  <p>Wer dahinterstand, was gefordert wurde, wie die Parteien dazu standen und was bis 2026 umgesetzt ist. Mit Untertiteln, auch ohne Ton verständlich.</p>
+  <p class="small"><a href="assets/video/erklaervideo-hochformat.mp4">Hochformat (9:16) für Social Media</a></p>
+  <details class="faq" style="border-bottom:1px solid var(--line)"><summary>Text des Videos</summary>{tr}</details>
+  <p class="muted small" style="margin-top:12px">Video dieses Archivs, nicht vom Volksbegehren. Sprecherstimme und Musik sind KI-generiert.</p>
+ </div>
+</div></section>'''
+
 def faq_ld():
     return {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in FAQ]}
 def faq_html():
@@ -276,7 +302,9 @@ def build_index():
  </div>
 </section>
 
-<section class="band" id="themen" style="padding-top:40px">
+{video_html()}
+
+<section class="band" id="themen">
  <div class="wrap">
   <div class="section-head"><div><h2>Fünf Themen, 72 Forderungen:</h2><p>Das Volksbegehren hat seine Forderungen in fünf Themen gegliedert.</p></div><a class="arrow-link" href="forderungen.html">Alle Forderungen {icon("arrow-right")}</a></div>
   <div class="cards">{cards}</div>
@@ -335,7 +363,7 @@ def build_index():
             "description": "Inoffizielles Archiv des österreichischen Rechtsstaat & Anti-Korruptionsvolksbegehrens (2021–2023).",
             "about": VB_THING}
     page("index.html", "", body, "Archiv des Rechtsstaat & Anti-Korruptionsvolksbegehrens (Österreich, 2021–2023): alle 72 Forderungen, wie ÖVP, SPÖ, FPÖ, Grüne und NEOS dazu standen, 307.629 Unterschriften und die Bilanz bis 2026.",
-         jsonld=[site, faq_ld()], priority="1.0")
+         jsonld=[site, faq_ld()] + ([video_ld()] if VIDEO_OK else []), priority="1.0")
 
 # ---------------------------------------------------------------- Forderungen
 def build_forderungen():

@@ -57,3 +57,9 @@ Sitzverteilung) und decken sich mit dem NEOS-Brief (Begründungen genau zu den 6
 - Begleitschreiben von ÖVP, SPÖ, FPÖ und Grünen zum Parteien-Check (die Positionen selbst sind über die Detailtabelle erhalten).
   Wer sie noch hat, bitte als Issue melden.
 - Interviews und Medienberichte
+
+## Erklärvideo
+
+`video/` enthält alles, um das Erklärvideo neu zu erzeugen: `szenen.json` (Sprechertext und Zeitachse),
+`build_video.py hoch|quer` (Animation als HTML), `render.cjs` (Einzelbilder mit Playwright), `audio/` (Sprecherstimme je Szene
+und Musik, beides mit ElevenLabs erzeugt). Zusammengesetzt wird mit ffmpeg. Die fertigen Dateien liegen in `site-src/assets/video/`.
