@@ -1,105 +1,444 @@
 {
-  "_hinweis": "Von Hand aus den Quellen in quellen/ zusammengestellt. Jede Angabe nennt ihre Quelle.",
-  "proponenten": {
-    "quelle": "Startseite antikorruptionsbegehren.at, archiviert am 30.4.2022 (arquivo.pt); Funktionen laut OTS-Aussendung vom 15.6.2021",
-    "personen": [
-      {"name": "Werner Doralt", "titel": "Em. o. Univ.-Prof. Dr.", "funktion": "emeritierter Universitätsprofessor an der Universität Wien", "zitat": "… weil nicht das Parteibuch entscheiden darf, sondern alleine die Qualifikation."},
-      {"name": "Franz Fiedler", "titel": "Dr.", "funktion": "ehem. Präsident des Rechnungshofes und Vorsitzender des Österreich-Konvents", "zitat": "Eine unabhängige, starke Justiz sowie unabhängige und objektive Kontrollinstanzen, wie etwa der Rechnungshof, sind Garanten eines demokratischen Rechtsstaates. Parteipolitisch motivierte Einflussnahmen sind zu unterlassen."},
-      {"name": "Andrea Fried", "titel": "Mag.ª", "funktion": "Kommunikationsberaterin und ehem. Journalistin", "zitat": "Ibiza war nur die Spitze des Eisbergs. Wir müssen verhindern, dass unser Rechtsstaat untergeht."},
-      {"name": "Walter Geyer", "titel": "Mag.", "funktion": "ehem. Leiter der WKStA", "zitat": "Ibiza und Chat-Verläufe haben gezeigt: manche Politiker sind doch so. Umso dringender sind Reformen."},
-      {"name": "Irmgard Griss", "titel": "Dr.in", "funktion": "ehem. Präsidentin des Obersten Gerichtshofes", "zitat": "Nur der Rechtsstaat garantiert, dass wir in Freiheit und Sicherheit leben."},
-      {"name": "Michael Ikrath", "titel": "Mag.", "funktion": "ehem. Abgeordneter zum Nationalrat und Justizsprecher der ÖVP", "zitat": "Wir alle haben ein Recht auf respektierte Gewaltentrennung statt geprobter Regierungsallmacht."},
-      {"name": "Christina Jilek", "titel": "Mag.ª, LL.M.", "funktion": "Juristin", "zitat": "Eine starke Demokratie und ein funktionierender Rechtsstaat sind keine Selbstverständlichkeit. Es liegt an uns allen etwas dafür zu tun."},
-      {"name": "Martin Kreutner", "titel": "Mag., MSc", "funktion": "Dean Emeritus der Internationalen Antikorruptions-Akademie (IACA); Bevollmächtigter des Volksbegehrens", "zitat": "Anstand, Integrität und gegenseitiger Respekt sind die Basis eines guten Miteinanders. Die Politik hat dabei Vorbildwirkung und auch Vorbildverantwortung."},
-      {"name": "Heinz Mayer", "titel": "Em. o. Univ.-Prof. DDr.", "funktion": "ehem. Dekan der Rechtswissenschaftlichen Fakultät der Universität Wien", "zitat": "Wir müssen umkehren, bevor es zu spät ist!"},
-      {"name": "Oliver Scheiber", "titel": "Dr.", "funktion": "Jurist, Wien", "zitat": "Unser Land braucht eine unabhängige Justiz, ein starkes Parlament, freie Medien."},
-      {"name": "Heide Schmidt", "titel": "Dr.in", "funktion": "ehem. Dritte Präsidentin des Nationalrates", "zitat": "Die Art der politischen Kultur prägt die Maßstäbe für das Miteinander und damit für unsere Gesellschaft. Die derzeitige Entwicklung gibt Anlass zur Sorge. Dagegen müssen wir etwas tun."},
-      {"name": "Hubert Sickinger", "titel": "DDr.", "funktion": "Politikwissenschaftler und Korruptionsforscher", "zitat": "Es gibt noch einiges gesetzlich zu regeln. Wir brauchen unabhängige, gute Kontrollbehörden."}
-    ],
-    "bevollmaechtigte": "Bevollmächtigter: Mag. Martin Kreutner, MSc. Stellvertretung: DDr. Heinz Mayer, Dr. Heide Schmidt, Mag. Peter Michael Ikrath, Dr. Oliver Scheiber (laut 1626 d.B.)"
-  },
-  "ergebnis": {
-    "quelle": "Bundeswahlbehörde, Sitzung vom 25. Mai 2022, abgedruckt in 1626 d.B.",
-    "eintragungswoche": "2. bis 9. Mai 2022",
-    "laender": [
-      ["Burgenland", 233063, 8056, 3.46, 1904, 6152],
-      ["Kärnten", 434058, 14564, 3.36, 3431, 11133],
-      ["Niederösterreich", 1292780, 58408, 4.52, 15378, 43030],
-      ["Oberösterreich", 1099800, 57372, 5.22, 14403, 42969],
-      ["Salzburg", 392476, 18928, 4.82, 3632, 15296],
-      ["Steiermark", 955744, 37857, 3.96, 9243, 28614],
-      ["Tirol", 540468, 22973, 4.25, 5837, 17136],
-      ["Vorarlberg", 274705, 13658, 4.97, 2781, 10877],
-      ["Wien", 1138385, 75813, 6.66, 23791, 52022]
-    ],
-    "gesamt": ["Österreich", 6361479, 307629, 4.84, 80400, 227229],
-    "spalten": ["Gebiet", "Stimmberechtigte", "Unterschriften gesamt", "Beteiligung in %", "davon Unterstützungserklärungen", "davon Eintragungen"]
-  },
-  "parteien": {
-    "quelle": "Erhebung des Volksbegehrens unter den Parlamentsparteien, präsentiert am 27.7.2021 (OTS0075); Infografik antikorruptionsbegehren.at",
-    "methode": "Am 18. Juni 2021 wurden alle Parlamentsfraktionen aufgefordert, zu den 72 Forderungen Stellung zu beziehen. Für jede ausdrückliche Zustimmung gab es einen Punkt, maximal also 72. War die Position unklar, offen oder mit sachlichen Vorbehalten verbunden, gab es einen halben Punkt.",
-    "werte": [
-      {"partei": "SPÖ", "punkte": 70, "prozent": 97.2},
-      {"partei": "NEOS", "punkte": 68, "prozent": 94.4},
-      {"partei": "Grüne", "punkte": 64.5, "prozent": 89.6},
-      {"partei": "FPÖ", "punkte": 51.5, "prozent": 71.5, "anmerkung": "ging nicht auf alle Forderungen im Detail ein"},
-      {"partei": "ÖVP", "punkte": 37, "prozent": 51.4, "anmerkung": "gab trotz mehrfacher Urgenzen erst kurz vor der Präsentation eine vage Rückmeldung ab"}
-    ],
-    "mehrheit": "Nach den Rückmeldungen hätte es bereits im Juli 2021 für 31 der 72 Forderungen eine parlamentarische Mehrheit geben müssen.",
-    "mehrheit_beispiele": [
-      "Strafbarkeit der Beweismittelunterdrückung (§ 295 StGB) auch für Beweismittel parlamentarischer Untersuchungsausschüsse (Forderung 4.3)",
-      "Sanktionen für vorsätzliche Verstöße gegen die Parteienfinanzierung auch auf „Geberseite“ (Forderung 1.12)",
-      "Gesetzliche Höchstgrenzen für politische Kabinette sowie für die Öffentlichkeitsarbeit der Ministerien (Forderungen 1.16 und 1.17)"
-    ],
-    "detail_url_alt": "https://antikorruptionsbegehren.at/2021/07/27/parteienvergleich-wie-stehen-die-parlamentsparteien-zum-volksbegehren/"
-  },
-  "gallup": {
-    "quelle": "Österreichisches Gallup Institut, 6.–12. Juli 2021, n = 1.000, ab 16 Jahren; präsentiert am 27.7.2021 (OTS0075)",
-    "bekanntheit": 44,
-    "unterschreiben_sicher": 21,
-    "wichtigkeit": [
-      {"thema": "Stärkung der Unabhängigkeit der Justiz", "sehr": 53, "eher": 28},
-      {"thema": "Moderne Antikorruptions- und Transparenzgesetzgebung", "sehr": 50, "eher": 31},
-      {"thema": "Mehr Anstand und Integrität in der Politik", "sehr": 50, "eher": 30},
-      {"thema": "Pressefreiheit, Medienförderung, gegen Inseratenkorruption", "sehr": 48, "eher": 31},
-      {"thema": "Stärkung des Rechtsstaats", "sehr": 46, "eher": 34}
-    ],
-    "unterschreiben_nach_partei": [["FPÖ", 32], ["SPÖ", 28], ["Grüne", 24], ["ÖVP", 10]]
-  },
-  "parlament": {
-    "quelle": "Parlament Österreich, Verhandlungsgegenstände 1626 d.B. und 1910 d.B. (XXVII. GP)",
-    "schritte": [
-      {"datum": "2022-05-25", "titel": "Bundeswahlbehörde stellt Ergebnis fest", "text": "307.629 gültige Unterschriften. Damit liegt ein Volksbegehren im Sinne des Art. 41 Abs. 2 B-VG vor; es geht an den Nationalrat."},
-      {"datum": "2022-06-29", "titel": "Einlangen im Nationalrat", "text": "Das Volksbegehren wird als 1626 der Beilagen veröffentlicht.", "url": "https://www.parlament.gv.at/gegenstand/XXVII/I/1626"},
-      {"datum": "2022-09-21", "titel": "Erste Lesung im Nationalrat", "text": "Debatte in der 171. Sitzung, danach Zuweisung an den Justizausschuss. Frist für den Bericht: 21. Februar 2023."},
-      {"datum": "2022-10-19", "titel": "Justizausschuss, 1. Runde", "text": "Debatte mit dem Bevollmächtigten Martin Kreutner und Justizministerin Alma Zadić. Die Verhandlungen werden vertagt."},
-      {"datum": "2023-01-19", "titel": "Öffentliches Expertenhearing im Justizausschuss", "text": "Rund vier Stunden, mit Verfassungsministerin Karoline Edtstadler, Justizministerin Alma Zadić, den Bevollmächtigten des Volksbegehrens und zehn von den Klubs nominierten Fachleuten. Ergebnis: Antrag auf Kenntnisnahme. Am Nachmittag empfängt Bundespräsident Van der Bellen die Proponent:innen."},
-      {"datum": "2023-01-30", "titel": "Ausschussbericht mit abweichender Stellungnahme", "text": "Der Bericht des Justizausschusses erscheint als 1910 d.B.; Martin Kreutner fügt eine persönliche Stellungnahme bei.", "url": "https://www.parlament.gv.at/gegenstand/XXVII/I/1910"},
-      {"datum": "2023-02-01", "titel": "Nationalrat nimmt den Bericht zur Kenntnis", "text": "197. Sitzung des Nationalrates: einstimmige Kenntnisnahme (ÖVP, SPÖ, FPÖ, Grüne, NEOS). Damit endet die parlamentarische Behandlung."}
-    ],
-    "experten": ["Univ.-Prof. Dr. Alois Birklbauer", "Univ.-Prof. Dr. Mathis Fister", "Mag. Walter Geyer", "Univ.-Prof. Dr. Clemens Jabloner", "RA Mag. Bettina Knötzl", "Univ.-Prof. Dr. Konrad Lachmayer", "Univ.-Prof. DDr. Peter Lewisch", "RA Mag. Volkert Sackmann", "RA Dr. Christoph Völk", "Univ.-Prof. Dr. Ingeborg Zerbes"]
-  },
-  "bilanz": {
-    "quelle": "Persönliche Stellungnahme des Bevollmächtigten Martin Kreutner, 30. Jänner 2023, Anlage 1 zu 1910 d.B.",
-    "pct_umgesetzt": 11, "pct_teilweise": 28, "pct_offen": 61,
-    "text": "Zum Zeitpunkt des Justizausschusses waren nur rund 11 % der Empfehlungen bzw. Forderungen im Wesentlichen ganz umgesetzt. 28 % waren teilweise umgesetzt oder ihre Umsetzung zumindest zeitnah wahrscheinlich. 61 % waren noch gänzlich offen bzw. von einer realistischen und zeitnahen Umsetzung weit entfernt.",
-    "anerkannt": ["Revision des Parteiengesetzes", "Entwurf zur Schließung von Lücken im Strafrecht („Kandidatenbestechung“, „Mandatskauf“)", "Schritte hin zu mehr Medien(förderungs)transparenz", "Höhere Strafen im Verbandsverantwortlichkeitsgesetz („Unternehmensstrafrecht“)"],
-    "offene_punkte": ["Ein modernes Informationsfreiheitspaket inkl. Informationsfreiheitsbeauftragtem", "Stärkung der Unabhängigkeit der Justiz, v. a. durch eine unabhängige Bundesstaatsanwaltschaft mit Kollegialcharakter („Senate“) nach dem Vorbild der Europäischen Staatsanwaltschaft und eine Neuordnung des Berichts- und Weisungswesens", "Modernisierung des Bundesarchivgesetzes („Schreddern & Co.“)", "Objektivierung öffentlicher Postenbesetzungen und Beschaffungen", "Stärkung des Parlaments als Gesetzgeber und Kontrollorgan", "Förderung von Compliance Management Systemen in der Privatwirtschaft, speziell für KMUs"]
-  },
-  "videos": [
-    {"id": "bNtZwn1Hroo", "titel": "Rechtsstaat & Anti-Korruptionsvolksbegehren"},
-    {"id": "SQV2rhCkcBY", "titel": "Unterstütze das Rechtsstaat & Anti-Korruptionsvolksbegehren"},
-    {"id": "d3w1OZJFMRc", "titel": "Statement Irmgard Griss"},
-    {"id": "7_jUK420hy0", "titel": "Statement von den Staatskünstlern"},
-    {"id": "LcDl2M9nYKg", "titel": "Korruption und ihre Auswirkungen leicht erklärt"}
+ "_hinweis": "Von Hand aus den Quellen in quellen/ zusammengestellt. Jede Angabe nennt ihre Quelle.",
+ "proponenten": {
+  "quelle": "Startseite antikorruptionsbegehren.at, archiviert am 30.4.2022 (arquivo.pt); Funktionen laut OTS-Aussendung vom 15.6.2021",
+  "personen": [
+   {
+    "name": "Werner Doralt",
+    "titel": "Em. o. Univ.-Prof. Dr.",
+    "funktion": "emeritierter Universitätsprofessor an der Universität Wien",
+    "zitat": "… weil nicht das Parteibuch entscheiden darf, sondern alleine die Qualifikation."
+   },
+   {
+    "name": "Franz Fiedler",
+    "titel": "Dr.",
+    "funktion": "ehem. Präsident des Rechnungshofes und Vorsitzender des Österreich-Konvents",
+    "zitat": "Eine unabhängige, starke Justiz sowie unabhängige und objektive Kontrollinstanzen, wie etwa der Rechnungshof, sind Garanten eines demokratischen Rechtsstaates. Parteipolitisch motivierte Einflussnahmen sind zu unterlassen."
+   },
+   {
+    "name": "Andrea Fried",
+    "titel": "Mag.ª",
+    "funktion": "Kommunikationsberaterin und ehem. Journalistin",
+    "zitat": "Ibiza war nur die Spitze des Eisbergs. Wir müssen verhindern, dass unser Rechtsstaat untergeht."
+   },
+   {
+    "name": "Walter Geyer",
+    "titel": "Mag.",
+    "funktion": "ehem. Leiter der WKStA",
+    "zitat": "Ibiza und Chat-Verläufe haben gezeigt: manche Politiker sind doch so. Umso dringender sind Reformen."
+   },
+   {
+    "name": "Irmgard Griss",
+    "titel": "Dr.in",
+    "funktion": "ehem. Präsidentin des Obersten Gerichtshofes",
+    "zitat": "Nur der Rechtsstaat garantiert, dass wir in Freiheit und Sicherheit leben."
+   },
+   {
+    "name": "Michael Ikrath",
+    "titel": "Mag.",
+    "funktion": "ehem. Abgeordneter zum Nationalrat und Justizsprecher der ÖVP",
+    "zitat": "Wir alle haben ein Recht auf respektierte Gewaltentrennung statt geprobter Regierungsallmacht."
+   },
+   {
+    "name": "Christina Jilek",
+    "titel": "Mag.ª, LL.M.",
+    "funktion": "Juristin",
+    "zitat": "Eine starke Demokratie und ein funktionierender Rechtsstaat sind keine Selbstverständlichkeit. Es liegt an uns allen etwas dafür zu tun."
+   },
+   {
+    "name": "Martin Kreutner",
+    "titel": "Mag., MSc",
+    "funktion": "Dean Emeritus der Internationalen Antikorruptions-Akademie (IACA); Bevollmächtigter des Volksbegehrens",
+    "zitat": "Anstand, Integrität und gegenseitiger Respekt sind die Basis eines guten Miteinanders. Die Politik hat dabei Vorbildwirkung und auch Vorbildverantwortung."
+   },
+   {
+    "name": "Heinz Mayer",
+    "titel": "Em. o. Univ.-Prof. DDr.",
+    "funktion": "ehem. Dekan der Rechtswissenschaftlichen Fakultät der Universität Wien",
+    "zitat": "Wir müssen umkehren, bevor es zu spät ist!"
+   },
+   {
+    "name": "Oliver Scheiber",
+    "titel": "Dr.",
+    "funktion": "Jurist, Wien",
+    "zitat": "Unser Land braucht eine unabhängige Justiz, ein starkes Parlament, freie Medien."
+   },
+   {
+    "name": "Heide Schmidt",
+    "titel": "Dr.in",
+    "funktion": "ehem. Dritte Präsidentin des Nationalrates",
+    "zitat": "Die Art der politischen Kultur prägt die Maßstäbe für das Miteinander und damit für unsere Gesellschaft. Die derzeitige Entwicklung gibt Anlass zur Sorge. Dagegen müssen wir etwas tun."
+   },
+   {
+    "name": "Hubert Sickinger",
+    "titel": "DDr.",
+    "funktion": "Politikwissenschaftler und Korruptionsforscher",
+    "zitat": "Es gibt noch einiges gesetzlich zu regeln. Wir brauchen unabhängige, gute Kontrollbehörden."
+   }
   ],
-  "kanaele": {
-    "youtube": "https://www.youtube.com/@rechtsstaatantikorruptions513",
-    "twitter": "https://twitter.com/antikorruption1",
-    "instagram": "https://www.instagram.com/antikorruptions_volksbegehren"
+  "bevollmaechtigte": "Bevollmächtigter: Mag. Martin Kreutner, MSc. Stellvertretung: DDr. Heinz Mayer, Dr. Heide Schmidt, Mag. Peter Michael Ikrath, Dr. Oliver Scheiber (laut 1626 d.B.)"
+ },
+ "ergebnis": {
+  "quelle": "Bundeswahlbehörde, Sitzung vom 25. Mai 2022, abgedruckt in 1626 d.B.",
+  "eintragungswoche": "2. bis 9. Mai 2022",
+  "laender": [
+   [
+    "Burgenland",
+    233063,
+    8056,
+    3.46,
+    1904,
+    6152
+   ],
+   [
+    "Kärnten",
+    434058,
+    14564,
+    3.36,
+    3431,
+    11133
+   ],
+   [
+    "Niederösterreich",
+    1292780,
+    58408,
+    4.52,
+    15378,
+    43030
+   ],
+   [
+    "Oberösterreich",
+    1099800,
+    57372,
+    5.22,
+    14403,
+    42969
+   ],
+   [
+    "Salzburg",
+    392476,
+    18928,
+    4.82,
+    3632,
+    15296
+   ],
+   [
+    "Steiermark",
+    955744,
+    37857,
+    3.96,
+    9243,
+    28614
+   ],
+   [
+    "Tirol",
+    540468,
+    22973,
+    4.25,
+    5837,
+    17136
+   ],
+   [
+    "Vorarlberg",
+    274705,
+    13658,
+    4.97,
+    2781,
+    10877
+   ],
+   [
+    "Wien",
+    1138385,
+    75813,
+    6.66,
+    23791,
+    52022
+   ]
+  ],
+  "gesamt": [
+   "Österreich",
+   6361479,
+   307629,
+   4.84,
+   80400,
+   227229
+  ],
+  "spalten": [
+   "Gebiet",
+   "Stimmberechtigte",
+   "Unterschriften gesamt",
+   "Beteiligung in %",
+   "davon Unterstützungserklärungen",
+   "davon Eintragungen"
+  ]
+ },
+ "parteien": {
+  "quelle": "Erhebung des Volksbegehrens unter den Parlamentsparteien, präsentiert am 27.7.2021 (OTS0075); Infografik antikorruptionsbegehren.at",
+  "methode": "Am 18. Juni 2021 wurden alle Parlamentsfraktionen aufgefordert, zu den 72 Forderungen Stellung zu beziehen. Für jede ausdrückliche Zustimmung gab es einen Punkt, maximal also 72. War die Position unklar, offen oder mit sachlichen Vorbehalten verbunden, gab es einen halben Punkt.",
+  "werte": [
+   {
+    "partei": "SPÖ",
+    "punkte": 70,
+    "prozent": 97.2
+   },
+   {
+    "partei": "NEOS",
+    "punkte": 68,
+    "prozent": 94.4
+   },
+   {
+    "partei": "Grüne",
+    "punkte": 64.5,
+    "prozent": 89.6
+   },
+   {
+    "partei": "FPÖ",
+    "punkte": 51.5,
+    "prozent": 71.5,
+    "anmerkung": "ging nicht auf alle Forderungen im Detail ein"
+   },
+   {
+    "partei": "ÖVP",
+    "punkte": 37,
+    "prozent": 51.4,
+    "anmerkung": "gab trotz mehrfacher Urgenzen erst kurz vor der Präsentation eine vage Rückmeldung ab"
+   }
+  ],
+  "mehrheit": "Nach den Rückmeldungen hätte es bereits im Juli 2021 für 31 der 72 Forderungen eine parlamentarische Mehrheit geben müssen.",
+  "mehrheit_beispiele": [
+   "Strafbarkeit der Beweismittelunterdrückung (§ 295 StGB) auch für Beweismittel parlamentarischer Untersuchungsausschüsse (Forderung 4.3)",
+   "Sanktionen für vorsätzliche Verstöße gegen die Parteienfinanzierung auch auf „Geberseite“ (Forderung 1.12)",
+   "Gesetzliche Höchstgrenzen für politische Kabinette sowie für die Öffentlichkeitsarbeit der Ministerien (Forderungen 1.16 und 1.17)"
+  ],
+  "detail_url_alt": "https://antikorruptionsbegehren.at/2021/07/27/parteienvergleich-wie-stehen-die-parlamentsparteien-zum-volksbegehren/"
+ },
+ "gallup": {
+  "quelle": "Österreichisches Gallup Institut, 6.–12. Juli 2021, n = 1.000, ab 16 Jahren; präsentiert am 27.7.2021 (OTS0075)",
+  "bekanntheit": 44,
+  "unterschreiben_sicher": 21,
+  "wichtigkeit": [
+   {
+    "thema": "Stärkung der Unabhängigkeit der Justiz",
+    "sehr": 53,
+    "eher": 28
+   },
+   {
+    "thema": "Moderne Antikorruptions- und Transparenzgesetzgebung",
+    "sehr": 50,
+    "eher": 31
+   },
+   {
+    "thema": "Mehr Anstand und Integrität in der Politik",
+    "sehr": 50,
+    "eher": 30
+   },
+   {
+    "thema": "Pressefreiheit, Medienförderung, gegen Inseratenkorruption",
+    "sehr": 48,
+    "eher": 31
+   },
+   {
+    "thema": "Stärkung des Rechtsstaats",
+    "sehr": 46,
+    "eher": 34
+   }
+  ],
+  "unterschreiben_nach_partei": [
+   [
+    "FPÖ",
+    32
+   ],
+   [
+    "SPÖ",
+    28
+   ],
+   [
+    "Grüne",
+    24
+   ],
+   [
+    "ÖVP",
+    10
+   ]
+  ]
+ },
+ "parlament": {
+  "quelle": "Parlament Österreich, Verhandlungsgegenstände 1626 d.B. und 1910 d.B. (XXVII. GP)",
+  "schritte": [
+   {
+    "datum": "2022-05-25",
+    "titel": "Bundeswahlbehörde stellt Ergebnis fest",
+    "text": "307.629 gültige Unterschriften. Damit liegt ein Volksbegehren im Sinne des Art. 41 Abs. 2 B-VG vor; es geht an den Nationalrat."
+   },
+   {
+    "datum": "2022-06-29",
+    "titel": "Einlangen im Nationalrat",
+    "text": "Das Volksbegehren wird als 1626 der Beilagen veröffentlicht.",
+    "url": "https://www.parlament.gv.at/gegenstand/XXVII/I/1626"
+   },
+   {
+    "datum": "2022-09-21",
+    "titel": "Erste Lesung im Nationalrat",
+    "text": "Debatte in der 171. Sitzung, danach Zuweisung an den Justizausschuss. Frist für den Bericht: 21. Februar 2023."
+   },
+   {
+    "datum": "2022-10-19",
+    "titel": "Justizausschuss, 1. Runde",
+    "text": "Debatte mit dem Bevollmächtigten Martin Kreutner und Justizministerin Alma Zadić. Die Verhandlungen werden vertagt."
+   },
+   {
+    "datum": "2023-01-19",
+    "titel": "Öffentliches Expertenhearing im Justizausschuss",
+    "text": "Rund vier Stunden, mit Verfassungsministerin Karoline Edtstadler, Justizministerin Alma Zadić, den Bevollmächtigten des Volksbegehrens und zehn von den Klubs nominierten Fachleuten. Ergebnis: Antrag auf Kenntnisnahme. Am Nachmittag empfängt Bundespräsident Van der Bellen die Proponent:innen."
+   },
+   {
+    "datum": "2023-01-30",
+    "titel": "Ausschussbericht mit abweichender Stellungnahme",
+    "text": "Der Bericht des Justizausschusses erscheint als 1910 d.B.; Martin Kreutner fügt eine persönliche Stellungnahme bei.",
+    "url": "https://www.parlament.gv.at/gegenstand/XXVII/I/1910"
+   },
+   {
+    "datum": "2023-02-01",
+    "titel": "Nationalrat nimmt den Bericht zur Kenntnis",
+    "text": "197. Sitzung des Nationalrates: einstimmige Kenntnisnahme (ÖVP, SPÖ, FPÖ, Grüne, NEOS). Damit endet die parlamentarische Behandlung."
+   }
+  ],
+  "experten": [
+   "Univ.-Prof. Dr. Alois Birklbauer",
+   "Univ.-Prof. Dr. Mathis Fister",
+   "Mag. Walter Geyer",
+   "Univ.-Prof. Dr. Clemens Jabloner",
+   "RA Mag. Bettina Knötzl",
+   "Univ.-Prof. Dr. Konrad Lachmayer",
+   "Univ.-Prof. DDr. Peter Lewisch",
+   "RA Mag. Volkert Sackmann",
+   "RA Dr. Christoph Völk",
+   "Univ.-Prof. Dr. Ingeborg Zerbes"
+  ]
+ },
+ "bilanz": {
+  "quelle": "Persönliche Stellungnahme des Bevollmächtigten Martin Kreutner, 30. Jänner 2023, Anlage 1 zu 1910 d.B.",
+  "pct_umgesetzt": 11,
+  "pct_teilweise": 28,
+  "pct_offen": 61,
+  "text": "Zum Zeitpunkt des Justizausschusses waren nur rund 11 % der Empfehlungen bzw. Forderungen im Wesentlichen ganz umgesetzt. 28 % waren teilweise umgesetzt oder ihre Umsetzung zumindest zeitnah wahrscheinlich. 61 % waren noch gänzlich offen bzw. von einer realistischen und zeitnahen Umsetzung weit entfernt.",
+  "anerkannt": [
+   "Revision des Parteiengesetzes",
+   "Entwurf zur Schließung von Lücken im Strafrecht („Kandidatenbestechung“, „Mandatskauf“)",
+   "Schritte hin zu mehr Medien(förderungs)transparenz",
+   "Höhere Strafen im Verbandsverantwortlichkeitsgesetz („Unternehmensstrafrecht“)"
+  ],
+  "offene_punkte": [
+   "Ein modernes Informationsfreiheitspaket inkl. Informationsfreiheitsbeauftragtem",
+   "Stärkung der Unabhängigkeit der Justiz, v. a. durch eine unabhängige Bundesstaatsanwaltschaft mit Kollegialcharakter („Senate“) nach dem Vorbild der Europäischen Staatsanwaltschaft und eine Neuordnung des Berichts- und Weisungswesens",
+   "Modernisierung des Bundesarchivgesetzes („Schreddern & Co.“)",
+   "Objektivierung öffentlicher Postenbesetzungen und Beschaffungen",
+   "Stärkung des Parlaments als Gesetzgeber und Kontrollorgan",
+   "Förderung von Compliance Management Systemen in der Privatwirtschaft, speziell für KMUs"
+  ]
+ },
+ "videos": [
+  {
+   "id": "bNtZwn1Hroo",
+   "titel": "Rechtsstaat & Anti-Korruptionsvolksbegehren"
   },
-  "allianz": {
-    "quelle": "OTS-Aussendung vom 7.12.2021",
-    "organisationen": ["Rechtsstaat & Anti-Korruptionsvolksbegehren", "Greenpeace Österreich", "Amnesty International Österreich", "Österreichische Liga für Menschenrechte", "Reporter ohne Grenzen Österreich", "Presseclub Concordia", "Institut für Interne Revision Österreich", "Initiative Saubere Hände", "#aufstehn", "Demokratiestiftung (Gründungsverein)", "BürgerInnen Forum Europa", "Wiener Forum für Demokratie und Menschenrechte", "Transitforum Austria-Tirol"]
+  {
+   "id": "SQV2rhCkcBY",
+   "titel": "Unterstütze das Rechtsstaat & Anti-Korruptionsvolksbegehren"
+  },
+  {
+   "id": "d3w1OZJFMRc",
+   "titel": "Statement Irmgard Griss"
+  },
+  {
+   "id": "7_jUK420hy0",
+   "titel": "Statement von den Staatskünstlern"
+  },
+  {
+   "id": "LcDl2M9nYKg",
+   "titel": "Korruption und ihre Auswirkungen leicht erklärt"
   }
+ ],
+ "kanaele": {
+  "youtube": "https://www.youtube.com/@rechtsstaatantikorruptions513",
+  "twitter": "https://twitter.com/antikorruption1",
+  "instagram": "https://www.instagram.com/antikorruptions_volksbegehren"
+ },
+ "allianz": {
+  "quelle": "OTS-Aussendung vom 7.12.2021",
+  "organisationen": [
+   "Rechtsstaat & Anti-Korruptionsvolksbegehren",
+   "Greenpeace Österreich",
+   "Amnesty International Österreich",
+   "Österreichische Liga für Menschenrechte",
+   "Reporter ohne Grenzen Österreich",
+   "Presseclub Concordia",
+   "Institut für Interne Revision Österreich",
+   "Initiative Saubere Hände",
+   "#aufstehn",
+   "Demokratiestiftung (Gründungsverein)",
+   "BürgerInnen Forum Europa",
+   "Wiener Forum für Demokratie und Menschenrechte",
+   "Transitforum Austria-Tirol"
+  ]
+ },
+ "bilanz_2026": {
+  "datum": "2026-06-24",
+  "anlass": "Pressekonferenz „5 Jahre Antikorruptionsvolksbegehren – Eine Bestandsaufnahme“ im Presseclub Concordia",
+  "podium": [
+   "Franz Fiedler",
+   "Michael Ikrath",
+   "Daniela Kraus (Presseclub Concordia)",
+   "Martin Kreutner",
+   "Heinz Mayer"
+  ],
+  "umgesetzt_prozent": 18.96,
+  "vollstaendig": 5,
+  "teilweise": 33,
+  "nicht": 34,
+  "genannt_umgesetzt": [
+   {
+    "id": "3.1",
+    "text": "Das bewährte System der Meinungs- und Entscheidungsfindung an den Höchstgerichten bleibt erhalten (keine „dissenting opinion“)."
+   },
+   {
+    "id": "4.1",
+    "text": "Kandidatenbestechung und Mandatskauf sind im Korruptionsstrafrecht verankert."
+   },
+   {
+    "id": "4.16",
+    "text": "Die EU-Whistleblower-Richtlinie wurde umgesetzt."
+   },
+   {
+    "id": "4.21",
+    "text": "Die EU-Geldwäscherichtlinie wurde umgesetzt."
+   }
+  ],
+  "positiv_hervorgehoben": "Einführung des Informationsfreiheitsgesetzes und Abschaffung des Amtsgeheimnisses",
+  "empfehlungen_einleitung": "Die Initiatoren richteten zehn „essenzielle Empfehlungen“ an die Politik, darunter:",
+  "empfehlungen": [
+   "eine „zeitnahe Etablierung wirksamer und (vor)gelebter Verhaltenskodizes“ in politischen Parteien",
+   "die Objektivierung der Postenvergabe in öffentlichen Dienststellen und staatsnahen Institutionen",
+   "die „zeitnahe Schaffung einer unabhängigen Bundesstaatsanwaltschaft“ bei gleichzeitiger „Entrümpelung des staatsanwaltschaftlichen Berichts- und Weisungswesens“",
+   "die Verkleinerung und Entpolitisierung des ORF-Stiftungsrates und seinen Umbau zu einem „aufsichtsrat-vergleichbaren Gremium“",
+   "die rasche Umsetzung wirksamer Maßnahmen gegen Einschüchterungsklagen (SLAPP)",
+   "Staatsanwaltschaften sollen Organe der ordentlichen Gerichtsbarkeit bleiben; ihre Kontrolle soll bei Fachaufsicht und Gerichten liegen, nicht bei politischen Institutionen",
+   "die langfristige Sicherstellung ausreichender Ressourcen für die Justiz"
+  ],
+  "quellen": [
+   {
+    "titel": "ORF, 24.06.2026: Antikorruptionsvolksbegehren: Nur kleiner Teil umgesetzt",
+    "url": "https://orf.at/stories/3434270/"
+   },
+   {
+    "titel": "APA-Meldung, u. a. in BVZ: Ruf nach mehr Rechtsstaatlichkeit und gegen Korruption",
+    "url": "https://www.bvz.at/in-ausland/forderungen-ruf-nach-mehr-rechtsstaatlichkeit-und-gegen-korruption-528369953"
+   },
+   {
+    "titel": "Presseclub Concordia: Einladung zur Pressekonferenz",
+    "url": "https://concordia.at/5-jahre-antikorruptionsvolksbegehren-%E2%80%A8-eine-bestandsaufnahme/"
+   }
+  ],
+  "hinweis": "Wie der Gesamtwert von 18,96 Prozent berechnet wurde, ist aus den Berichten nicht ersichtlich. Die vollständige Bestandsaufnahme der Initiatoren ist nicht öffentlich verfügbar."
+ }
 }

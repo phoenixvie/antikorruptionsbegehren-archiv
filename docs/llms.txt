@@ -1,0 +1,26 @@
+# Antikorruptionsbegehren-Archiv
+
+> Inoffizielles Archiv des österreichischen Rechtsstaat & Anti-Korruptionsvolksbegehrens (2021–2023): 72 Forderungen gegen Korruption und für Rechtsstaatlichkeit, 307.629 Unterschriften (4,84 %), Positionen von ÖVP, SPÖ, FPÖ, Grünen und NEOS zu jeder Forderung, parlamentarische Behandlung und Umsetzungsbilanz bis Juni 2026. Nicht von den Initiatoren betrieben; alle Inhalte mit Quellen.
+
+## Kernfakten
+- Vorgestellt am 15. Juni 2021 von zwölf Proponent:innen (u. a. Irmgard Griss, Heinz Mayer, Franz Fiedler, Walter Geyer, Heide Schmidt, Martin Kreutner als Bevollmächtigter), ohne Partei im Hintergrund.
+- Eintragungswoche 2.–9. Mai 2022; 307.629 gültige Unterschriften (80.400 Unterstützungserklärungen, 227.229 Eintragungen).
+- Parteien-Check Juli 2021: ÖVP 51,4 %, SPÖ 97,2 %, FPÖ 71,5 %, Grüne 89,6 %, NEOS 94,4 %; Mehrheit im Nationalrat für 31 der 72 Forderungen.
+- Nationalrat: Erste Lesung 21.9.2022, Expertenhearing im Justizausschuss 19.1.2023, einstimmige Kenntnisnahme 1.2.2023 (1910 d.B.).
+- Bilanz der Initiatoren Jänner 2023: 11 % umgesetzt, 28 % teilweise, 61 % offen.
+- Bilanz der Initiatoren 24.6.2026: 18,96 % umgesetzt; 5 vollständig, 33 teilweise, 34 gar nicht.
+
+## Seiten
+- [Die 72 Forderungen](https://wufood.at/antikorruptionsbegehren-archiv/forderungen.html): Volltext nach Themen, jede Forderung auch als eigene Seite unter https://wufood.at/antikorruptionsbegehren-archiv/forderung/<thema>-<nr>.html
+- [Parteien-Check 2021](https://wufood.at/antikorruptionsbegehren-archiv/parteien.html): Position jeder Partei zu jeder Forderung
+- [Ergebnis und Bilanz](https://wufood.at/antikorruptionsbegehren-archiv/ergebnis.html): Unterschriften nach Bundesland, Parlament, Bilanz 2023 und 2026
+- [Chronik](https://wufood.at/antikorruptionsbegehren-archiv/chronik.html): Presseaussendungen, Website-Beiträge, Veranstaltungen, Parlament
+- [Menschen](https://wufood.at/antikorruptionsbegehren-archiv/menschen.html): Proponent:innen und Unterstützer:innen
+- [Dokumente](https://wufood.at/antikorruptionsbegehren-archiv/material.html): Original-PDFs und Videos
+- [Über das Archiv](https://wufood.at/antikorruptionsbegehren-archiv/ueber.html): Quellen und Rechte
+
+## Daten
+- [Volltext aller Inhalte als Markdown](https://wufood.at/antikorruptionsbegehren-archiv/llms-full.txt)
+- [Forderungen (JSON)](https://wufood.at/antikorruptionsbegehren-archiv/daten/forderungen.json)
+- [Parteien-Check (CSV)](https://wufood.at/antikorruptionsbegehren-archiv/daten/parteien-check-2021.csv) · [JSON](https://wufood.at/antikorruptionsbegehren-archiv/daten/parteien_matrix.json) · [Excel](https://wufood.at/antikorruptionsbegehren-archiv/assets/dokumente/parteien-check-2021.xlsx)
+

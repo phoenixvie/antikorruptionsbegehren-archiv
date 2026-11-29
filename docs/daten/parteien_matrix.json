@@ -1,0 +1,1201 @@
+{
+ "quelle": "Rechtsstaat & Antikorruptionsvolksbegehren: „Übereinstimmung der im Nationalrat vertretenen Parteien mit den Forderungen des Rechtsstaat & Antikorruptionsvolksbegehrens“, eigene Erhebung, Stand 28. Juli 2021 (übertragen von einem Ausdruck der Originaltabelle).",
+ "stand": "2021-07-28",
+ "parteien": [
+  "ÖVP",
+  "SPÖ",
+  "FPÖ",
+  "Grüne",
+  "NEOS"
+ ],
+ "sitze": {
+  "ÖVP": 71,
+  "SPÖ": 40,
+  "FPÖ": 30,
+  "Grüne": 26,
+  "NEOS": 15
+ },
+ "legende": {
+  "Ja": "Zustimmung",
+  "o/mV": "Position offen oder Zustimmung mit Vorbehalt",
+  "Nein": "Ablehnung"
+ },
+ "zusammenfassung": {
+  "ÖVP": {
+   "ja": 2,
+   "omv": 70,
+   "nein": 0,
+   "punkte": 37.0,
+   "themen": {
+    "1": {
+     "ja": 1,
+     "omv": 18,
+     "nein": 0
+    },
+    "2": {
+     "ja": 0,
+     "omv": 6,
+     "nein": 0
+    },
+    "3": {
+     "ja": 1,
+     "omv": 14,
+     "nein": 0
+    },
+    "4": {
+     "ja": 0,
+     "omv": 24,
+     "nein": 0
+    },
+    "5": {
+     "ja": 0,
+     "omv": 8,
+     "nein": 0
+    }
+   }
+  },
+  "SPÖ": {
+   "ja": 68,
+   "omv": 4,
+   "nein": 0,
+   "punkte": 70.0,
+   "themen": {
+    "1": {
+     "ja": 17,
+     "omv": 2,
+     "nein": 0
+    },
+    "2": {
+     "ja": 6,
+     "omv": 0,
+     "nein": 0
+    },
+    "3": {
+     "ja": 15,
+     "omv": 0,
+     "nein": 0
+    },
+    "4": {
+     "ja": 24,
+     "omv": 0,
+     "nein": 0
+    },
+    "5": {
+     "ja": 6,
+     "omv": 2,
+     "nein": 0
+    }
+   }
+  },
+  "FPÖ": {
+   "ja": 34,
+   "omv": 35,
+   "nein": 3,
+   "punkte": 51.5,
+   "themen": {
+    "1": {
+     "ja": 11,
+     "omv": 7,
+     "nein": 1
+    },
+    "2": {
+     "ja": 3,
+     "omv": 3,
+     "nein": 0
+    },
+    "3": {
+     "ja": 3,
+     "omv": 10,
+     "nein": 2
+    },
+    "4": {
+     "ja": 11,
+     "omv": 13,
+     "nein": 0
+    },
+    "5": {
+     "ja": 6,
+     "omv": 2,
+     "nein": 0
+    }
+   }
+  },
+  "Grüne": {
+   "ja": 61,
+   "omv": 7,
+   "nein": 4,
+   "punkte": 64.5,
+   "themen": {
+    "1": {
+     "ja": 17,
+     "omv": 2,
+     "nein": 0
+    },
+    "2": {
+     "ja": 5,
+     "omv": 0,
+     "nein": 1
+    },
+    "3": {
+     "ja": 10,
+     "omv": 4,
+     "nein": 1
+    },
+    "4": {
+     "ja": 23,
+     "omv": 1,
+     "nein": 0
+    },
+    "5": {
+     "ja": 6,
+     "omv": 0,
+     "nein": 2
+    }
+   }
+  },
+  "NEOS": {
+   "ja": 66,
+   "omv": 4,
+   "nein": 2,
+   "punkte": 68.0,
+   "themen": {
+    "1": {
+     "ja": 18,
+     "omv": 1,
+     "nein": 0
+    },
+    "2": {
+     "ja": 6,
+     "omv": 0,
+     "nein": 0
+    },
+    "3": {
+     "ja": 11,
+     "omv": 2,
+     "nein": 2
+    },
+    "4": {
+     "ja": 24,
+     "omv": 0,
+     "nein": 0
+    },
+    "5": {
+     "ja": 7,
+     "omv": 1,
+     "nein": 0
+    }
+   }
+  }
+ },
+ "mehrheit_anzahl": 31,
+ "forderungen": [
+  {
+   "gesamt_nr": 1,
+   "id": "1.1",
+   "thema": 1,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "Ja",
+    "FPÖ": "o/mV",
+    "Grüne": "Ja",
+    "NEOS": "Ja"
+   },
+   "mehrheit": false,
+   "neos_begruendung": null
+  },
+  {
+   "gesamt_nr": 2,
+   "id": "1.2",
+   "thema": 1,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "Ja",
+    "FPÖ": "Ja",
+    "Grüne": "o/mV",
+    "NEOS": "o/mV"
+   },
+   "mehrheit": false,
+   "neos_begruendung": "Es braucht klare Unvereinbarkeitskriterien und Befangenheitsregelungen für die Vorsitzführung. Allerdings sind wir dagegen, dass der Mehrheit der Ausschussmitglieder das Recht eingeräumt wird, Befangenheit festzustellen und eine Änderung der Vorsitzführung zu veranlassen. Denn das Mehrheitsrecht könnte von einer regierungsfreundlichen Mehrheit missbräuchlich zum Wechsel eines unliebsamen Vorsitzenden verwendet werden. Vielmehr sollte eine etwaige Unvereinbarkeit oder Befangenheit nach Antrag von Abgeordneten von einer unabhängigen Einrichtung (zB VfGH) festgestellt werden können."
+  },
+  {
+   "gesamt_nr": 3,
+   "id": "1.3",
+   "thema": 1,
+   "positionen": {
+    "ÖVP": "Ja",
+    "SPÖ": "Ja",
+    "FPÖ": "Ja",
+    "Grüne": "o/mV",
+    "NEOS": "Ja"
+   },
+   "mehrheit": true,
+   "neos_begruendung": null
+  },
+  {
+   "gesamt_nr": 4,
+   "id": "1.4",
+   "thema": 1,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "Ja",
+    "FPÖ": "o/mV",
+    "Grüne": "Ja",
+    "NEOS": "Ja"
+   },
+   "mehrheit": false,
+   "neos_begruendung": null
+  },
+  {
+   "gesamt_nr": 5,
+   "id": "1.5",
+   "thema": 1,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "Ja",
+    "FPÖ": "o/mV",
+    "Grüne": "Ja",
+    "NEOS": "Ja"
+   },
+   "mehrheit": false,
+   "neos_begruendung": null
+  },
+  {
+   "gesamt_nr": 6,
+   "id": "1.6",
+   "thema": 1,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "Ja",
+    "FPÖ": "o/mV",
+    "Grüne": "Ja",
+    "NEOS": "Ja"
+   },
+   "mehrheit": false,
+   "neos_begruendung": null
+  },
+  {
+   "gesamt_nr": 7,
+   "id": "1.7",
+   "thema": 1,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "Ja",
+    "FPÖ": "Ja",
+    "Grüne": "Ja",
+    "NEOS": "Ja"
+   },
+   "mehrheit": true,
+   "neos_begruendung": null
+  },
+  {
+   "gesamt_nr": 8,
+   "id": "1.8",
+   "thema": 1,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "Ja",
+    "FPÖ": "Ja",
+    "Grüne": "Ja",
+    "NEOS": "Ja"
+   },
+   "mehrheit": true,
+   "neos_begruendung": null
+  },
+  {
+   "gesamt_nr": 9,
+   "id": "1.9",
+   "thema": 1,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "Ja",
+    "FPÖ": "Ja",
+    "Grüne": "Ja",
+    "NEOS": "Ja"
+   },
+   "mehrheit": true,
+   "neos_begruendung": null
+  },
+  {
+   "gesamt_nr": 10,
+   "id": "1.10",
+   "thema": 1,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "Ja",
+    "FPÖ": "o/mV",
+    "Grüne": "Ja",
+    "NEOS": "Ja"
+   },
+   "mehrheit": false,
+   "neos_begruendung": null
+  },
+  {
+   "gesamt_nr": 11,
+   "id": "1.11",
+   "thema": 1,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "o/mV",
+    "FPÖ": "Nein",
+    "Grüne": "Ja",
+    "NEOS": "Ja"
+   },
+   "mehrheit": false,
+   "neos_begruendung": null
+  },
+  {
+   "gesamt_nr": 12,
+   "id": "1.12",
+   "thema": 1,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "Ja",
+    "FPÖ": "Ja",
+    "Grüne": "Ja",
+    "NEOS": "Ja"
+   },
+   "mehrheit": true,
+   "neos_begruendung": null
+  },
+  {
+   "gesamt_nr": 13,
+   "id": "1.13",
+   "thema": 1,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "o/mV",
+    "FPÖ": "Ja",
+    "Grüne": "Ja",
+    "NEOS": "Ja"
+   },
+   "mehrheit": false,
+   "neos_begruendung": null
+  },
+  {
+   "gesamt_nr": 14,
+   "id": "1.14",
+   "thema": 1,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "Ja",
+    "FPÖ": "Ja",
+    "Grüne": "Ja",
+    "NEOS": "Ja"
+   },
+   "mehrheit": true,
+   "neos_begruendung": null
+  },
+  {
+   "gesamt_nr": 15,
+   "id": "1.15",
+   "thema": 1,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "Ja",
+    "FPÖ": "Ja",
+    "Grüne": "Ja",
+    "NEOS": "Ja"
+   },
+   "mehrheit": true,
+   "neos_begruendung": null
+  },
+  {
+   "gesamt_nr": 16,
+   "id": "1.16",
+   "thema": 1,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "Ja",
+    "FPÖ": "Ja",
+    "Grüne": "Ja",
+    "NEOS": "Ja"
+   },
+   "mehrheit": true,
+   "neos_begruendung": null
+  },
+  {
+   "gesamt_nr": 17,
+   "id": "1.17",
+   "thema": 1,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "Ja",
+    "FPÖ": "Ja",
+    "Grüne": "Ja",
+    "NEOS": "Ja"
+   },
+   "mehrheit": true,
+   "neos_begruendung": null
+  },
+  {
+   "gesamt_nr": 18,
+   "id": "1.18",
+   "thema": 1,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "Ja",
+    "FPÖ": "o/mV",
+    "Grüne": "Ja",
+    "NEOS": "Ja"
+   },
+   "mehrheit": false,
+   "neos_begruendung": null
+  },
+  {
+   "gesamt_nr": 19,
+   "id": "1.19",
+   "thema": 1,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "Ja",
+    "FPÖ": "o/mV",
+    "Grüne": "Ja",
+    "NEOS": "Ja"
+   },
+   "mehrheit": false,
+   "neos_begruendung": null
+  },
+  {
+   "gesamt_nr": 20,
+   "id": "2.1",
+   "thema": 2,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "Ja",
+    "FPÖ": "Ja",
+    "Grüne": "Ja",
+    "NEOS": "Ja"
+   },
+   "mehrheit": true,
+   "neos_begruendung": null
+  },
+  {
+   "gesamt_nr": 21,
+   "id": "2.2",
+   "thema": 2,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "Ja",
+    "FPÖ": "Ja",
+    "Grüne": "Ja",
+    "NEOS": "Ja"
+   },
+   "mehrheit": true,
+   "neos_begruendung": null
+  },
+  {
+   "gesamt_nr": 22,
+   "id": "2.3",
+   "thema": 2,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "Ja",
+    "FPÖ": "Ja",
+    "Grüne": "Ja",
+    "NEOS": "Ja"
+   },
+   "mehrheit": true,
+   "neos_begruendung": null
+  },
+  {
+   "gesamt_nr": 23,
+   "id": "2.4",
+   "thema": 2,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "Ja",
+    "FPÖ": "o/mV",
+    "Grüne": "Ja",
+    "NEOS": "Ja"
+   },
+   "mehrheit": false,
+   "neos_begruendung": null
+  },
+  {
+   "gesamt_nr": 24,
+   "id": "2.5",
+   "thema": 2,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "Ja",
+    "FPÖ": "o/mV",
+    "Grüne": "Ja",
+    "NEOS": "Ja"
+   },
+   "mehrheit": false,
+   "neos_begruendung": null
+  },
+  {
+   "gesamt_nr": 25,
+   "id": "2.6",
+   "thema": 2,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "Ja",
+    "FPÖ": "o/mV",
+    "Grüne": "Nein",
+    "NEOS": "Ja"
+   },
+   "mehrheit": false,
+   "neos_begruendung": null
+  },
+  {
+   "gesamt_nr": 26,
+   "id": "3.1",
+   "thema": 3,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "Ja",
+    "FPÖ": "o/mV",
+    "Grüne": "o/mV",
+    "NEOS": "Ja"
+   },
+   "mehrheit": false,
+   "neos_begruendung": null
+  },
+  {
+   "gesamt_nr": 27,
+   "id": "3.2",
+   "thema": 3,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "Ja",
+    "FPÖ": "o/mV",
+    "Grüne": "Ja",
+    "NEOS": "Nein"
+   },
+   "mehrheit": false,
+   "neos_begruendung": "Eine in ihrer Unabhängigkeit gestärkte Ermittlungsbehörde gegen Korruption ist essenziell für eine gesunde Demokratie. Eine Verankerung einer solchen Behörde in der Verfassung würde jedoch einen Systembruch bedeuten. Der Rechnungshof ist nicht vergleichbar, da es sich um ein Organ der Gesetzgebung (und nicht der Vollziehung) handelt."
+  },
+  {
+   "gesamt_nr": 28,
+   "id": "3.3",
+   "thema": 3,
+   "positionen": {
+    "ÖVP": "Ja",
+    "SPÖ": "Ja",
+    "FPÖ": "Nein",
+    "Grüne": "Ja",
+    "NEOS": "Ja"
+   },
+   "mehrheit": true,
+   "neos_begruendung": null
+  },
+  {
+   "gesamt_nr": 29,
+   "id": "3.4",
+   "thema": 3,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "Ja",
+    "FPÖ": "Nein",
+    "Grüne": "o/mV",
+    "NEOS": "Ja"
+   },
+   "mehrheit": false,
+   "neos_begruendung": null
+  },
+  {
+   "gesamt_nr": 30,
+   "id": "3.5",
+   "thema": 3,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "Ja",
+    "FPÖ": "o/mV",
+    "Grüne": "Ja",
+    "NEOS": "Ja"
+   },
+   "mehrheit": false,
+   "neos_begruendung": null
+  },
+  {
+   "gesamt_nr": 31,
+   "id": "3.6",
+   "thema": 3,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "Ja",
+    "FPÖ": "o/mV",
+    "Grüne": "Nein",
+    "NEOS": "Ja"
+   },
+   "mehrheit": false,
+   "neos_begruendung": null
+  },
+  {
+   "gesamt_nr": 32,
+   "id": "3.7",
+   "thema": 3,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "Ja",
+    "FPÖ": "Ja",
+    "Grüne": "Ja",
+    "NEOS": "Ja"
+   },
+   "mehrheit": true,
+   "neos_begruendung": null
+  },
+  {
+   "gesamt_nr": 33,
+   "id": "3.8",
+   "thema": 3,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "Ja",
+    "FPÖ": "Ja",
+    "Grüne": "Ja",
+    "NEOS": "Ja"
+   },
+   "mehrheit": true,
+   "neos_begruendung": null
+  },
+  {
+   "gesamt_nr": 34,
+   "id": "3.9",
+   "thema": 3,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "Ja",
+    "FPÖ": "o/mV",
+    "Grüne": "Ja",
+    "NEOS": "Ja"
+   },
+   "mehrheit": false,
+   "neos_begruendung": null
+  },
+  {
+   "gesamt_nr": 35,
+   "id": "3.10",
+   "thema": 3,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "Ja",
+    "FPÖ": "o/mV",
+    "Grüne": "Ja",
+    "NEOS": "Nein"
+   },
+   "mehrheit": false,
+   "neos_begruendung": "Wir unterstützen die vorgeschlagene Unvereinbarkeitsregelung und eine deutliche Einschränkung der Berichtspflichten. Allerdings halten wir es für systemwidrig, eine Polizeieinheit einer einzelnen Staatsanwaltschaft zuzuteilen und sind daher insgesamt gegen diese Forderung."
+  },
+  {
+   "gesamt_nr": 36,
+   "id": "3.11",
+   "thema": 3,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "Ja",
+    "FPÖ": "o/mV",
+    "Grüne": "o/mV",
+    "NEOS": "o/mV"
+   },
+   "mehrheit": false,
+   "neos_begruendung": "Die Unabhängigkeit und die Kontroll-Rechte der BWB sind zu stärken. Angriffe gegen ihre Unabhängigkeit müssen entschieden zurückgewiesen werden. Dennoch sind wir der Auffassung, dass die BWB ressortmäßig dem Wirtschaftsministerium zuzuordnen ist."
+  },
+  {
+   "gesamt_nr": 37,
+   "id": "3.12",
+   "thema": 3,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "Ja",
+    "FPÖ": "o/mV",
+    "Grüne": "Ja",
+    "NEOS": "Ja"
+   },
+   "mehrheit": false,
+   "neos_begruendung": null
+  },
+  {
+   "gesamt_nr": 38,
+   "id": "3.13",
+   "thema": 3,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "Ja",
+    "FPÖ": "Ja",
+    "Grüne": "Ja",
+    "NEOS": "Ja"
+   },
+   "mehrheit": true,
+   "neos_begruendung": null
+  },
+  {
+   "gesamt_nr": 39,
+   "id": "3.14",
+   "thema": 3,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "Ja",
+    "FPÖ": "o/mV",
+    "Grüne": "o/mV",
+    "NEOS": "o/mV"
+   },
+   "mehrheit": false,
+   "neos_begruendung": "Wir teilen die Intention, Regelungen anzudenken, die eine möglichst unabhängige Ausübung dieser Leitungsfunktionen ermöglichen. Die vorgeschlagene Regelung – eine einmalige Funktionsperiode von maximal zwölf Jahren – halten wir allerdings für zu inflexibel."
+  },
+  {
+   "gesamt_nr": 40,
+   "id": "3.15",
+   "thema": 3,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "Ja",
+    "FPÖ": "o/mV",
+    "Grüne": "Ja",
+    "NEOS": "Ja"
+   },
+   "mehrheit": false,
+   "neos_begruendung": null
+  },
+  {
+   "gesamt_nr": 41,
+   "id": "4.1",
+   "thema": 4,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "Ja",
+    "FPÖ": "o/mV",
+    "Grüne": "Ja",
+    "NEOS": "Ja"
+   },
+   "mehrheit": false,
+   "neos_begruendung": null
+  },
+  {
+   "gesamt_nr": 42,
+   "id": "4.2",
+   "thema": 4,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "Ja",
+    "FPÖ": "o/mV",
+    "Grüne": "o/mV",
+    "NEOS": "Ja"
+   },
+   "mehrheit": false,
+   "neos_begruendung": null
+  },
+  {
+   "gesamt_nr": 43,
+   "id": "4.3",
+   "thema": 4,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "Ja",
+    "FPÖ": "Ja",
+    "Grüne": "Ja",
+    "NEOS": "Ja"
+   },
+   "mehrheit": true,
+   "neos_begruendung": null
+  },
+  {
+   "gesamt_nr": 44,
+   "id": "4.4",
+   "thema": 4,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "Ja",
+    "FPÖ": "o/mV",
+    "Grüne": "Ja",
+    "NEOS": "Ja"
+   },
+   "mehrheit": false,
+   "neos_begruendung": null
+  },
+  {
+   "gesamt_nr": 45,
+   "id": "4.5",
+   "thema": 4,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "Ja",
+    "FPÖ": "o/mV",
+    "Grüne": "Ja",
+    "NEOS": "Ja"
+   },
+   "mehrheit": false,
+   "neos_begruendung": null
+  },
+  {
+   "gesamt_nr": 46,
+   "id": "4.6",
+   "thema": 4,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "Ja",
+    "FPÖ": "o/mV",
+    "Grüne": "Ja",
+    "NEOS": "Ja"
+   },
+   "mehrheit": false,
+   "neos_begruendung": null
+  },
+  {
+   "gesamt_nr": 47,
+   "id": "4.7",
+   "thema": 4,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "Ja",
+    "FPÖ": "Ja",
+    "Grüne": "Ja",
+    "NEOS": "Ja"
+   },
+   "mehrheit": true,
+   "neos_begruendung": null
+  },
+  {
+   "gesamt_nr": 48,
+   "id": "4.8",
+   "thema": 4,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "Ja",
+    "FPÖ": "o/mV",
+    "Grüne": "Ja",
+    "NEOS": "Ja"
+   },
+   "mehrheit": false,
+   "neos_begruendung": null
+  },
+  {
+   "gesamt_nr": 49,
+   "id": "4.9",
+   "thema": 4,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "Ja",
+    "FPÖ": "o/mV",
+    "Grüne": "Ja",
+    "NEOS": "Ja"
+   },
+   "mehrheit": false,
+   "neos_begruendung": null
+  },
+  {
+   "gesamt_nr": 50,
+   "id": "4.10",
+   "thema": 4,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "Ja",
+    "FPÖ": "Ja",
+    "Grüne": "Ja",
+    "NEOS": "Ja"
+   },
+   "mehrheit": true,
+   "neos_begruendung": null
+  },
+  {
+   "gesamt_nr": 51,
+   "id": "4.11",
+   "thema": 4,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "Ja",
+    "FPÖ": "Ja",
+    "Grüne": "Ja",
+    "NEOS": "Ja"
+   },
+   "mehrheit": true,
+   "neos_begruendung": null
+  },
+  {
+   "gesamt_nr": 52,
+   "id": "4.12",
+   "thema": 4,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "Ja",
+    "FPÖ": "Ja",
+    "Grüne": "Ja",
+    "NEOS": "Ja"
+   },
+   "mehrheit": true,
+   "neos_begruendung": null
+  },
+  {
+   "gesamt_nr": 53,
+   "id": "4.13",
+   "thema": 4,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "Ja",
+    "FPÖ": "Ja",
+    "Grüne": "Ja",
+    "NEOS": "Ja"
+   },
+   "mehrheit": true,
+   "neos_begruendung": null
+  },
+  {
+   "gesamt_nr": 54,
+   "id": "4.14",
+   "thema": 4,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "Ja",
+    "FPÖ": "Ja",
+    "Grüne": "Ja",
+    "NEOS": "Ja"
+   },
+   "mehrheit": true,
+   "neos_begruendung": null
+  },
+  {
+   "gesamt_nr": 55,
+   "id": "4.15",
+   "thema": 4,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "Ja",
+    "FPÖ": "o/mV",
+    "Grüne": "Ja",
+    "NEOS": "Ja"
+   },
+   "mehrheit": false,
+   "neos_begruendung": null
+  },
+  {
+   "gesamt_nr": 56,
+   "id": "4.16",
+   "thema": 4,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "Ja",
+    "FPÖ": "o/mV",
+    "Grüne": "Ja",
+    "NEOS": "Ja"
+   },
+   "mehrheit": false,
+   "neos_begruendung": null
+  },
+  {
+   "gesamt_nr": 57,
+   "id": "4.17",
+   "thema": 4,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "Ja",
+    "FPÖ": "Ja",
+    "Grüne": "Ja",
+    "NEOS": "Ja"
+   },
+   "mehrheit": true,
+   "neos_begruendung": null
+  },
+  {
+   "gesamt_nr": 58,
+   "id": "4.18",
+   "thema": 4,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "Ja",
+    "FPÖ": "Ja",
+    "Grüne": "Ja",
+    "NEOS": "Ja"
+   },
+   "mehrheit": true,
+   "neos_begruendung": null
+  },
+  {
+   "gesamt_nr": 59,
+   "id": "4.19",
+   "thema": 4,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "Ja",
+    "FPÖ": "Ja",
+    "Grüne": "Ja",
+    "NEOS": "Ja"
+   },
+   "mehrheit": true,
+   "neos_begruendung": null
+  },
+  {
+   "gesamt_nr": 60,
+   "id": "4.20",
+   "thema": 4,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "Ja",
+    "FPÖ": "Ja",
+    "Grüne": "Ja",
+    "NEOS": "Ja"
+   },
+   "mehrheit": true,
+   "neos_begruendung": null
+  },
+  {
+   "gesamt_nr": 61,
+   "id": "4.21",
+   "thema": 4,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "Ja",
+    "FPÖ": "o/mV",
+    "Grüne": "Ja",
+    "NEOS": "Ja"
+   },
+   "mehrheit": false,
+   "neos_begruendung": null
+  },
+  {
+   "gesamt_nr": 62,
+   "id": "4.22",
+   "thema": 4,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "Ja",
+    "FPÖ": "o/mV",
+    "Grüne": "Ja",
+    "NEOS": "Ja"
+   },
+   "mehrheit": false,
+   "neos_begruendung": null
+  },
+  {
+   "gesamt_nr": 63,
+   "id": "4.23",
+   "thema": 4,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "Ja",
+    "FPÖ": "o/mV",
+    "Grüne": "Ja",
+    "NEOS": "Ja"
+   },
+   "mehrheit": false,
+   "neos_begruendung": null
+  },
+  {
+   "gesamt_nr": 64,
+   "id": "4.24",
+   "thema": 4,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "Ja",
+    "FPÖ": "o/mV",
+    "Grüne": "Ja",
+    "NEOS": "Ja"
+   },
+   "mehrheit": false,
+   "neos_begruendung": null
+  },
+  {
+   "gesamt_nr": 65,
+   "id": "5.1",
+   "thema": 5,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "Ja",
+    "FPÖ": "Ja",
+    "Grüne": "Ja",
+    "NEOS": "Ja"
+   },
+   "mehrheit": true,
+   "neos_begruendung": null
+  },
+  {
+   "gesamt_nr": 66,
+   "id": "5.2",
+   "thema": 5,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "Ja",
+    "FPÖ": "Ja",
+    "Grüne": "Nein",
+    "NEOS": "Ja"
+   },
+   "mehrheit": false,
+   "neos_begruendung": null
+  },
+  {
+   "gesamt_nr": 67,
+   "id": "5.3",
+   "thema": 5,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "Ja",
+    "FPÖ": "Ja",
+    "Grüne": "Ja",
+    "NEOS": "Ja"
+   },
+   "mehrheit": true,
+   "neos_begruendung": null
+  },
+  {
+   "gesamt_nr": 68,
+   "id": "5.4",
+   "thema": 5,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "Ja",
+    "FPÖ": "Ja",
+    "Grüne": "Ja",
+    "NEOS": "Ja"
+   },
+   "mehrheit": true,
+   "neos_begruendung": null
+  },
+  {
+   "gesamt_nr": 69,
+   "id": "5.5",
+   "thema": 5,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "o/mV",
+    "FPÖ": "Ja",
+    "Grüne": "Ja",
+    "NEOS": "Ja"
+   },
+   "mehrheit": false,
+   "neos_begruendung": null
+  },
+  {
+   "gesamt_nr": 70,
+   "id": "5.6",
+   "thema": 5,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "Ja",
+    "FPÖ": "Ja",
+    "Grüne": "Ja",
+    "NEOS": "Ja"
+   },
+   "mehrheit": true,
+   "neos_begruendung": null
+  },
+  {
+   "gesamt_nr": 71,
+   "id": "5.7",
+   "thema": 5,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "o/mV",
+    "FPÖ": "o/mV",
+    "Grüne": "Nein",
+    "NEOS": "o/mV"
+   },
+   "mehrheit": false,
+   "neos_begruendung": "Wir teilen die Intention, Regelungen anzudenken, die eine möglichst unabhängige Ausübung dieser Leitungsfunktion ermöglichen. Zudem begrüßen wir die Einführung von Unvereinbarkeits- bzw Abkühlregelungen. Allerdings halten wir die (Minimal-)Dauer einer Leitungsfunktion beim ORF von zwölf Jahren für zu lang angesetzt."
+  },
+  {
+   "gesamt_nr": 72,
+   "id": "5.8",
+   "thema": 5,
+   "positionen": {
+    "ÖVP": "o/mV",
+    "SPÖ": "Ja",
+    "FPÖ": "o/mV",
+    "Grüne": "Ja",
+    "NEOS": "Ja"
+   },
+   "mehrheit": false,
+   "neos_begruendung": null
+  }
+ ]
+}
