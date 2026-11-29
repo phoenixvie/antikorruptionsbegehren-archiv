@@ -47,4 +47,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://wufood.at/antikorruptionsbegehren-archiv/sitemap.xml
+Sitemap: https://antikorruptionsbegehren-archiv.at/sitemap.xml
