@@ -1,5 +1,10 @@
 {
   "repo_url": "https://github.com/phoenixvie/antikorruptionsbegehren-archiv",
   "site_url": "https://antikorruptionsbegehren-archiv.at/",
-  "cname": "antikorruptionsbegehren-archiv.at"
+  "cname": "antikorruptionsbegehren-archiv.at",
+  "impressum": {
+    "name": "Marco Hans",
+    "ort": "Wien",
+    "email": "campusmenue@gmail.com"
+  }
 }

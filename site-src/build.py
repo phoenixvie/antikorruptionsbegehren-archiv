@@ -66,6 +66,7 @@ REPO_URL = "https://github.com/"  # aus site-src/config.json
 SITE_URL = "https://example.org/"  # aus site-src/config.json, mit abschließendem /
 PAGES = []  # (pfad, lastmod, priority) für sitemap.xml
 CNAME = None
+IMPRESSUM = None
 BUILD_DATE = datetime.date.today().isoformat()
 e = lambda s: html.escape(str(s), quote=True)
 
@@ -154,12 +155,13 @@ def page(path, title, body, desc, current=None, jsonld=None, og_type="website", 
    </div>
    <div><h4>Inhalte</h4><ul><li><a href="{r}forderungen.html">Die 72 Forderungen</a></li><li><a href="{r}parteien.html">Parteien-Check</a></li><li><a href="{r}chronik.html">Chronik &amp; Presse</a></li><li><a href="{r}material.html">Dokumente &amp; Videos</a></li></ul></div>
    <div><h4>Hintergrund</h4><ul><li><a href="{r}menschen.html">Proponent:innen</a></li><li><a href="{r}ergebnis.html">Ergebnis &amp; Bilanz</a></li><li><a href="{r}ueber.html#quellen">Quellen</a></li></ul></div>
-   <div><h4>Archiv</h4><ul><li><a href="{r}ueber.html">Über dieses Archiv</a></li><li><a href="{r}ueber.html#rechte">Rechte &amp; Hinweise</a></li><li><a href="{r}ueber.html#fehlt">Was noch fehlt</a></li></ul></div>
+   <div><h4>Archiv</h4><ul><li><a href="{r}ueber.html">Über dieses Archiv</a></li><li><a href="{r}ueber.html#rechte">Rechte &amp; Hinweise</a></li><li><a href="{r}ueber.html#fehlt">Was noch fehlt</a></li><li><a href="{r}impressum.html">Impressum &amp; Datenschutz</a></li></ul></div>
   </div>
   <div class="foot-bottom">
    <span>{icon("nocookie")}Keine Cookies, kein Tracking</span>
    <span>{icon("lock")}Videos laden erst nach Klick</span>
    <span>{icon("archive")}Inhalte 2021–2023, ergänzt um die Bilanz vom Juni 2026</span>
+   <span><a href="{r}impressum.html">Impressum &amp; Datenschutz</a></span>
    <button class="theme-switch" type="button" data-theme-switch>Hell/Dunkel</button>
   </div>
  </div>
@@ -905,7 +907,7 @@ def build_ueber():
   <p>Alle Texte sind im Wortlaut übernommen und mit ihrer Quelle verlinkt. Zusammenfassungen und Überschriften auf dieser Website sind als solche erkennbar.</p>
   <h2 id="rechte">Rechte &amp; Hinweise</h2>
   <p>Der Text des Volksbegehrens und die Parlamentsdokumente sind amtliche Werke. Die Presseaussendungen, Zitate, die Infografik und die Videos stammen vom Volksbegehren; die Rechte liegen bei den jeweiligen Urheberinnen und Urhebern. Sie werden hier nicht kommerziell und zu Dokumentationszwecken wiedergegeben.</p>
-  <p>Wer an Inhalten Rechte hat und eine Änderung oder Entfernung wünscht, möge sich bitte über das <a href="{REPO_URL}" rel="noopener">GitHub-Projekt</a> melden. Das wird umgehend umgesetzt.</p>
+  <p>Wer an Inhalten Rechte hat und eine Änderung oder Entfernung wünscht, möge sich bitte über die Adresse im <a href="impressum.html">Impressum</a> melden. Das wird umgehend umgesetzt.</p>
   <h2 id="fehlt">Was noch fehlt</h2>
   <ul>
    <li>Die <strong>schriftlichen Begleitschreiben von ÖVP, SPÖ, FPÖ und Grünen</strong> zum Parteien-Check. Ihre Positionen zu allen 72 Forderungen sind über die wiedergefundene Detailtabelle erhalten; nur die Begründungstexte fehlen.</li>
@@ -931,21 +933,59 @@ def build_ueber():
 </div></section>'''
     page("ueber.html", "Über dieses Archiv", body, "Über dieses inoffizielle Archiv des Antikorruptionsvolksbegehrens: Quellen, Rechte, was noch fehlt.", "ueber.html")
 
+def build_impressum():
+    i = IMPRESSUM
+    mail = e(i["email"]).replace("@", "&#64;")
+    body = page_hero("Rechtliches", "Impressum &amp; Datenschutz", "Offenlegung nach § 25 Mediengesetz und Informationen zum Datenschutz nach Art. 13 DSGVO.") + f'''
+<section class="band"><div class="wrap two-col">
+ <div class="prose-col prose">
+  <h2 id="impressum">Impressum und Offenlegung</h2>
+  <p><strong>Medieninhaber, Herausgeber und für den Inhalt verantwortlich:</strong><br>{e(i["name"])}<br>{e(i["ort"])}, Österreich<br>E-Mail: {mail}</p>
+  <p><strong>Art des Angebots:</strong> Private, nicht kommerzielle Website ohne Werbung und ohne Einnahmen. Sie wird von einer Privatperson betrieben; es bestehen keine Beteiligungen an Medienunternehmen.</p>
+  <p><strong>Grundlegende Richtung:</strong> Dieses Archiv dokumentiert das österreichische „Rechtsstaat &amp; Anti-Korruptionsvolksbegehren“ (2021–2023): seine Forderungen, die Positionen der Parlamentsparteien, die parlamentarische Behandlung und den Stand der Umsetzung. Es ist unabhängig von Parteien und wird nicht von den Initiatorinnen und Initiatoren des Volksbegehrens betrieben.</p>
+  <h3>Inhalte und Rechte</h3>
+  <p>Die wiedergegebenen Texte stammen aus öffentlichen Quellen und sind jeweils mit ihrer Quelle gekennzeichnet (<a href="ueber.html#quellen">Quellen</a>). Die Rechte an Presseaussendungen, Zitaten, Grafiken und Videos liegen bei den jeweiligen Urheberinnen und Urhebern. Wer Rechte an Inhalten hat und eine Änderung oder Entfernung wünscht, schreibt bitte an die oben genannte Adresse; das wird umgehend erledigt.</p>
+  <h3>Haftung für Links</h3>
+  <p>Diese Website verweist auf Seiten Dritter (Parlament, APA-OTS, Internet Archive, Medien). Für deren Inhalte sind ausschließlich die jeweiligen Betreiber verantwortlich. Zum Zeitpunkt der Verlinkung waren keine Rechtsverstöße erkennbar.</p>
+  <h3>Erklärvideo</h3>
+  <p>Das Erklärvideo wurde für dieses Archiv erstellt. Sprecherstimme und Musik sind KI-generiert.</p>
+ </div>
+ <div class="prose-col prose">
+  <h2 id="datenschutz">Datenschutz</h2>
+  <p><strong>Verantwortlicher:</strong> {e(i["name"])}, {e(i["ort"])}, {mail}</p>
+  <p><strong>Kurz gesagt:</strong> Diese Website setzt keine Cookies, verwendet keine Analyse- oder Werbedienste und hat keine Formulare. Schriften, Bilder und das Erklärvideo werden von dieser Website selbst geladen.</p>
+  <h3>Hosting</h3>
+  <p>Die Website wird über GitHub Pages ausgeliefert (GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA). Beim Aufruf verarbeitet GitHub technisch notwendige Daten, insbesondere die IP-Adresse, Zeitpunkt, aufgerufene Seite und Browserangaben, um die Seite auszuliefern und den Betrieb abzusichern. Rechtsgrundlage ist das berechtigte Interesse an einem sicheren und zuverlässigen Betrieb (Art. 6 Abs. 1 lit. f DSGVO). Dabei können Daten in die USA übermittelt werden; GitHub ist nach dem EU-US Data Privacy Framework zertifiziert. Der Betreiber dieser Website hat keinen Zugriff auf diese Zugriffsdaten. Näheres: <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">Datenschutzerklärung von GitHub</a>.</p>
+  <h3>YouTube-Videos</h3>
+  <p>Auf der Seite „Dokumente“ sind Videos des Volksbegehrens eingebunden. Sie werden erst geladen, wenn du ein Video anklickst. Erst dann wird eine Verbindung zu YouTube (Google Ireland Ltd.) im erweiterten Datenschutzmodus hergestellt, und YouTube erhält unter anderem deine IP-Adresse. Rechtsgrundlage ist deine Einwilligung durch den Klick (Art. 6 Abs. 1 lit. a DSGVO).</p>
+  <h3>Speicherung im Browser</h3>
+  <p>Wenn du zwischen heller und dunkler Darstellung umschaltest, merkt sich dein Browser diese Wahl lokal. Diese Angabe wird nicht übertragen.</p>
+  <h3>Links zu anderen Websites</h3>
+  <p>Beim Anklicken externer Links gelten die Datenschutzbestimmungen der jeweiligen Anbieter.</p>
+  <h3>Kontakt per E-Mail</h3>
+  <p>Wenn du eine E-Mail schreibst, werden deine Angaben nur zur Bearbeitung deines Anliegens verwendet und danach gelöscht, sofern keine Aufbewahrungspflicht besteht.</p>
+  <h3>Deine Rechte</h3>
+  <p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch. Du kannst dich außerdem bei der <a href="https://www.dsb.gv.at/" rel="noopener">österreichischen Datenschutzbehörde</a> beschweren.</p>
+  <p class="muted small">Stand: {datum(BUILD_DATE)}</p>
+ </div>
+</div></section>'''
+    page("impressum.html", "Impressum & Datenschutz", body, "Impressum, Offenlegung nach § 25 Mediengesetz und Datenschutzerklärung des Antikorruptionsbegehren-Archivs.", priority="0.3")
+
 def build_404():
     body = page_hero("404", "Diese Seite gibt es nicht (mehr).", 'Vielleicht hilft die <a href="index.html">Startseite</a> oder die <a href="forderungen.html">Liste der Forderungen</a>.')
     page("404.html", "Nicht gefunden", body, "Seite nicht gefunden.", noindex=True)
 
 def main():
-    global REPO_URL, SITE_URL, CNAME
+    global REPO_URL, SITE_URL, CNAME, IMPRESSUM
     cfg = ROOT / "site-src/config.json"
     if cfg.exists():
         c = json.loads(cfg.read_text())
-        REPO_URL = c["repo_url"]; SITE_URL = c["site_url"].rstrip("/") + "/"; CNAME = c.get("cname")
+        IMPRESSUM = c["impressum"]; REPO_URL = c["repo_url"]; SITE_URL = c["site_url"].rstrip("/") + "/"; CNAME = c.get("cname")
     shutil.copytree(SRC / "assets", OUT / "assets", dirs_exist_ok=True)
     (OUT / ".nojekyll").write_text("")
     build_index(); build_forderungen(); build_parteien(); build_chronik(); build_presse()
     build_beitraege(); build_material()
-    build_menschen(); build_ergebnis(); build_ueber(); build_forderung_pages(); build_404()
+    build_menschen(); build_ergebnis(); build_ueber(); build_forderung_pages(); build_impressum(); build_404()
     build_seo_files()
     n = len(list(OUT.rglob("*.html")))
     print(f"{n} Seiten nach {OUT} geschrieben")
