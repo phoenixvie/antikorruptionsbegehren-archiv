@@ -60,6 +60,17 @@ Sitzverteilung) und decken sich mit dem NEOS-Brief (Begründungen genau zu den 6
 
 ## Erklärvideo
 
-`video/` enthält alles, um das Erklärvideo neu zu erzeugen: `szenen.json` (Sprechertext und Zeitachse),
-`build_video.py hoch|quer` (Animation als HTML), `render.cjs` (Einzelbilder mit Playwright), `audio/` (Sprecherstimme je Szene
-und Musik, beides mit ElevenLabs erzeugt). Zusammengesetzt wird mit ffmpeg. Die fertigen Dateien liegen in `site-src/assets/video/`.
+`video/` enthält alles, um das Erklärvideo neu zu erzeugen:
+
+```bash
+python3 video/sprecher.py          # Sprecherstimme je Szene (ElevenLabs), mehrere Takes, automatisch geprüft -> szenen.json
+python3 video/mix_audio.py         # Stimme + Musik -> audio/mix.wav
+python3 video/build_video.py quer  # Animation als HTML (auch: hoch)
+node video/render.cjs video/video-quer.html /tmp/frames 1920 1080 25
+ffmpeg -framerate 25 -i /tmp/frames/%05d.jpg -i video/audio/mix.wav -c:v libx264 -crf 21 -pix_fmt yuv420p -c:a aac -shortest out.mp4
+```
+
+Qualitätssicherung der Stimme: Jeder Take wird zweifach geprüft – mit Whisper (stimmen die Wörter?) und mit einem
+lautgetreuen wav2vec2-Modell (ist jede Zahl sauber ausgesprochen?). Zahlen stehen im Sprechertext ausgeschrieben, weil das
+Sprachmodell Ziffern, vor allem Jahreszahlen, sonst verschleift. Die Einblendungen sind an die gemessenen Wortzeiten gekoppelt.
+Benötigt: `faster-whisper`, `torch`, `transformers`, Playwright, ffmpeg. Fertige Dateien: `site-src/assets/video/`.

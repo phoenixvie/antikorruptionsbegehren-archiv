@@ -210,23 +210,27 @@ FAQ = [
   "Nein. Das Antikorruptionsbegehren-Archiv ist eine inoffizielle, private Sammlung. Die ursprüngliche Website antikorruptionsbegehren.at wurde Ende April 2023 geschlossen. Alle Texte stammen aus öffentlichen Quellen wie dem Parlament, APA-OTS und dem Internet Archive und sind mit ihrer Quelle verlinkt."),
 ]
 VIDEO_OK = (SRC / "assets/video/erklaervideo-querformat.mp4").exists()
+def _video_sek():
+    p = ROOT / "video/szenen.json"
+    return round(json.loads(p.read_text(encoding="utf-8"))[-1]["ende"]) if p.exists() else 0
+VIDEO_SEK = _video_sek()
 def _transkript():
     p = ROOT / "video/transkript.txt"
     return [l for l in p.read_text(encoding="utf-8").splitlines() if l.strip()] if p.exists() else []
 def video_ld():
-    return {"@type": "VideoObject", "name": "Das Antikorruptionsvolksbegehren in 76 Sekunden erklärt",
+    return {"@type": "VideoObject", "name": f"Das Antikorruptionsvolksbegehren in {VIDEO_SEK} Sekunden erklärt",
             "description": "Erklärvideo zum österreichischen Rechtsstaat & Anti-Korruptionsvolksbegehren: 72 Forderungen, 307.629 Unterschriften, Positionen der Parteien und die Umsetzungsbilanz bis 2026.",
-            "thumbnailUrl": SITE_URL + "assets/video/erklaervideo-poster.jpg", "uploadDate": "2026-11-29", "duration": "PT1M16S",
+            "thumbnailUrl": SITE_URL + "assets/video/erklaervideo-poster.jpg", "uploadDate": "2026-11-29", "duration": f"PT{VIDEO_SEK // 60}M{VIDEO_SEK % 60}S",
             "contentUrl": SITE_URL + "assets/video/erklaervideo-querformat.mp4", "inLanguage": "de-AT", "transcript": " ".join(_transkript())}
 def video_html():
     if not VIDEO_OK: return ""
     tr = "".join(f"<p>{e(l)}</p>" for l in _transkript())
     return f'''<section class="band band-soft" id="video" style="padding:56px 0"><div class="wrap video-row">
- <div class="video-box"><video controls preload="none" playsinline poster="assets/video/erklaervideo-poster.jpg" width="1920" height="1080" aria-label="Erklärvideo: Das Antikorruptionsvolksbegehren in 76 Sekunden">
+ <div class="video-box"><video controls preload="none" playsinline poster="assets/video/erklaervideo-poster.jpg" width="1920" height="1080" aria-label="Erklärvideo: Das Antikorruptionsvolksbegehren in {VIDEO_SEK} Sekunden">
   <source src="assets/video/erklaervideo-querformat.mp4" type="video/mp4">
   <a href="assets/video/erklaervideo-querformat.mp4">Video ansehen (MP4)</a></video></div>
  <div>
-  <span class="eyebrow">Erklärvideo · 76 Sekunden</span>
+  <span class="eyebrow">Erklärvideo · {VIDEO_SEK} Sekunden</span>
   <h2>Das Volksbegehren kurz erklärt</h2>
   <p>Wer dahinterstand, was gefordert wurde, wie die Parteien dazu standen und was bis 2026 umgesetzt ist. Mit Untertiteln, auch ohne Ton verständlich.</p>
   <p class="small"><a href="assets/video/erklaervideo-hochformat.mp4">Hochformat (9:16) für Social Media</a></p>

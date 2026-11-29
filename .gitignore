@@ -1,5 +1,6 @@
 video/out/
 video/audio/proc/
+video/audio/takes/
 video/audio/*.wav
 video/audio/stimme.mp3
 video/audio/musik.log

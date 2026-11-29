@@ -1,0 +1,58 @@
+{
+ "s1": {
+  "take": "s1_t1.mp3",
+  "seed": 1017,
+  "ok": true,
+  "uebereinstimmung": 1.0,
+  "p_min": 0.87,
+  "gehoert": "österreich im jahr zweitausendeinundzwanzig zwölf bürgerinnen und bürger darunter eine frühere präsidentin des obersten gerichtshofs und ein früherer rechnungshofpräsident sagen wir wollen nicht länger zusehen"
+ },
+ "s2": {
+  "take": "s2_t1.mp3",
+  "seed": 2017,
+  "ok": true,
+  "uebereinstimmung": 1.0,
+  "p_min": 0.71,
+  "gehoert": "sie starten das rechtsstaat und antikorruptionsvolksbegehren mit zweiundsiebzig konkreten forderungen für anstand in der politik eine unabhängige justiz mehr transparenz und freie medien"
+ },
+ "s3": {
+  "take": "s3_t0.mp3",
+  "seed": 3000,
+  "ok": true,
+  "uebereinstimmung": 1.0,
+  "p_min": 0.86,
+  "gehoert": "im mai zweitausendzweiundzwanzig unterschreiben dreihundert-siebentausend sechshundertneunundzwanzig menschen"
+ },
+ "s4": {
+  "take": "s4_t1.mp3",
+  "seed": 4017,
+  "ok": true,
+  "uebereinstimmung": 0.993,
+  "p_min": 0.84,
+  "gehoert": "und die parteien übereinstimmung mit den forderungen s-pö siebenundneunzig prozent neors vierundneunzig grünenneunzig fpö zweiundsiebzig övp einundfünfzig"
+ },
+ "s5": {
+  "take": "s5_t1.mp3",
+  "seed": 5017,
+  "ok": true,
+  "uebereinstimmung": 1.0,
+  "p_min": 1.0,
+  "gehoert": "anfang zweitausenddreiundzwanzig nimmt der nationalrat das volksbegehren zur kenntnis"
+ },
+ "s6": {
+  "take": "s6_t0.mp3",
+  "seed": 6000,
+  "ok": true,
+  "uebereinstimmung": 1.0,
+  "p_min": 0.94,
+  "gehoert": "fünf jahre später ziehen die initiatoren bilanz nur fünf forderungen sind vollständig umgesetzt dreiunddreissig teilweise vierunddreissig gar nicht"
+ },
+ "s7": {
+  "take": "s7_t0.mp3",
+  "seed": 7002,
+  "ok": true,
+  "uebereinstimmung": 1.0,
+  "p_min": 0.87,
+  "gehoert": "alle forderungen der parteiencheck und die bilanz im archiv auf antikorruptionsbegehren archivpunkt a te"
+ }
+}

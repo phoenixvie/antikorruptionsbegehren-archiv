@@ -1,52 +1,517 @@
 [
  {
   "id": "s1",
-  "text": "Österreich, 2021. Zwölf Bürgerinnen und Bürger, darunter eine frühere Präsidentin des Obersten Gerichtshofs und ein früherer Rechnungshofpräsident, sagen: Wir wollen nicht länger zusehen.",
-  "dauer": 14.38,
+  "text": "Österreich, im Jahr zweitausendeinundzwanzig. Zwölf Bürgerinnen und Bürger, darunter eine frühere Präsidentin des Obersten Gerichtshofs und ein früherer Rechnungshofpräsident, sagen: Wir wollen nicht länger zusehen.",
+  "cap": "Österreich, im Jahr 2021. Zwölf Bürgerinnen und Bürger, darunter eine frühere Präsidentin des Obersten Gerichtshofs und ein früherer Rechnungshofpräsident, sagen: Wir wollen nicht länger zusehen.",
+  "dauer": 14.93,
   "start": 0.0,
-  "voice_at": 0.5
+  "voice_at": 0.5,
+  "woerter": [
+   {
+    "w": "Österreich",
+    "t": 0.5
+   },
+   {
+    "w": "im",
+    "t": 0.98
+   },
+   {
+    "w": "Jahr",
+    "t": 1.46
+   },
+   {
+    "w": "2021.",
+    "t": 1.64
+   },
+   {
+    "w": "Zwölf",
+    "t": 3.34
+   },
+   {
+    "w": "Bürgerinnen",
+    "t": 4.18
+   },
+   {
+    "w": "und",
+    "t": 4.7
+   },
+   {
+    "w": "Bürger,",
+    "t": 4.9
+   },
+   {
+    "w": "darunter",
+    "t": 5.6
+   },
+   {
+    "w": "eine",
+    "t": 6.24
+   },
+   {
+    "w": "frühere",
+    "t": 6.44
+   },
+   {
+    "w": "Präsidentin",
+    "t": 6.86
+   },
+   {
+    "w": "des",
+    "t": 7.6
+   },
+   {
+    "w": "obersten",
+    "t": 8.08
+   },
+   {
+    "w": "Gerichtshofs",
+    "t": 8.5
+   },
+   {
+    "w": "und",
+    "t": 9.14
+   },
+   {
+    "w": "ein",
+    "t": 9.9
+   },
+   {
+    "w": "früherer",
+    "t": 10.24
+   },
+   {
+    "w": "Rechnungshofpräsident,",
+    "t": 10.72
+   },
+   {
+    "w": "sagen,",
+    "t": 11.96
+   },
+   {
+    "w": "wir",
+    "t": 12.96
+   },
+   {
+    "w": "wollen",
+    "t": 13.62
+   },
+   {
+    "w": "nicht",
+    "t": 13.98
+   },
+   {
+    "w": "länger",
+    "t": 14.16
+   },
+   {
+    "w": "zusehen.",
+    "t": 14.4
+   }
+  ]
  },
  {
   "id": "s2",
-  "text": "Sie starten das Rechtsstaat- und Anti-Korruptionsvolksbegehren. Mit zweiundsiebzig konkreten Forderungen: für Anstand in der Politik, eine unabhängige Justiz, mehr Transparenz und freie Medien.",
-  "dauer": 12.82,
-  "start": 15.58,
-  "voice_at": 16.08
+  "text": "Sie starten das Rechtsstaat- und Antikorruptionsvolksbegehren. Mit zweiundsiebzig konkreten Forderungen: für Anstand in der Politik, eine unabhängige Justiz, mehr Transparenz und freie Medien.",
+  "cap": "Sie starten das Rechtsstaat- und Anti-Korruptionsvolksbegehren. Mit 72 konkreten Forderungen: für Anstand in der Politik, eine unabhängige Justiz, mehr Transparenz und freie Medien.",
+  "dauer": 12.65,
+  "start": 16.13,
+  "voice_at": 16.63,
+  "woerter": [
+   {
+    "w": "Sie",
+    "t": 0.5
+   },
+   {
+    "w": "starten",
+    "t": 0.64
+   },
+   {
+    "w": "das",
+    "t": 1.0
+   },
+   {
+    "w": "Rechtsstaat",
+    "t": 1.16
+   },
+   {
+    "w": "und",
+    "t": 1.9
+   },
+   {
+    "w": "Antikorruptionsvolksbegehren",
+    "t": 2.36
+   },
+   {
+    "w": "mit",
+    "t": 4.12
+   },
+   {
+    "w": "72",
+    "t": 4.66
+   },
+   {
+    "w": "konkreten",
+    "t": 5.42
+   },
+   {
+    "w": "Forderungen",
+    "t": 6.02
+   },
+   {
+    "w": "für",
+    "t": 6.58
+   },
+   {
+    "w": "Anstand",
+    "t": 7.1
+   },
+   {
+    "w": "in",
+    "t": 7.6
+   },
+   {
+    "w": "der",
+    "t": 7.78
+   },
+   {
+    "w": "Politik,",
+    "t": 7.86
+   },
+   {
+    "w": "eine",
+    "t": 8.58
+   },
+   {
+    "w": "unabhängige",
+    "t": 8.94
+   },
+   {
+    "w": "Justiz,",
+    "t": 9.68
+   },
+   {
+    "w": "mehr",
+    "t": 10.6
+   },
+   {
+    "w": "Transparenz",
+    "t": 10.8
+   },
+   {
+    "w": "und",
+    "t": 11.5
+   },
+   {
+    "w": "freie",
+    "t": 11.74
+   },
+   {
+    "w": "Medien.",
+    "t": 12.3
+   }
+  ]
  },
  {
   "id": "s3",
-  "text": "Im Mai 2022 unterschreiben dreihundertsiebentausend sechshundertneunundzwanzig Menschen.",
-  "dauer": 6.05,
-  "start": 29.6,
-  "voice_at": 30.1
+  "text": "Im Mai zweitausendzweiundzwanzig unterschreiben dreihundertsiebentausend sechshundertneunundzwanzig Menschen.",
+  "cap": "Im Mai 2022 unterschreiben 307.629 Menschen.",
+  "dauer": 8.75,
+  "start": 29.98,
+  "voice_at": 30.48,
+  "woerter": [
+   {
+    "w": "Im",
+    "t": 0.5
+   },
+   {
+    "w": "Mai",
+    "t": 0.68
+   },
+   {
+    "w": "2022",
+    "t": 0.88
+   },
+   {
+    "w": "unterschreiben",
+    "t": 2.36
+   },
+   {
+    "w": "307",
+    "t": 4.28
+   },
+   {
+    "w": ".629",
+    "t": 5.28
+   },
+   {
+    "w": "Menschen.",
+    "t": 7.46
+   }
+  ]
  },
  {
   "id": "s4",
   "text": "Und die Parteien? Übereinstimmung mit den Forderungen: SPÖ siebenundneunzig Prozent, NEOS vierundneunzig, Grüne neunzig, FPÖ zweiundsiebzig, ÖVP einundfünfzig.",
-  "dauer": 11.98,
-  "start": 36.85,
-  "voice_at": 37.35
+  "cap": "Und die Parteien? Übereinstimmung mit den Forderungen: SPÖ 97 %, NEOS 94, Grüne 90, FPÖ 72, ÖVP 51.",
+  "dauer": 14.04,
+  "start": 39.94,
+  "voice_at": 40.44,
+  "woerter": [
+   {
+    "w": "Und",
+    "t": 0.5
+   },
+   {
+    "w": "die",
+    "t": 0.68
+   },
+   {
+    "w": "Parteien,",
+    "t": 0.8
+   },
+   {
+    "w": "Übereinstimmung",
+    "t": 1.58
+   },
+   {
+    "w": "mit",
+    "t": 2.46
+   },
+   {
+    "w": "den",
+    "t": 2.66
+   },
+   {
+    "w": "Forderungen",
+    "t": 2.8
+   },
+   {
+    "w": "SPÖ",
+    "t": 3.46
+   },
+   {
+    "w": "97%,",
+    "t": 4.52
+   },
+   {
+    "w": "NEOS",
+    "t": 6.42
+   },
+   {
+    "w": "94,",
+    "t": 7.28
+   },
+   {
+    "w": "Grüne",
+    "t": 8.66
+   },
+   {
+    "w": "90,",
+    "t": 9.12
+   },
+   {
+    "w": "FPÖ",
+    "t": 10.06
+   },
+   {
+    "w": "72,",
+    "t": 10.64
+   },
+   {
+    "w": "ÖVP",
+    "t": 12.2
+   },
+   {
+    "w": "51.",
+    "t": 12.96
+   }
+  ]
  },
  {
   "id": "s5",
-  "text": "Anfang 2023 nimmt der Nationalrat das Volksbegehren zur Kenntnis.",
-  "dauer": 4.81,
-  "start": 50.03,
-  "voice_at": 50.53
+  "text": "Anfang zweitausenddreiundzwanzig nimmt der Nationalrat das Volksbegehren zur Kenntnis.",
+  "cap": "Anfang 2023 nimmt der Nationalrat das Volksbegehren zur Kenntnis.",
+  "dauer": 5.66,
+  "start": 55.18,
+  "voice_at": 55.68,
+  "woerter": [
+   {
+    "w": "Anfang",
+    "t": 0.5
+   },
+   {
+    "w": "2023",
+    "t": 0.78
+   },
+   {
+    "w": "nimmt",
+    "t": 1.66
+   },
+   {
+    "w": "der",
+    "t": 2.66
+   },
+   {
+    "w": "Nationalrat",
+    "t": 2.9
+   },
+   {
+    "w": "das",
+    "t": 3.68
+   },
+   {
+    "w": "Volksbegehren",
+    "t": 3.98
+   },
+   {
+    "w": "zur",
+    "t": 4.68
+   },
+   {
+    "w": "Kenntnis.",
+    "t": 5.02
+   }
+  ]
  },
  {
   "id": "s6",
   "text": "Fünf Jahre später ziehen die Initiatoren Bilanz: Nur fünf Forderungen sind vollständig umgesetzt, dreiunddreißig teilweise, vierunddreißig gar nicht.",
-  "dauer": 8.95,
-  "start": 56.04,
-  "voice_at": 56.54
+  "cap": "Fünf Jahre später ziehen die Initiatoren Bilanz: Nur 5 Forderungen sind vollständig umgesetzt, 33 teilweise, 34 gar nicht.",
+  "dauer": 9.95,
+  "start": 62.04,
+  "voice_at": 62.54,
+  "woerter": [
+   {
+    "w": "Fünf",
+    "t": 0.5
+   },
+   {
+    "w": "Jahre",
+    "t": 0.8
+   },
+   {
+    "w": "später",
+    "t": 1.02
+   },
+   {
+    "w": "ziehen",
+    "t": 1.48
+   },
+   {
+    "w": "die",
+    "t": 2.12
+   },
+   {
+    "w": "Initiatoren",
+    "t": 2.3
+   },
+   {
+    "w": "Bilanz.",
+    "t": 2.84
+   },
+   {
+    "w": "Nur",
+    "t": 3.78
+   },
+   {
+    "w": "fünf",
+    "t": 4.14
+   },
+   {
+    "w": "Forderungen",
+    "t": 4.44
+   },
+   {
+    "w": "sind",
+    "t": 5.04
+   },
+   {
+    "w": "vollständig",
+    "t": 5.58
+   },
+   {
+    "w": "umgesetzt.",
+    "t": 6.38
+   },
+   {
+    "w": "33",
+    "t": 7.34
+   },
+   {
+    "w": "teilweise,",
+    "t": 7.76
+   },
+   {
+    "w": "34",
+    "t": 8.66
+   },
+   {
+    "w": "gar",
+    "t": 9.2
+   },
+   {
+    "w": "nicht.",
+    "t": 9.72
+   }
+  ]
  },
  {
   "id": "s7",
-  "text": "Alle Forderungen, der Parteien-Check und die Bilanz: im Archiv, auf antikorruptionsbegehren-archiv punkt a t.",
-  "dauer": 7.11,
-  "start": 66.19,
-  "voice_at": 66.69,
-  "ende": 76.0
+  "text": "Alle Forderungen, der Parteien-Check und die Bilanz: im Archiv, auf antikorruptionsbegehren-archiv Punkt, A, Te.",
+  "cap": "Alle Forderungen, der Parteien-Check und die Bilanz: im Archiv, auf antikorruptionsbegehren-archiv.at",
+  "dauer": 7.04,
+  "start": 73.18,
+  "voice_at": 73.68,
+  "woerter": [
+   {
+    "w": "Alle",
+    "t": 0.5
+   },
+   {
+    "w": "Forderungen,",
+    "t": 0.66
+   },
+   {
+    "w": "der",
+    "t": 1.32
+   },
+   {
+    "w": "Parteiencheck",
+    "t": 1.34
+   },
+   {
+    "w": "und",
+    "t": 1.9
+   },
+   {
+    "w": "die",
+    "t": 2.08
+   },
+   {
+    "w": "Bilanz",
+    "t": 2.18
+   },
+   {
+    "w": "im",
+    "t": 2.62
+   },
+   {
+    "w": "Archiv",
+    "t": 3.2
+   },
+   {
+    "w": "auf",
+    "t": 3.7
+   },
+   {
+    "w": "antikorruptionsbegehrenarchiv",
+    "t": 4.2
+   },
+   {
+    "w": ".ate.",
+    "t": 5.66
+   }
+  ],
+  "ende": 82.93
  }
 ]

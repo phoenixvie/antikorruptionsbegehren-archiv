@@ -20,14 +20,12 @@ SZ = json.loads((V / "szenen.json").read_text(encoding="utf-8"))
 TOTAL = SZ[-1]["ende"]
 fnt = lambda f: "data:font/woff2;base64," + base64.b64encode((ROOT / "site-src/assets/fonts" / f).read_bytes()).decode()
 
-# Untertitel-Text (Zahlen als Ziffern); gesprochen wird der Text aus szenen.json
-CAP_TEXT = {
- "s2": "Sie starten das Rechtsstaat- und Anti-Korruptionsvolksbegehren. Mit 72 konkreten Forderungen: für Anstand in der Politik, eine unabhängige Justiz, mehr Transparenz und freie Medien.",
- "s3": "Im Mai 2022 unterschreiben 307.629 Menschen.",
- "s4": "Und die Parteien? Übereinstimmung mit den Forderungen: SPÖ 97 %, NEOS 94, Grüne 90, FPÖ 72, ÖVP 51.",
- "s6": "Fünf Jahre später ziehen die Initiatoren Bilanz: Nur 5 Forderungen sind vollständig umgesetzt, 33 teilweise, 34 gar nicht.",
- "s7": "Alle Forderungen, der Parteien-Check und die Bilanz: im Archiv, auf antikorruptionsbegehren-archiv.at",
-}
+S = {s["id"]: s for s in SZ}
+def at(sid, keys, default, lead=0.15, nth=0):
+    """Zeit (relativ zum Szenenbeginn), zu der ein Wort gesprochen wird – für lippensynchrone Einblendungen."""
+    ms = [w["t"] for w in S[sid].get("woerter", []) if any(w["w"].lower().startswith(k.lower()) for k in keys)]
+    return round(max(0.1, ms[nth] - lead), 2) if len(ms) > nth else default
+
 def chunks(text, maxlen):
     parts = re.split(r"(?<=[.:?!,])\s+", text)
     out, cur = [], ""
@@ -43,23 +41,36 @@ def chunks(text, maxlen):
             cut = c.rfind(" ", 0, maxlen); res.append(c[:cut]); c = c[cut+1:]
         res.append(c)
     return res
+# Untertitel: Text mit Ziffern (cap); Beginn jedes Teils an den gemessenen Wortzeiten ausgerichtet
 caps = []
 for s in SZ:
-    txt = CAP_TEXT.get(s["id"], s["text"])
-    cs = chunks(txt, 62 if QUER else 44); n = sum(len(c) for c in cs); t = s["voice_at"]
+    txt = s.get("cap", s["text"]); cs = chunks(txt, 62 if QUER else 44)
+    ws = s.get("woerter", []); total = sum(len(c.split()) for c in cs); done = 0; starts = []
     for c in cs:
-        d = s["dauer"] * len(c) / n
-        caps.append({"a": round(t, 2), "b": round(t + d, 2), "t": c}); t += d
-(V / "transkript.txt").write_text("\n".join(CAP_TEXT.get(s["id"], s["text"]) for s in SZ) + "\n", encoding="utf-8")
+        i = min(len(ws) - 1, round(done / total * len(ws))) if ws else 0
+        starts.append(s["start"] + (ws[i]["t"] if ws else 0.5 + s["dauer"] * done / total) - (0.12 if done else 0.0)); done += len(c.split())
+    ende = s["voice_at"] + s["dauer"] + 0.25
+    for j, c in enumerate(cs):
+        caps.append({"a": round(starts[j], 2), "b": round(starts[j+1] if j + 1 < len(cs) else ende, 2), "t": c})
+(V / "transkript.txt").write_text("\n".join(s.get("cap", s["text"]) for s in SZ) + "\n", encoding="utf-8")
 
 scenes = [{"id": s["id"], "a": s["start"], "b": (SZ[i+1]["start"] if i + 1 < len(SZ) else TOTAL)} for i, s in enumerate(SZ)]
 
 PROPS = ["IG", "FF", "HM", "WG", "HS", "MK", "WD", "AF", "MI", "CJ", "OS", "HS"]
-props = "".join(f'<span class="av a" data-d="{2.2 + i*0.18:.2f}">{p}</span>' for i, p in enumerate(PROPS))
+T1 = at("s1", ["zwölf", "12"], 2.2)
+props = "".join(f'<span class="av a" data-d="{T1 + i*0.16:.2f}">{p}</span>' for i, p in enumerate(PROPS))
 themes = [(1, "Anstand & Integrität", 19), (2, "Rechtsstaat", 6), (3, "Unabhängige Justiz", 15), (4, "Transparenz-Gesetze", 24), (5, "Freie Medien", 8)]
-tcards = "".join(f'<div class="tc a" data-d="{4.6 + i*1.25:.2f}"><div class="art">{THEME_ART[n]}</div><div><b>{html.escape(t)}</b><span>{c} Forderungen</span></div></div>' for i, (n, t, c) in enumerate(themes))
+TC = [at("s2", ["anstand"], 4.6), at("s2", ["anstand"], 4.6) + 0.7, at("s2", ["unabhängige", "justiz"], 7.1), at("s2", ["transparenz"], 8.4), at("s2", ["freie", "medien"], 9.6)]
+tcards = "".join(f'<div class="tc a" data-d="{TC[i]:.2f}"><div class="art">{THEME_ART[n]}</div><div><b>{html.escape(t)}</b><span>{c} Forderungen</span></div></div>' for i, (n, t, c) in enumerate(themes))
 parties = [("SPÖ", 97.2), ("NEOS", 94.4), ("Grüne", 89.6), ("FPÖ", 71.5), ("ÖVP", 51.4)]
-pbars = "".join(f'<div class="pb a" data-d="{2.0 + i*1.7:.2f}"><span class="pl">{p}</span><div class="tr"><div class="fi" data-w="{v}" data-d="{2.0 + i*1.7:.2f}"></div></div><span class="pv" data-count="{v}" data-dec="1" data-d="{2.0 + i*1.7:.2f}" data-dur="1.1">0</span></div>' for i, (p, v) in enumerate(parties))
+TP = [at("s4", [p], 2.0 + i*1.7) for i, (p, v) in enumerate(parties)]
+pbars = "".join(f'<div class="pb a" data-d="{TP[i]:.2f}"><span class="pl">{p}</span><div class="tr"><div class="fi" data-w="{v}" data-d="{TP[i]:.2f}"></div></div><span class="pv" data-count="{v}" data-dec="1" data-d="{TP[i]:.2f}" data-dur="1.1">0</span></div>' for i, (p, v) in enumerate(parties))
+T72 = at("s2", ["72"], 3.6)
+T3 = at("s3", ["unterschreiben"], 0.6); T3n = at("s3", ["307"], 2.0); T3e = at("s3", ["menschen"], 5.0)
+T5 = at("s5", ["nimmt"], 1.0)
+T6 = [at("s6", ["fünf", "5"], 2.4, nth=1), at("s6", ["33"], 4.2), at("s6", ["34"], 5.6)]
+T7 = at("s7", ["antikorruptionsbegehren"], 1.2, lead=0.4)
+TPILL = at("s1", ["präsidentin"], 7.0)
 
 CSS_QUER = '''
 .top{height:104px;padding:0 90px;gap:18px}.top svg{width:62px;height:62px}.top b{font-size:32px}.top span{font-size:19px;margin-top:6px}
@@ -119,11 +130,11 @@ h1{{font:700 92px/1.05 M;letter-spacing:-.02em;margin:26px 0 30px}}h2{{font:700 
  <div class="l">
   <div class="k a" data-d="0.3">Österreich · 2021</div>
   <div class="q a" data-d="0.9">„Wir wollen nicht länger zusehen.“</div>
-  <div class="lead a" data-d="1.6">12 Bürgerinnen und Bürger – aus Justiz, Rechnungshof, Politik, Wissenschaft und Medien.</div>
+  <div class="lead a" data-d="{max(0.4, T1 - 0.3):.2f}">12 Bürgerinnen und Bürger – aus Justiz, Rechnungshof, Politik, Wissenschaft und Medien.</div>
  </div>
  <div class="r">
   <div class="avs">{props}</div>
-  <div class="pill a" data-d="7.0">u. a. Irmgard Griss · Franz Fiedler · Heinz Mayer</div>
+  <div class="pill a" data-d="{TPILL:.2f}">u. a. Irmgard Griss · Franz Fiedler · Heinz Mayer</div>
  </div>
 </section>
 
@@ -131,7 +142,7 @@ h1{{font:700 92px/1.05 M;letter-spacing:-.02em;margin:26px 0 30px}}h2{{font:700 
  <div class="l">
   <div class="k a" data-d="0.2">Das Volksbegehren</div>
   <h2 class="a" data-d="0.4">Rechtsstaat &amp; Anti-Korruptions&shy;volksbegehren</h2>
-  <div class="row72 a" data-d="3.6"><span class="big n72" data-count="72" data-d="3.6" data-dur="1.2">0</span><span class="t">Forderungen<br>in 5 Themen</span></div>
+  <div class="row72 a" data-d="{T72:.2f}"><span class="big n72" data-count="72" data-d="{T72:.2f}" data-dur="1.0">0</span><span class="t">Forderungen<br>in 5 Themen</span></div>
  </div>
  <div class="r"><div class="tcs">{tcards}</div></div>
 </section>
@@ -139,15 +150,15 @@ h1{{font:700 92px/1.05 M;letter-spacing:-.02em;margin:26px 0 30px}}h2{{font:700 
 <section class="sc" id="s3">
  <div class="l">
   <div class="k a" data-d="0.2">Eintragungswoche · 2.–9. Mai 2022</div>
-  <div class="big n307 a" data-d="0.5" data-count="307629" data-dur="3.4">0</div>
-  <h2 class="a" data-d="0.8">Unterschriften</h2>
-  <div class="lead a" data-d="3.2">4,84 % aller Stimmberechtigten</div>
+  <div class="big n307 a" data-d="{T3:.2f}" data-count="307629" data-dur="{max(1.5, T3e - T3):.2f}">0</div>
+  <h2 class="a" data-d="{T3:.2f}">Unterschriften</h2>
+  <div class="lead a" data-d="{T3e:.2f}">4,84 % aller Stimmberechtigten</div>
   <div class="src a" data-d="1">Quelle: Bundeswahlbehörde, 1626 d.B., Parlament Österreich</div>
  </div>
  <div class="r">
   <div class="cmp">
-   <div class="a" data-d="1.6"><b>100.000</b><span>nötig, damit der Nationalrat ein Volksbegehren behandeln muss</span><div class="cb" data-w="32.5" data-d="1.8" style="background:#fff"></div></div>
-   <div class="a" data-d="3.0"><b>307.629</b><span>erreicht – mehr als das Dreifache</span><div class="cb" data-w="100" data-d="3.2" style="background:var(--blue)"></div></div>
+   <div class="a" data-d="{T3 + 0.4:.2f}"><b>100.000</b><span>nötig, damit der Nationalrat ein Volksbegehren behandeln muss</span><div class="cb" data-w="32.5" data-d="{T3 + 0.6:.2f}" style="background:#fff"></div></div>
+   <div class="a" data-d="{T3n:.2f}"><b>307.629</b><span>erreicht – mehr als das Dreifache</span><div class="cb" data-w="100" data-d="{T3n + 0.2:.2f}" data-dur="{max(1.2, T3e - T3n):.2f}" style="background:var(--blue)"></div></div>
   </div>
  </div>
 </section>
@@ -165,24 +176,24 @@ h1{{font:700 92px/1.05 M;letter-spacing:-.02em;margin:26px 0 30px}}h2{{font:700 
  <div class="l">
   <div class="k a" data-d="0.2">Parlament</div>
   <h1 class="a" data-d="0.4">1. Februar 2023</h1>
-  <div class="lead a" data-d="1.0">Der Nationalrat nimmt das Volksbegehren einstimmig <b>zur Kenntnis</b>.</div>
+  <div class="lead a" data-d="{T5:.2f}">Der Nationalrat nimmt das Volksbegehren einstimmig <b>zur Kenntnis</b>.</div>
   <div class="src a" data-d="1">Quelle: 1910 d.B., 197. Sitzung des Nationalrates</div>
  </div>
- <div class="r"><div class="h5 a" data-d="1.4">{THEME_ART[2]}</div></div>
+ <div class="r"><div class="h5 a" data-d="{T5 + 0.3:.2f}">{THEME_ART[2]}</div></div>
 </section>
 
 <section class="sc" id="s6">
  <div class="l">
   <div class="k a" data-d="0.2">Bilanz der Initiatoren · Juni 2026</div>
   <h1 class="a" data-d="0.4">Was ist umgesetzt?</h1>
-  <div class="stack a" data-d="0.8"><div id="st1" style="background:var(--yes)">5</div><div id="st2" style="background:var(--open)">33</div><div id="st3" style="background:#fff">34</div></div>
+  <div class="stack a" data-d="0.8"><div class="seg" data-w="{5/72*100:.3f}" data-d="{T6[0]:.2f}" style="background:var(--yes)">5</div><div class="seg" data-w="{33/72*100:.3f}" data-d="{T6[1]:.2f}" style="background:var(--open)">33</div><div class="seg" data-w="{34/72*100:.3f}" data-d="{T6[2]:.2f}" style="background:#fff">34</div></div>
   <div class="src a" data-d="1">Quelle: Pressekonferenz der Initiatoren, 24. Juni 2026 (ORF, APA)</div>
  </div>
  <div class="r">
   <div class="leg">
-   <div class="a" data-d="2.4"><i style="background:var(--yes)"></i><b>5</b> vollständig umgesetzt</div>
-   <div class="a" data-d="4.2"><i style="background:var(--open)"></i><b>33</b> teilweise</div>
-   <div class="a" data-d="5.6"><i style="background:#fff"></i><b>34</b> gar nicht</div>
+   <div class="a" data-d="{T6[0]:.2f}"><i style="background:var(--yes)"></i><b>5</b> vollständig umgesetzt</div>
+   <div class="a" data-d="{T6[1]:.2f}"><i style="background:var(--open)"></i><b>33</b> teilweise</div>
+   <div class="a" data-d="{T6[2]:.2f}"><i style="background:#fff"></i><b>34</b> gar nicht</div>
   </div>
  </div>
 </section>
@@ -191,7 +202,7 @@ h1{{font:700 92px/1.05 M;letter-spacing:-.02em;margin:26px 0 30px}}h2{{font:700 
  <div class="l">
   <div class="k a" data-d="0.2">Zum Nachlesen</div>
   <h2 class="a" data-d="0.4">Alle Forderungen, der Parteien-Check und die Bilanz</h2>
-  <div class="url a" data-d="1.2">antikorruptions&shy;begehren-archiv.at</div>
+  <div class="url a" data-d="{T7:.2f}">antikorruptions&shy;begehren-archiv.at</div>
  </div>
  <div class="r"><div class="hero a" data-d="2.0">{HERO}</div></div>
 </section>
@@ -209,9 +220,7 @@ window.seek=function(t){{
   const lt=t-s.a;
   el.querySelectorAll('.a').forEach(a=>{{const p=ease((lt-parseFloat(a.dataset.d))/0.55); a.style.opacity=p; a.style.transform=`translateY(${{(1-p)*36}}px)`;}});
   el.querySelectorAll('[data-count]').forEach(c=>{{const p=ease((lt-parseFloat(c.dataset.d))/parseFloat(c.dataset.dur||1)); c.textContent=fmt(parseFloat(c.dataset.count)*p, c.dataset.dec?1:0)+(c.dataset.dec?' %':'');}});
-  el.querySelectorAll('.fi,.cb').forEach(f=>{{const p=ease((lt-parseFloat(f.dataset.d))/1.1); f.style.width=(parseFloat(f.dataset.w)*p)+'%';}});
-  if(s.id==='s6'){{const a=ease((lt-1.0)/1.0),b=ease((lt-2.6)/1.4),c=ease((lt-4.4)/1.2);
-   document.getElementById('st1').style.width=(5/72*100*a)+'%';document.getElementById('st2').style.width=(33/72*100*b)+'%';document.getElementById('st3').style.width=(34/72*100*c)+'%';}}
+  el.querySelectorAll('.fi,.cb,.seg').forEach(f=>{{const p=ease((lt-parseFloat(f.dataset.d))/parseFloat(f.dataset.dur||1.1)); f.style.width=(parseFloat(f.dataset.w)*p)+'%';}});
  }});
  const c=window.nocap?null:CAPS.find(x=>t>=x.a&&t<x.b); document.getElementById('cap').innerHTML=c?'<span>'+c.t+'</span>':'';
 }};
