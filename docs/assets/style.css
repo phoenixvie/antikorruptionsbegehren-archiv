@@ -407,3 +407,10 @@ details.faq p { margin: 0 0 18px; color: var(--ink-2); }
 .video-box { border: 1px solid var(--line); background: #111; line-height: 0; }
 .video-box video { width: 100%; height: auto; aspect-ratio: 16 / 9; display: block; background: #f2f2f2; }
 @media (max-width: 860px) { .video-row { grid-template-columns: 1fr; gap: 24px; } }
+
+/* ---------- Betreiber ---------- */
+.operator { display: grid; grid-template-columns: 180px 1fr; gap: 40px; align-items: center; max-width: 52rem; }
+.operator img { width: 180px; height: 180px; border-radius: 50%; border: 2px solid var(--ink); object-fit: cover; }
+.operator h2 { margin: 4px 0 12px; }
+.operator p { margin: 0 0 .8em; color: var(--ink-2); }
+@media (max-width: 600px) { .operator { grid-template-columns: 1fr; gap: 20px; } .operator img { width: 140px; height: 140px; } }
