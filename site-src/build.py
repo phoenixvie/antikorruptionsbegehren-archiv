@@ -67,6 +67,7 @@ SITE_URL = "https://example.org/"  # aus site-src/config.json, mit abschließend
 PAGES = []  # (pfad, lastmod, priority) für sitemap.xml
 CNAME = None
 IMPRESSUM = None
+GOATCOUNTER = ""  # Code des GoatCounter-Kontos aus config.json; leer = keine Zählung
 BUILD_DATE = datetime.date.today().isoformat()
 e = lambda s: html.escape(str(s), quote=True)
 
@@ -87,6 +88,14 @@ def pct(x):
 
 NAV = [("forderungen.html", "Forderungen"), ("parteien.html", "Parteien"), ("chronik.html", "Chronik"),
        ("menschen.html", "Menschen"), ("ergebnis.html", "Bilanz"), ("material.html", "Dokumente"), ("ueber.html", "Über")]
+
+def zaehler():
+    """Anonyme Besucherzählung mit GoatCounter (ohne Cookies, ohne gespeicherte IP-Adressen).
+    Läuft nur auf der echten Domain, nicht lokal und nicht in Vorschauen."""
+    if not GOATCOUNTER or not CNAME: return ""
+    url = f"https://{GOATCOUNTER}.goatcounter.com/count"
+    return (f'<script>if(location.hostname==="{CNAME}"){{var s=document.createElement("script");s.async=1;'
+            f's.dataset.goatcounter="{url}";s.src="https://gc.zgo.at/count.js";document.body.appendChild(s)}}</script>\n')
 
 def page(path, title, body, desc, current=None, jsonld=None, og_type="website", lastmod=None, priority="0.6", noindex=False):
     depth = path.count("/")
@@ -159,7 +168,7 @@ def page(path, title, body, desc, current=None, jsonld=None, og_type="website", 
    <div><h4>Archiv</h4><ul><li><a href="{r}ueber.html">Über dieses Archiv</a></li><li><a href="{r}ueber.html#rechte">Rechte &amp; Hinweise</a></li><li><a href="{r}ueber.html#fehlt">Was noch fehlt</a></li><li><a href="{r}impressum.html">Impressum &amp; Datenschutz</a></li></ul></div>
   </div>
   <div class="foot-bottom">
-   <span>{icon("nocookie")}Keine Cookies, kein Tracking</span>
+   <span>{icon("nocookie")}{"Keine Cookies, nur anonyme Zählung" if GOATCOUNTER else "Keine Cookies, kein Tracking"}</span>
    <span>{icon("lock")}Videos laden erst nach Klick</span>
    <span>{icon("archive")}Inhalte 2021–2023, ergänzt um die Bilanz vom Juni 2026</span>
    <span><a href="{r}impressum.html">Impressum &amp; Datenschutz</a></span>
@@ -168,7 +177,7 @@ def page(path, title, body, desc, current=None, jsonld=None, og_type="website", 
  </div>
 </footer>
 <script src="{r}assets/site.js" defer></script>
-</body>
+{zaehler()}</body>
 </html>
 '''
     out = OUT / path
@@ -970,13 +979,18 @@ def build_ueber():
    <li>{icon("pie")}<span><strong>Parteien-Check:</strong> Infografik zur OTS-Aussendung vom 27. Juli 2021; Detailtabelle (Stand 28. Juli 2021) von einem erhaltenen Ausdruck übertragen und gegen die veröffentlichten Punktzahlen geprüft</span></li>
    <li>{icon("video")}<span><strong>Videos:</strong> <a href="{A["kanaele"]["youtube"]}" rel="noopener">YouTube-Kanal des Volksbegehrens</a></span></li>
   </ul>
-  <div class="callout blue" style="margin-top:28px"><h3>Datenschutz</h3><p>Diese Website setzt keine Cookies, verwendet kein Tracking und lädt Schriften von hier. YouTube-Videos werden erst geladen, wenn du sie anklickst. Gehostet wird sie bei GitHub Pages; GitHub verarbeitet dabei technisch notwendige Verbindungsdaten.</p></div>
+  <div class="callout blue" style="margin-top:28px"><h3>Datenschutz</h3><p>Diese Website setzt keine Cookies und lädt Schriften von hier.{" Besuche werden nur anonym gezählt (GoatCounter, ohne Cookies und ohne Speicherung von IP-Adressen)." if GOATCOUNTER else " Sie verwendet kein Tracking."} YouTube-Videos werden erst geladen, wenn du sie anklickst. Gehostet wird sie bei GitHub Pages; GitHub verarbeitet dabei technisch notwendige Verbindungsdaten.</p></div>
   <p class="muted small" style="margin-top:20px">Die Rohdaten (Forderungen, Presse, Termine, Unterstützer:innen, Ergebnis) liegen als JSON im <a href="{REPO_URL}" rel="noopener">Repository</a> und können frei weiterverwendet werden.</p>
  </div>
 </div></section>'''
     page("ueber.html", "Über dieses Archiv", body, "Über dieses inoffizielle Archiv des Antikorruptionsvolksbegehrens: Quellen, Rechte, was noch fehlt.", "ueber.html")
 
 def build_impressum():
+    gc_text = """  <h3>Anonyme Besucherzählung (GoatCounter)</h3>
+  <p>Um zu sehen, welche Seiten wie oft gelesen werden, zählt diese Website Seitenaufrufe mit GoatCounter. Der Dienst wird von Martin Tournoij in Irland betrieben; die Daten liegen auf Servern der Hetzner Online GmbH in Deutschland und Finnland, also innerhalb der EU.</p>
+  <p>Beim Aufruf einer Seite lädt dein Browser ein kleines Skript von gc.zgo.at und übermittelt an GoatCounter die aufgerufene Adresse, die verweisende Seite (Referrer), Bildschirmgröße, Browserangaben und deine IP-Adresse. GoatCounter speichert weder deine IP-Adresse noch die vollständige Browserkennung und setzt keine Cookies; im Browser wird nichts gespeichert. Aus der IP-Adresse wird nur das Land abgeleitet. Damit ein Besuch nicht mehrfach gezählt wird, ordnet GoatCounter Aufrufe für höchstens acht Stunden im Arbeitsspeicher einer zufälligen Kennung zu, ohne dass daraus auf dich geschlossen werden kann. Gespeichert werden nur zusammengefasste Zahlen (Seiten, Herkunft, Land, Browser, Bildschirmgröße).</p>
+  <p>Rechtsgrundlage ist das berechtigte Interesse, die Reichweite des Archivs zu verstehen und es zu verbessern (Art. 6 Abs. 1 lit. f DSGVO). Du kannst widersprechen, indem du JavaScript abschaltest oder gc.zgo.at mit einem Inhaltsblocker sperrst; die Website funktioniert dann unverändert. Näheres: <a href="https://www.goatcounter.com/help/privacy" rel="noopener">Datenschutzhinweise von GoatCounter</a>.</p>
+""" if GOATCOUNTER else ""
     i = IMPRESSUM
     mail = e(i["email"]).replace("@", "&#64;")
     body = page_hero("Rechtliches", "Impressum &amp; Datenschutz", "Offenlegung nach § 25 Mediengesetz und Informationen zum Datenschutz nach Art. 13 DSGVO.") + f'''
@@ -996,10 +1010,10 @@ def build_impressum():
  <div class="prose-col prose">
   <h2 id="datenschutz">Datenschutz</h2>
   <p><strong>Verantwortlicher:</strong> {e(i["name"])}, {e(i["ort"])}, {mail}</p>
-  <p><strong>Kurz gesagt:</strong> Diese Website setzt keine Cookies, verwendet keine Analyse- oder Werbedienste und hat keine Formulare. Schriften, Bilder und das Erklärvideo werden von dieser Website selbst geladen.</p>
+  <p><strong>Kurz gesagt:</strong> Diese Website setzt keine Cookies, verwendet keine Werbedienste und hat keine Formulare. {"Seitenaufrufe werden mit GoatCounter anonym gezählt, ohne Cookies und ohne Speicherung von IP-Adressen." if GOATCOUNTER else "Sie verwendet keine Analysedienste."} Schriften, Bilder und das Erklärvideo werden von dieser Website selbst geladen.</p>
   <h3>Hosting</h3>
   <p>Die Website wird über GitHub Pages ausgeliefert (GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA). Beim Aufruf verarbeitet GitHub technisch notwendige Daten, insbesondere die IP-Adresse, Zeitpunkt, aufgerufene Seite und Browserangaben, um die Seite auszuliefern und den Betrieb abzusichern. Rechtsgrundlage ist das berechtigte Interesse an einem sicheren und zuverlässigen Betrieb (Art. 6 Abs. 1 lit. f DSGVO). Dabei können Daten in die USA übermittelt werden; GitHub ist nach dem EU-US Data Privacy Framework zertifiziert. Der Betreiber dieser Website hat keinen Zugriff auf diese Zugriffsdaten. Näheres: <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">Datenschutzerklärung von GitHub</a>.</p>
-  <h3>YouTube-Videos</h3>
+{gc_text}  <h3>YouTube-Videos</h3>
   <p>Auf der Seite „Dokumente“ sind Videos des Volksbegehrens eingebunden. Sie werden erst geladen, wenn du ein Video anklickst. Erst dann wird eine Verbindung zu YouTube (Google Ireland Ltd.) im erweiterten Datenschutzmodus hergestellt, und YouTube erhält unter anderem deine IP-Adresse. Rechtsgrundlage ist deine Einwilligung durch den Klick (Art. 6 Abs. 1 lit. a DSGVO).</p>
   <h3>Speicherung im Browser</h3>
   <p>Wenn du zwischen heller und dunkler Darstellung umschaltest, merkt sich dein Browser diese Wahl lokal. Diese Angabe wird nicht übertragen.</p>
@@ -1019,11 +1033,11 @@ def build_404():
     page("404.html", "Nicht gefunden", body, "Seite nicht gefunden.", noindex=True)
 
 def main():
-    global REPO_URL, SITE_URL, CNAME, IMPRESSUM
+    global REPO_URL, SITE_URL, CNAME, IMPRESSUM, GOATCOUNTER
     cfg = ROOT / "site-src/config.json"
     if cfg.exists():
         c = json.loads(cfg.read_text())
-        IMPRESSUM = c["impressum"]; REPO_URL = c["repo_url"]; SITE_URL = c["site_url"].rstrip("/") + "/"; CNAME = c.get("cname")
+        IMPRESSUM = c["impressum"]; REPO_URL = c["repo_url"]; SITE_URL = c["site_url"].rstrip("/") + "/"; CNAME = c.get("cname"); GOATCOUNTER = c.get("goatcounter", "")
     shutil.copytree(SRC / "assets", OUT / "assets", dirs_exist_ok=True)
     (OUT / ".nojekyll").write_text("")
     build_index(); build_forderungen(); build_parteien(); build_chronik(); build_presse()
