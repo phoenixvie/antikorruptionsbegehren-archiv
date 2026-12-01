@@ -110,16 +110,22 @@
   });
 })();
 
-// Erklärvideo: Knöpfe in der ersten Sektion springen zur Video-Sektion und starten das passende Video
+// Erklärvideo: spielt direkt in der ersten Sektion, an Stelle der Illustration (mobil im Hochformat)
 (function () {
-  var sec = document.getElementById("video");
-  if (!sec) return;
+  var media = document.getElementById("video");
+  if (!media) return;
+  var hero = media.closest(".hero");
   var mobil = function () { return matchMedia("(max-width: 700px)").matches; };
   document.querySelectorAll("[data-video-open]").forEach(function (b) {
     b.addEventListener("click", function () {
-      var v = sec.querySelector(mobil() ? ".video-hoch video" : ".video-quer video");
-      sec.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
+      var box = media.querySelector(mobil() ? ".vh" : ".vq"), andere = media.querySelector(mobil() ? ".vq" : ".vh");
+      andere.hidden = true; andere.querySelector("video").pause();
+      box.hidden = false; hero.classList.add("playing");
+      var v = box.querySelector("video");
       try { var p = v.play(); if (p && p.catch) p.catch(function () {}); } catch (_) {}
+      var top = media.getBoundingClientRect().top + scrollY - (document.querySelector(".site-head") || { offsetHeight: 0 }).offsetHeight;
+      if (Math.abs(scrollY - top) > 4) scrollTo({ top: top, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+      v.focus({ preventScroll: true });
     });
   });
 })();

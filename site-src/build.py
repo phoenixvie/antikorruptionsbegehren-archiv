@@ -225,24 +225,28 @@ def video_ld():
             "description": "Erklärvideo zum österreichischen Rechtsstaat & Anti-Korruptionsvolksbegehren: 72 Forderungen, 307.629 Unterschriften, Positionen der Parteien und die Umsetzungsbilanz bis 2026.",
             "thumbnailUrl": SITE_URL + "assets/video/erklaervideo-poster.jpg", "uploadDate": "2026-11-29", "duration": f"PT{VIDEO_SEK // 60}M{VIDEO_SEK % 60}S",
             "contentUrl": SITE_URL + "assets/video/erklaervideo-querformat.mp4", "inLanguage": "de-AT", "transcript": " ".join(_transkript())}
-def video_dialog():
-    """Erklärvideo als eigene Sektion direkt nach der ersten, randlos über die ganze Breite."""
+def _vid(cls, datei, poster, vtt, w, h):
+    return f'''<div class="hero-vid {cls}" hidden><video controls preload="none" playsinline poster="assets/video/{poster}" width="{w}" height="{h}" aria-label="Erklärvideo: Das Antikorruptionsvolksbegehren in {VIDEO_SEK} Sekunden">
+    <source src="assets/video/{datei}" type="video/mp4">
+    <track kind="subtitles" src="assets/video/{vtt}" srclang="de" label="Deutsch">
+    <a href="assets/video/{datei}">Video ansehen (MP4)</a></video></div>'''
+
+def hero_media():
+    """Erste Sektion: Illustration mit Play-Knopf; beim Klick spielt das Video an derselben Stelle, randlos."""
+    if not VIDEO_OK: return f'<div class="hero-art">{HERO}</div>'
+    d = f"{VIDEO_SEK // 60}:{VIDEO_SEK % 60:02d}"
+    return f'''<div class="hero-media" id="video">
+   <button class="hero-art hero-play" type="button" data-video-open aria-label="Erklärvideo abspielen ({VIDEO_SEK} Sekunden)">{HERO}<span class="play-badge" aria-hidden="true">{icon("play")}</span><span class="play-dur" aria-hidden="true">Erklärvideo · {d} Min.</span></button>
+   {_vid("vq", "erklaervideo-querformat.mp4", "erklaervideo-poster.jpg", "erklaervideo-untertitel.vtt", 1920, 1080)}
+   {_vid("vh", "erklaervideo-hochformat.mp4", "erklaervideo-poster-hoch.jpg", "erklaervideo-untertitel-hoch.vtt", 1080, 1920)}
+  </div>'''
+
+def hero_video_note():
     if not VIDEO_OK: return ""
     tr = "".join(f"<p>{e(l)}</p>" for l in _transkript())
-    return f'''<section class="video-band" id="video" aria-label="Erklärvideo">
- <div class="video-full video-quer"><video controls preload="metadata" playsinline poster="assets/video/erklaervideo-poster.jpg" width="1920" height="1080" aria-label="Erklärvideo: Das Antikorruptionsvolksbegehren in {VIDEO_SEK} Sekunden">
-  <source src="assets/video/erklaervideo-querformat.mp4" type="video/mp4">
-  <track kind="subtitles" src="assets/video/erklaervideo-untertitel.vtt" srclang="de" label="Deutsch">
-  <a href="assets/video/erklaervideo-querformat.mp4">Video ansehen (MP4)</a></video></div>
- <div class="video-full video-hoch"><video controls preload="metadata" playsinline poster="assets/video/erklaervideo-poster-hoch.jpg" width="1080" height="1920" aria-label="Erklärvideo: Das Antikorruptionsvolksbegehren in {VIDEO_SEK} Sekunden">
-  <source src="assets/video/erklaervideo-hochformat.mp4" type="video/mp4">
-  <track kind="subtitles" src="assets/video/erklaervideo-untertitel-hoch.vtt" srclang="de" label="Deutsch">
-  <a href="assets/video/erklaervideo-hochformat.mp4">Video ansehen (MP4)</a></video></div>
- <div class="wrap video-info">
-  <p><strong>Das Volksbegehren in {VIDEO_SEK // 60}:{VIDEO_SEK % 60:02d} Minuten erklärt.</strong> Video dieses Archivs, nicht vom Volksbegehren; Sprecherstimme und Musik sind KI-generiert. Untertitel lassen sich im Player einschalten.</p>
-  <details class="faq"><summary>Text des Videos</summary>{tr}</details>
- </div>
-</section>'''
+    return f'''<div class="wrap hero-note">
+  <details class="faq"><summary>Erklärvideo ({VIDEO_SEK // 60}:{VIDEO_SEK % 60:02d} Min.): Text des Videos</summary><p class="muted small">Video dieses Archivs, nicht vom Volksbegehren; Sprecherstimme und Musik sind KI-generiert. Untertitel lassen sich im Player einschalten.</p>{tr}</details>
+ </div>'''
 
 def video_html():
     if not VIDEO_OK: return ""
@@ -318,8 +322,9 @@ def build_index():
    <ul class="hero-points"><li>{icon("list")}72 Forderungen</li><li>{icon("pie")}Parteien-Check</li><li>{icon("parliament")}Was daraus wurde</li></ul>
    <div class="btns"><a class="btn btn-primary" href="#themen">Forderungen ansehen {icon("arrow-down")}</a>{f'<button class="btn" type="button" data-video-open>{icon("play")}Video ansehen · {VIDEO_SEK // 60}:{VIDEO_SEK % 60:02d}</button>' if VIDEO_OK else f'<a class="btn" href="parteien.html">{icon("pie")}Wie stehen die Parteien?</a>'}</div>
   </div>
-  {f'<button class="hero-art hero-play" type="button" data-video-open aria-label="Erklärvideo abspielen ({VIDEO_SEK} Sekunden)">{HERO}<span class="play-badge" aria-hidden="true">{icon("play")}</span><span class="play-dur" aria-hidden="true">Erklärvideo · {VIDEO_SEK // 60}:{VIDEO_SEK % 60:02d} Min.</span></button>' if VIDEO_OK else f'<div class="hero-art">{HERO}</div>'}
+  {hero_media()}
  </div>
+ {hero_video_note()}
 </section>
 
 <section class="band-tight">
@@ -333,7 +338,6 @@ def build_index():
  </div>
 </section>
 
-{video_dialog()}
 
 <section class="band" id="themen">
  <div class="wrap">
