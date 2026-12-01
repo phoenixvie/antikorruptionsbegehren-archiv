@@ -447,3 +447,5 @@ details.faq p { margin: 0 0 18px; color: var(--ink-2); }
 @media (max-width: 860px) { .hero-play { order: -1; } .hero-play svg:first-child { max-width: 280px; } }
 
 .stat { text-align: center; }
+.play-dur { position: absolute; left: 50%; top: calc(56% + 54px); transform: translateX(-50%); white-space: nowrap; background: var(--ink); color: var(--bg); font: 600 .82rem/1 var(--head); padding: 7px 11px; letter-spacing: .02em; }
+@media (max-width: 860px) { .play-dur { top: calc(56% + 44px); font-size: .76rem; padding: 6px 9px; } }

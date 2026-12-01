@@ -318,7 +318,7 @@ def build_index():
    <ul class="hero-points"><li>{icon("list")}72 Forderungen</li><li>{icon("pie")}Parteien-Check</li><li>{icon("parliament")}Was daraus wurde</li></ul>
    <div class="btns"><a class="btn btn-primary" href="#themen">Forderungen ansehen {icon("arrow-down")}</a>{f'<button class="btn" type="button" data-video-open>{icon("play")}Video ansehen · {VIDEO_SEK // 60}:{VIDEO_SEK % 60:02d}</button>' if VIDEO_OK else f'<a class="btn" href="parteien.html">{icon("pie")}Wie stehen die Parteien?</a>'}</div>
   </div>
-  {f'<button class="hero-art hero-play" type="button" data-video-open aria-label="Erklärvideo abspielen ({VIDEO_SEK} Sekunden)">{HERO}<span class="play-badge" aria-hidden="true">{icon("play")}</span></button>' if VIDEO_OK else f'<div class="hero-art">{HERO}</div>'}
+  {f'<button class="hero-art hero-play" type="button" data-video-open aria-label="Erklärvideo abspielen ({VIDEO_SEK} Sekunden)">{HERO}<span class="play-badge" aria-hidden="true">{icon("play")}</span><span class="play-dur" aria-hidden="true">Erklärvideo · {VIDEO_SEK // 60}:{VIDEO_SEK % 60:02d} Min.</span></button>' if VIDEO_OK else f'<div class="hero-art">{HERO}</div>'}
  </div>
 </section>
 
