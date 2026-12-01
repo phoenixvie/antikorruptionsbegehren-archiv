@@ -445,3 +445,5 @@ details.faq p { margin: 0 0 18px; color: var(--ink-2); }
   .vd-text { display: none; }
 }
 @media (max-width: 860px) { .hero-play { order: -1; } .hero-play svg:first-child { max-width: 280px; } }
+
+.stat { text-align: center; }
