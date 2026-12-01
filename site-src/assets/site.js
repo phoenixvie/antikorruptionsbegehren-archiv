@@ -109,3 +109,21 @@
     });
   });
 })();
+
+// Erklärvideo: Dialog in der ersten Sektion (wie yesmeetsno)
+(function () {
+  var dlg = document.getElementById("video");
+  if (!dlg || !dlg.showModal) return;
+  var mobil = function () { return matchMedia("(max-width: 700px)").matches; };
+  var aktiv = function () { return dlg.querySelector(mobil() ? ".video-hoch video" : ".video-quer video"); };
+  document.querySelectorAll("[data-video-open]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      dlg.showModal();
+      var v = aktiv(); try { v.play(); } catch (_) {}
+    });
+  });
+  var zu = function () { dlg.querySelectorAll("video").forEach(function (v) { v.pause(); }); if (dlg.open) dlg.close(); };
+  dlg.querySelector("[data-video-close]").addEventListener("click", zu);
+  dlg.addEventListener("click", function (e) { if (e.target === dlg) zu(); });
+  dlg.addEventListener("close", function () { dlg.querySelectorAll("video").forEach(function (v) { v.pause(); }); });
+})();
