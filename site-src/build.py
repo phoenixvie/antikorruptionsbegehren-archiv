@@ -226,23 +226,23 @@ def video_ld():
             "thumbnailUrl": SITE_URL + "assets/video/erklaervideo-poster.jpg", "uploadDate": "2026-11-29", "duration": f"PT{VIDEO_SEK // 60}M{VIDEO_SEK % 60}S",
             "contentUrl": SITE_URL + "assets/video/erklaervideo-querformat.mp4", "inLanguage": "de-AT", "transcript": " ".join(_transkript())}
 def video_dialog():
+    """Erklärvideo als eigene Sektion direkt nach der ersten, randlos über die ganze Breite."""
     if not VIDEO_OK: return ""
     tr = "".join(f"<p>{e(l)}</p>" for l in _transkript())
-    return f'''<dialog class="video-dialog" id="video" aria-label="Erklärvideo">
- <div class="vd-inner">
-  <button class="vd-close" type="button" data-video-close aria-label="Video schließen">{icon("x")}</button>
-  <div class="video-box video-quer"><video controls preload="none" playsinline poster="assets/video/erklaervideo-poster.jpg" width="1920" height="1080" aria-label="Erklärvideo, Querformat">
-   <source src="assets/video/erklaervideo-querformat.mp4" type="video/mp4">
-   <track kind="subtitles" src="assets/video/erklaervideo-untertitel.vtt" srclang="de" label="Deutsch">
-   <a href="assets/video/erklaervideo-querformat.mp4">Video ansehen (MP4)</a></video></div>
-  <div class="video-box video-hoch"><video controls preload="none" playsinline poster="assets/video/erklaervideo-poster-hoch.jpg" width="1080" height="1920" aria-label="Erklärvideo, Hochformat">
-   <source src="assets/video/erklaervideo-hochformat.mp4" type="video/mp4">
-   <track kind="subtitles" src="assets/video/erklaervideo-untertitel-hoch.vtt" srclang="de" label="Deutsch">
-   <a href="assets/video/erklaervideo-hochformat.mp4">Video ansehen (MP4)</a></video></div>
-  <details class="faq vd-text"><summary>Text des Videos</summary>{tr}</details>
-  <p class="vd-note">Video dieses Archivs, nicht vom Volksbegehren. Sprecherstimme und Musik sind KI-generiert. Untertitel lassen sich im Video einschalten.</p>
+    return f'''<section class="video-band" id="video" aria-label="Erklärvideo">
+ <div class="video-full video-quer"><video controls preload="metadata" playsinline poster="assets/video/erklaervideo-poster.jpg" width="1920" height="1080" aria-label="Erklärvideo: Das Antikorruptionsvolksbegehren in {VIDEO_SEK} Sekunden">
+  <source src="assets/video/erklaervideo-querformat.mp4" type="video/mp4">
+  <track kind="subtitles" src="assets/video/erklaervideo-untertitel.vtt" srclang="de" label="Deutsch">
+  <a href="assets/video/erklaervideo-querformat.mp4">Video ansehen (MP4)</a></video></div>
+ <div class="video-full video-hoch"><video controls preload="metadata" playsinline poster="assets/video/erklaervideo-poster-hoch.jpg" width="1080" height="1920" aria-label="Erklärvideo: Das Antikorruptionsvolksbegehren in {VIDEO_SEK} Sekunden">
+  <source src="assets/video/erklaervideo-hochformat.mp4" type="video/mp4">
+  <track kind="subtitles" src="assets/video/erklaervideo-untertitel-hoch.vtt" srclang="de" label="Deutsch">
+  <a href="assets/video/erklaervideo-hochformat.mp4">Video ansehen (MP4)</a></video></div>
+ <div class="wrap video-info">
+  <p><strong>Das Volksbegehren in {VIDEO_SEK // 60}:{VIDEO_SEK % 60:02d} Minuten erklärt.</strong> Video dieses Archivs, nicht vom Volksbegehren; Sprecherstimme und Musik sind KI-generiert. Untertitel lassen sich im Player einschalten.</p>
+  <details class="faq"><summary>Text des Videos</summary>{tr}</details>
  </div>
-</dialog>'''
+</section>'''
 
 def video_html():
     if not VIDEO_OK: return ""
