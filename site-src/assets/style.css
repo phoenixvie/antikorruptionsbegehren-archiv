@@ -444,3 +444,4 @@ details.faq p { margin: 0 0 18px; color: var(--ink-2); }
   .video-dialog .video-hoch video { max-height: calc(100dvh - 120px); width: auto; max-width: 100%; display: block; margin: 0 auto; }
   .vd-text { display: none; }
 }
+@media (max-width: 860px) { .hero-play { order: -1; } .hero-play svg:first-child { max-width: 280px; } }
