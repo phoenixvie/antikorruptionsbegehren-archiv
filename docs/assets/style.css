@@ -415,7 +415,7 @@ details.faq p { margin: 0 0 18px; color: var(--ink-2); }
 .operator p { margin: 0 0 .8em; color: var(--ink-2); }
 @media (max-width: 600px) { .operator { grid-template-columns: 1fr; gap: 20px; } .operator img { width: 140px; height: 140px; } }
 .video-hoch { display: none; }
-.video-hoch video { aspect-ratio: 9 / 16; max-height: 82vh; width: auto; max-width: 100%; margin: 0 auto; }
+.video-hoch video { max-height: 82vh; width: auto; max-width: 100%; margin: 0 auto; }
 @media (max-width: 700px) { .video-quer { display: none; } .video-hoch { display: block; background: transparent; border: 0; } .video-hoch video { border: 1px solid var(--line); } }
 
 /* ---------- Video in der ersten Sektion ---------- */

@@ -246,8 +246,8 @@ def hero_media():
     d = f"{VIDEO_SEK // 60}:{VIDEO_SEK % 60:02d}"
     return f'''<div class="hero-media" id="video">
    <button class="hero-art hero-play" type="button" data-video-open aria-label="Erklärvideo abspielen ({VIDEO_SEK} Sekunden)">{HERO}<span class="play-badge" aria-hidden="true">{icon("play")}</span><span class="play-dur" aria-hidden="true">Erklärvideo · {d} Min.</span></button>
-   {_vid("vq", "erklaervideo-querformat.mp4", "erklaervideo-poster.jpg", "erklaervideo-untertitel.vtt", 1920, 1080)}
-   {_vid("vh", "erklaervideo-hochformat.mp4", "erklaervideo-poster-hoch.jpg", "erklaervideo-untertitel-hoch.vtt", 1080, 1920)}
+   {_vid("vq", "erklaervideo-querformat.mp4", "erklaervideo-poster.jpg", "erklaervideo-untertitel.vtt", 1920, 974)}
+   {_vid("vh", "erklaervideo-hochformat.mp4", "erklaervideo-poster-hoch.jpg", "erklaervideo-untertitel-hoch.vtt", 1080, 1768)}
   </div>'''
 
 def hero_video_note():
@@ -261,11 +261,11 @@ def video_html():
     if not VIDEO_OK: return ""
     tr = "".join(f"<p>{e(l)}</p>" for l in _transkript())
     return f'''<section class="band band-soft" id="video" style="padding:56px 0"><div class="wrap video-row">
- <div class="video-box video-quer"><video controls preload="none" playsinline poster="assets/video/erklaervideo-poster.jpg" width="1920" height="1080" aria-label="Erklärvideo: Das Antikorruptionsvolksbegehren in {VIDEO_SEK} Sekunden (Querformat)">
+ <div class="video-box video-quer"><video controls preload="none" playsinline poster="assets/video/erklaervideo-poster.jpg" width="1920" height="974" aria-label="Erklärvideo: Das Antikorruptionsvolksbegehren in {VIDEO_SEK} Sekunden (Querformat)">
   <source src="assets/video/erklaervideo-querformat.mp4" type="video/mp4">
   <track kind="subtitles" src="assets/video/erklaervideo-untertitel.vtt" srclang="de" label="Deutsch">
   <a href="assets/video/erklaervideo-querformat.mp4">Video ansehen (MP4)</a></video></div>
- <div class="video-box video-hoch"><video controls preload="none" playsinline poster="assets/video/erklaervideo-poster-hoch.jpg" width="1080" height="1920" aria-label="Erklärvideo: Das Antikorruptionsvolksbegehren in {VIDEO_SEK} Sekunden (Hochformat)">
+ <div class="video-box video-hoch"><video controls preload="none" playsinline poster="assets/video/erklaervideo-poster-hoch.jpg" width="1080" height="1768" aria-label="Erklärvideo: Das Antikorruptionsvolksbegehren in {VIDEO_SEK} Sekunden (Hochformat)">
   <source src="assets/video/erklaervideo-hochformat.mp4" type="video/mp4">
   <track kind="subtitles" src="assets/video/erklaervideo-untertitel-hoch.vtt" srclang="de" label="Deutsch">
   <a href="assets/video/erklaervideo-hochformat.mp4">Video ansehen (MP4)</a></video></div>
