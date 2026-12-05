@@ -46,7 +46,7 @@ LOGO = f'''<svg viewBox="0 0 48 48" aria-hidden="true">
 <circle cx="24" cy="11" r="2" fill="#111"/>
 </svg>'''
 
-HERO = f'''<svg viewBox="0 0 420 330" role="img" aria-label="Zeichnung: Eine Waage. Links liegt das Gesetzbuch mit Paragrafenzeichen, rechts ein Geldsack. Die Waage neigt sich zum Gesetz.">
+HERO = f'''<svg viewBox="0 30 420 300" role="img" aria-label="Zeichnung: Eine Waage. Links liegt das Gesetzbuch mit Paragrafenzeichen, rechts ein Geldsack. Die Waage neigt sich zum Gesetz.">
 <ellipse cx="210" cy="306" rx="120" ry="10" fill="{SHADOW}"/>
 <path d="M170 300h80l-10-26h-60z" fill="{WHITE}" {S}/>
 <path d="M210 274V70" {S}/>
@@ -66,13 +66,6 @@ HERO = f'''<svg viewBox="0 0 420 330" role="img" aria-label="Zeichnung: Eine Waa
 <path d="M318 132l-6-12h40l-6 12z" fill="{RED}" {S}/>
 <path d="M316 132h32" {S}/>
 <text x="332" y="160" text-anchor="middle" font-family="Montserrat, sans-serif" font-weight="700" font-size="20" fill="#111">€</text>
-<!-- Sprechblasen -->
-<rect x="150" y="8" width="44" height="30" rx="6" fill="{WHITE}" {S}/>
-<path d="M160 38l-4 10 12-10" fill="{WHITE}" {S}/>
-<path d="M164 23h0M172 23h0M180 23h0" stroke="#111" stroke-width="5" stroke-linecap="round"/>
-<rect x="228" y="14" width="44" height="30" rx="6" fill="{WHITE}" {S}/>
-<path d="M260 44l4 10-12-10" fill="{WHITE}" {S}/>
-<path d="M250 22v9M250 37h0" stroke="#111" stroke-width="4" stroke-linecap="round"/>
 </svg>'''
 
 # Strichzeichnungen für die fünf Themen
