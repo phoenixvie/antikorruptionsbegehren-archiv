@@ -1,0 +1,118 @@
+{
+ "titel": "Parteienfinanzierung und Rechnungshof-Kontrolle",
+ "kurz": "Parteienfinanzierung",
+ "seo_titel": "Parteienfinanzierung Österreich: Parteiengesetz 2022, Rechnungshof und Stand 2026",
+ "beschreibung": "Neues Parteiengesetz, Einschaurecht des Rechnungshofs, Strafen: Was das Antikorruptionsvolksbegehren zur Parteienfinanzierung forderte und was bis 2026 passiert ist – mit Quellen.",
+ "forderungen": [
+  "1.10",
+  "1.11",
+  "1.12",
+  "1.13"
+ ],
+ "einleitung": "Das Volksbegehren forderte strengere Regeln gegen verdeckte Parteispenden, wirksame Strafen auch für Spender und volle Prüfrechte für den Rechnungshof. Mit der Parteiengesetz-Novelle 2022 kam vieles davon teilweise – eine gerichtliche Strafbarkeit und ein umfassendes Prüfrecht fehlen bis heute.",
+ "fakten": [
+  [
+   "2021-10-22",
+   "Der Rechnungshof legte einen eigenen Entwurf für ein neues Parteiengesetz vor: Prüfrechte, Offenlegung von Vermögen und Schulden, genauere Wahlkampfabrechnung, Geldbußen bis 100.000 €.",
+   "ORF",
+   "https://orf.at/stories/3233759/"
+  ],
+  [
+   "2022-07-07",
+   "Der Nationalrat beschloss die Novelle des Parteiengesetzes mit ÖVP, Grünen und SPÖ; der Bundesrat folgte am 13.7.2022 (BGBl. I Nr. 125/2022). Der Großteil gilt seit 1.1.2023.",
+   "Parlamentskorrespondenz Nr. 845/2022",
+   "https://www.parlament.gv.at/PAKT/PR/JAHR_2022/PK0845/index.shtml"
+  ],
+  [
+   "2023-07-07",
+   "Mit dem Korruptionsstrafrechtsänderungsgesetz 2023 wurde der „Mandatskauf“ strafbar (§ 265a StGB, in Kraft 1.9.2023); zulässige Parteispenden sind ausdrücklich ausgenommen.",
+   "BGBl. I Nr. 100/2023",
+   "https://ris.bka.gv.at/eli/bgbl/I/2023/100"
+  ],
+  [
+   "2024-04-18",
+   "Der Parteien-Transparenz-Senat verhängte Geldbußen gegen ÖVP, SPÖ und Grüne, u. a. wegen nicht ausgewiesener nahestehender Organisationen und einer unzulässigen Spende.",
+   "ORF",
+   "https://orf.at/stories/3354863/"
+  ],
+  [
+   "2025-07-01",
+   "Spenden müssen dem Rechnungshof seit 1.7.2025 nur noch jährlich statt vierteljährlich gemeldet werden; die Parteienförderung wurde für 2026 nicht an die Inflation angepasst.",
+   "BGBl. I Nr. 25/2025",
+   "https://ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2025_I_25/BGBLA_2025_I_25.html"
+  ],
+  [
+   "2025-07-09",
+   "Eine Novelle erlaubte Kabinettsmitarbeiter:innen von Regierungsmitgliedern, Beiträge auf Partei- und Politiker-Accounts zu erstellen, ohne dass das als Spende gilt.",
+   "Parlamentskorrespondenz Nr. 664/2025",
+   "https://www.parlament.gv.at/aktuelles/pk/jahr_2025/pk0664"
+  ],
+  [
+   "2025-09-19",
+   "Laut Rechnungshof hielten ÖVP, SPÖ, NEOS, Grüne, Bierpartei und KPÖ bei der Nationalratswahl 2024 die Wahlkampfkostengrenze von 8,66 Mio. € ein.",
+   "ORF",
+   "https://orf.at/stories/3405974/"
+  ],
+  [
+   "2026-03-31",
+   "Der Verfassungsgerichtshof entschied: Die FPÖ muss dem Rechnungshof zum EU-Wahlkampf 2024 Einsicht in Belege geben; die Prüfrechte sind verfassungskonform.",
+   "ORF",
+   "https://orf.at/stories/3425519/"
+  ],
+  [
+   "2026-10-02",
+   "Der Rechnungshof nannte die Betreuung von Social-Media-Accounts durch Ministerkabinette (1,62 Mio. € Personalkosten) eine „intransparente indirekte Parteienförderung“.",
+   "ORF",
+   "https://orf.at/stories/3443893/"
+  ],
+  [
+   "2026-11-04",
+   "Der Verfassungsgerichtshof hob die Social-Media-Ausnahme für Regierungsmitglieder auf, weil sie die Chancengleichheit der Parteien verletzt; eine Reparatur liegt im Parlament (1201/A).",
+   "ORF",
+   "https://orf.at/stories/3447177/"
+  ]
+ ],
+ "regelung": [
+  "Rechnungshof: Einschau vor Ort möglich, wenn konkrete Anhaltspunkte für Fehler bestehen und schriftliche Aufklärung nicht reicht; Streitfälle entscheidet der VfGH.",
+  "Spenden: höchstens 7.500 € je Spender und Jahr, Namen ab 500 € öffentlich; die Regeln gelten für das ganze Parteiumfeld inkl. nahestehender Organisationen und Personenkomitees.",
+  "Wahlkampfkosten: gestaffelte Geldbußen bis 200 % des Überschreitungsbetrags; ein eigener Wahlwerbungsbericht ist binnen sechs Monaten nach jeder Wahl fällig.",
+  "Spender-Seite: Wer Spenden stückelt, um Grenzen zu umgehen, zahlt bis 15.000 € – eine Verwaltungsstrafe, keine gerichtliche Straftat."
+ ],
+ "regelung_quelle": [
+  "BGBl. I Nr. 125/2022; Parlament-Fachdossier",
+  "https://www.parlament.gv.at/fachinfos/rlw/Was-ist-neu-im-Bereich-der-Parteienfinanzierung"
+ ],
+ "offen": [
+  [
+   "Keine gerichtliche Strafbarkeit für illegale Parteienfinanzierung; Anträge dazu wurden 2022 abgelehnt (Forderung 1.12).",
+   "Parlamentskorrespondenz Nr. 845/2022",
+   "https://www.parlament.gv.at/PAKT/PR/JAHR_2022/PK0845/index.shtml"
+  ],
+  [
+   "Der Rechnungshof darf nur anlassbezogen und gestuft prüfen, nicht umfassend (Forderung 1.13).",
+   "BGBl. I Nr. 125/2022",
+   "https://ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2022_I_125/BGBLA_2022_I_125.pdf"
+  ],
+  [
+   "Wer als „nahestehende Organisation“ gilt, bleibt umstritten – der Fall Seniorenbund liegt beim Verwaltungsgerichtshof (Forderung 1.10).",
+   "Unabhängiger Parteien-Transparenz-Senat",
+   "https://www.bundeskanzleramt.gv.at/bundeskanzleramt/unabhaengige-verwaltungsbehoerden/unabhaengiger-parteien-transparenz-senat/pressemitteilungen/revision-gegen-die-entscheidung-des-bundesverwaltungsgerichts-betreffend-den-oesterreichischen-seniorenbund.html"
+  ],
+  [
+   "Indirekte Parteienförderung über Ministerien und deren Social-Media-Teams: Die Reparatur nach dem VfGH-Erkenntnis ist offen.",
+   "Parlament, 1201/A",
+   "https://www.parlament.gv.at/dokument/XXVIII/A/1201/fname_1790640.pdf"
+  ]
+ ],
+ "regierungsprogramm": [
+  "Das Regierungsprogramm 2025–2029 sieht eine „Evaluierung und Lückenschluss im Parteiengesetz unter Einbindung von Expertinnen und Experten“ vor; ein Straftatbestand für illegale Parteienfinanzierung oder ein volles Prüfrecht des Rechnungshofs kommen darin nicht vor.",
+  "Regierungsprogramm 2025–2029, S. 136",
+  "https://www.bundeskanzleramt.gv.at/dam/jcr:8d78b028-70ba-4f60-a96e-2fca7324fd03/Regierungsprogramm_2025-2029.pdf"
+ ],
+ "initiatoren_2026": [
+  "Bei ihrer Bilanz am 24.6.2026 forderten die Initiatoren unter anderem „wirksame und (vor)gelebte Verhaltenskodizes“ in den politischen Parteien.",
+  "ORF",
+  "https://orf.at/stories/3434270/"
+ ],
+ "slug": "parteienfinanzierung"
+}

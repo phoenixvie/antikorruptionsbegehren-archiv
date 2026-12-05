@@ -1,0 +1,105 @@
+{
+ "titel": "Inseratenkorruption und Medienförderung",
+ "kurz": "Inseratenkorruption",
+ "seo_titel": "Inseratenkorruption Österreich: Regierungsinserate, Medientransparenz und Stand 2026",
+ "beschreibung": "Medientransparenzgesetz 2023, Regierungsinserate in Zahlen, Rechnungshof-Kritik: Was das Antikorruptionsvolksbegehren gegen Inseratenkorruption forderte und was bis 2026 passiert ist – mit Quellen.",
+ "forderungen": [
+  "5.1",
+  "1.17",
+  "5.2"
+ ],
+ "einleitung": "Das Volksbegehren forderte, dass öffentliche Inserate und Medienförderung nach objektiven Kriterien vergeben werden und die Öffentlichkeitsarbeit der Ministerien gedeckelt wird. Seit 2024 ist jede Werbeschaltung öffentlicher Stellen meldepflichtig – eine Obergrenze gibt es weiterhin nicht.",
+ "fakten": [
+  [
+   "2021-10-06",
+   "Die WKStA durchsuchte die ÖVP-Zentrale, das Bundeskanzleramt und eine Abteilung des Finanzministeriums wegen des Verdachts, über Scheinrechnungen bezahlte Umfragen seien mit Inseraten verknüpft worden („Inseratenaffäre“). Die Beschuldigten wiesen die Vorwürfe zurück; es gilt die Unschuldsvermutung.",
+   "ORF",
+   "https://orf.at/stories/3231331/"
+  ],
+  [
+   "2023-04-27",
+   "Der Nationalrat beschloss die Novelle des Medientransparenzgesetzes (BGBl. I Nr. 50/2023); die Kernbestimmungen gelten seit 1.1.2024. Anträge auf eine Obergrenze für Regierungsinserate fanden keine Mehrheit.",
+   "Parlamentskorrespondenz Nr. 431/2023",
+   "https://www.parlament.gv.at/aktuelles/pk/jahr_2023/pk0431"
+  ],
+  [
+   "2023-12-22",
+   "Die Qualitätsjournalismus-Förderung trat in Kraft (rund 20 Mio. € pro Jahr); Medien mit Redaktionsstatut, Fehlermanagement und Qualitätssicherung erhalten Zuschläge.",
+   "BGBl. I Nr. 163/2023",
+   "https://ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2023_I_163/BGBLA_2023_I_163.pdf"
+  ],
+  [
+   "2024-02-09",
+   "Der Rechnungshof fand bei Kanzleramt und Finanzministerium Schaltpläne, die auch zugunsten parteinaher Medien geändert wurden, Direktvergaben und eine Rahmenvereinbarung über 180 Mio. € ohne nachvollziehbare Grundlage.",
+   "Rechnungshof, Kostentransparenz bei der Medienarbeit",
+   "https://rechnungshof.gv.at/rh/home/home_1/fragen-medien/Presseinformation_Kostentransparenz_090224_BF.pdf"
+  ],
+  [
+   "2024-11-28",
+   "Die WKStA gab Thomas Schmid im Verfahrenskomplex, zu dem laut ORF auch die Inseratenaffäre gehört, den Kronzeugenstatus.",
+   "WKStA, Pressemitteilung",
+   "https://www.justiz.gv.at/wksta/wirtschafts-und-korruptionsstaatsanwaltschaft/medienstelle/pressemitteilungen/pressemitteilungen-2024/verfahrenskomplex-casag-kronzeugenstatus-zuerkannt.f4c.de.html"
+  ],
+  [
+   "2025-07-25",
+   "Der Rechnungshof stellte fest: Die Bundesmedienförderung stieg 2019–2024 um 88 % auf rund 87 Mio. €, Qualitätskriterien spielen bei der Vergabe kaum eine Rolle.",
+   "ORF",
+   "https://orf.at/stories/3400693/"
+  ],
+  [
+   "2026-03-03",
+   "Laut Falter war in der Inseratenaffäre noch keine Anklage erhoben; Sichtungsverfahren für beschlagnahmte Daten verzögern das Verfahren. Es gilt die Unschuldsvermutung.",
+   "Falter",
+   "https://www.falter.at/maily/20260303/warum-die-wksta-so-lange-braucht"
+  ],
+  [
+   "2026-03-25",
+   "Mit dem EMFG-Begleitgesetz müssen Medien ihre Einnahmen aus staatlicher Werbung jährlich melden. Zugleich wurde laut Parlament das strikte Werbeverbot für Regierungsinserate gelockert.",
+   "Parlamentskorrespondenz Nr. 242/2026",
+   "https://www.parlament.gv.at/aktuelles/pk/jahr_2026/pk0242"
+  ],
+  [
+   "2026-04-15",
+   "Die Bundesregierung gab 2025 rund 11,8 Mio. € für Werbung aus (2024: 34 Mio. €); die öffentliche Hand insgesamt 384,3 Mio. €.",
+   "ORF",
+   "https://orf.at/stories/3426987/"
+  ]
+ ],
+ "regelung": [
+  "Alle Werbeaufträge öffentlicher Stellen sind ab dem ersten Euro halbjährlich an die KommAustria zu melden – auch Plakate und Beilagen; ab 10.000 € pro Halbjahr auch die Sujets.",
+  "Kampagnen über 150.000 € brauchen einen veröffentlichten Kampagnenbericht, über 1 Mio. € zusätzlich eine Wirkungsanalyse.",
+  "Verstöße gegen die Meldepflicht kosten bis 50.000 €, im Wiederholungsfall bis 100.000 €."
+ ],
+ "regelung_quelle": [
+  "RIS, Medienkooperations- und -förderungs-Transparenzgesetz",
+  "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007610"
+ ],
+ "offen": [
+  [
+   "Keine gesetzliche Obergrenze für Regierungsinserate oder die Öffentlichkeitsarbeit der Ministerien (Forderung 1.17).",
+   "Parlamentskorrespondenz Nr. 431/2023",
+   "https://www.parlament.gv.at/aktuelles/pk/jahr_2023/pk0431"
+  ],
+  [
+   "Keine Pflicht zu Compliance-Systemen in Medienunternehmen; die Förderung setzt nur Anreize (Forderung 5.2).",
+   "BGBl. I Nr. 163/2023",
+   "https://ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2023_I_163/BGBLA_2023_I_163.pdf"
+  ],
+  [
+   "Die vom Rechnungshof empfohlene Gesamtübersicht über Förderungen und Inserate gibt es nicht; Qualitätskriterien spielen bei der Förderung kaum eine Rolle (Forderung 5.1).",
+   "ORF",
+   "https://orf.at/stories/3400693/"
+  ],
+  [
+   "Wegen der erweiterten Meldepflicht seit 2024 sind die Inseratenzahlen nur eingeschränkt mit früheren Jahren vergleichbar.",
+   "ORF",
+   "https://orf.at/stories/3390709/"
+  ]
+ ],
+ "regierungsprogramm": [
+  "Das Regierungsprogramm 2025–2029 will den „Umgang mit Inseraten von Regierung und öffentlicher Hand definieren“, das Medientransparenzgesetz evaluieren, die Budgets für Informationstätigkeit um 10 % kürzen und ein Redaktionsstatut zur Fördervoraussetzung machen.",
+  "Regierungsprogramm 2025–2029, S. 141–145",
+  "https://www.bundeskanzleramt.gv.at/dam/jcr:8d78b028-70ba-4f60-a96e-2fca7324fd03/Regierungsprogramm_2025-2029.pdf"
+ ],
+ "slug": "inseratenkorruption"
+}
