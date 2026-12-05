@@ -1,0 +1,130 @@
+{
+ "titel": "Informationsfreiheit und Amtsgeheimnis",
+ "kurz": "Informationsfreiheit",
+ "seo_titel": "Informationsfreiheitsgesetz Österreich: Was gefordert wurde und was seit 2021 passiert ist",
+ "beschreibung": "Amtsgeheimnis abgeschafft, IFG seit 1. September 2025 in Kraft: Was das Antikorruptionsvolksbegehren forderte, was umgesetzt wurde und welche Lücken bleiben – mit Quellen.",
+ "forderungen": [
+  "4.8",
+  "4.9",
+  "4.10",
+  "4.17",
+  "4.18",
+  "4.19"
+ ],
+ "einleitung": "Das Volksbegehren forderte 2021 die Abschaffung des Amtsgeheimnisses und ein umfassendes Informationsfreiheitsgesetz. Das ist inzwischen der sichtbarste Erfolg: Seit 1. September 2025 gilt in Österreich ein Grundrecht auf Zugang zu Informationen. Wie weit es trägt, ist umstritten.",
+ "fakten": [
+  [
+   "2022-07-28",
+   "Eine Verfassungsnovelle verpflichtete alle Verwaltungsorgane, ab 1.1.2023 beauftragte Studien, Gutachten und Umfragen samt Kosten zu veröffentlichen (Art. 20 Abs. 5 B-VG).",
+   "BGBl. I Nr. 141/2022",
+   "https://www.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2022_I_141/BGBLA_2022_I_141.html"
+  ],
+  [
+   "2023-03-01",
+   "Der Europarat (GRECO) verlangte ein Informationsfreiheitsgesetz nach internationalem Standard mit proaktiver Veröffentlichung und wirksamer Aufsicht.",
+   "GRECO, 5. Evaluierungsrunde, Bericht Österreich",
+   "https://www.parlament.gv.at/dokument/XXVII/AB/13102/imfname_1544455.pdf"
+  ],
+  [
+   "2023-10-06",
+   "Die Regierungsvorlage kam ins Parlament. Volksbegehrens-Initiator Heinz Mayer nannte sie laut APA „eine große Enttäuschung“: Die Geheimhaltungsgründe blieben, und die Behörde entscheide selbst.",
+   "APA/vienna.at",
+   "https://www.vienna.at/experten-kritisieren-neues-informationsfreiheitsgesetz/8335711"
+  ],
+  [
+   "2024-01-31",
+   "Der Nationalrat beschloss das Informationsfreiheitsgesetz (IFG) samt Verfassungsänderung – mit den Stimmen von ÖVP, SPÖ und Grünen, gegen FPÖ und NEOS. Der Bundesrat folgte am 15.2.2024.",
+   "Parlament, 2238 d.B.",
+   "https://www.parlament.gv.at/gegenstand/XXVII/I/2238"
+  ],
+  [
+   "2024-02-26",
+   "Kundmachung im Bundesgesetzblatt: Das Amtsgeheimnis wird aus der Verfassung gestrichen, ein Grundrecht auf Information eingeführt (Art. 22a B-VG).",
+   "BGBl. I Nr. 5/2024",
+   "https://www.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2024_I_5/BGBLA_2024_I_5.html"
+  ],
+  [
+   "2025-07-09",
+   "Das Anpassungsgesetz ersetzte im Strafrecht das Amtsgeheimnis-Delikt durch die „Verletzung einer Pflicht zur Geheimhaltung“. Förderungen ab 1.500 € kommen in die Transparenzdatenbank.",
+   "Parlamentskorrespondenz Nr. 666/2025",
+   "https://www.parlament.gv.at/aktuelles/pk/jahr_2025/pk0666"
+  ],
+  [
+   "2025-09-01",
+   "Das IFG trat in Kraft. Laut Bundeskanzleramt fallen 259 von 2.093 Gemeinden unter die Pflicht, Informationen von sich aus zu veröffentlichen.",
+   "Bundeskanzleramt",
+   "https://www.bundeskanzleramt.gv.at/bundeskanzleramt/nachrichten-der-bundesregierung/2025/09/proell-informationsfreiheit-tritt-in-kraft-paradigmenwechsel-in-der-verwaltung-eingelaeutet.html"
+  ],
+  [
+   "2026-02-05",
+   "Erste Gerichtsentscheidungen zeigten laut ORF noch keine klare Linie; manche Behörden geben aus Unsicherheit weniger heraus.",
+   "ORF",
+   "https://orf.at/stories/3419254/"
+  ],
+  [
+   "2026-07-17",
+   "Der EU-Rechtsstaatlichkeitsbericht 2026 sieht das IFG positiv, verlangt aber Klarstellungen. Manche Ministerien veröffentlichen laut Forum Informationsfreiheit keinerlei Studien.",
+   "EU-Kommission, SWD(2026) 920",
+   "https://www.parlament.gv.at/dokument/XXVIII/EU/84741/imfname_11651267.pdf"
+  ],
+  [
+   "2026-08-30",
+   "Nach einem Jahr sagt das Forum Informationsfreiheit: „vieles besser geworden“, Fristen werden meist eingehalten. Kritik: kein Informationsfreiheitsbeauftragter, uneinheitliche Entscheidungen.",
+   "APA/Tiroler Tageszeitung",
+   "https://www.tt.com/artikel/30941163/ein-jahr-informationsfreiheit-laut-ngo-nun-vieles-besser"
+  ]
+ ],
+ "regelung": [
+  "Auskunft binnen 4 Wochen, Verlängerung um 4 Wochen möglich; bei Ablehnung Bescheid und Beschwerde ans Verwaltungsgericht; gebührenfrei (§§ 8, 11, 12 IFG).",
+  "Geheimhaltung nur nach Abwägung, z. B. nationale Sicherheit, Vorbereitung einer Entscheidung, Datenschutz, Geschäftsgeheimnisse (§ 6 IFG).",
+  "Verträge ab 100.000 € gelten als Information von allgemeinem Interesse (§ 2 IFG); veröffentlicht wird über das Informationsregister auf data.gv.at (§ 5 IFG).",
+  "Die Datenschutzbehörde berät, ist aber keine Beschwerdestelle; ein Evaluierungsbericht ist bis spätestens 1.9.2028 fällig (§§ 15, 20 IFG)."
+ ],
+ "regelung_quelle": [
+  "BGBl. I Nr. 5/2024",
+  "https://www.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2024_I_5/BGBLA_2024_I_5.html"
+ ],
+ "offen": [
+  [
+   "Keine unabhängige Kontroll- oder Schlichtungsstelle (Informationsfreiheitsbeauftragter).",
+   "APA/Tiroler Tageszeitung, 30.8.2026",
+   "https://www.tt.com/artikel/30941163/ein-jahr-informationsfreiheit-laut-ngo-nun-vieles-besser"
+  ],
+  [
+   "Gemeinden unter 5.000 Einwohnern müssen nicht von sich aus veröffentlichen; Landtage sind ausgenommen.",
+   "BGBl. I Nr. 5/2024",
+   "https://www.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2024_I_5/BGBLA_2024_I_5.html"
+  ],
+  [
+   "Spezialgesetze gehen dem IFG vor; Gerichte wenden diese Öffnungsklausel breit an.",
+   "Datenschutzbehörde, Update IFG (30.6.2026)",
+   "https://dsb.gv.at/sites/site0344/media/downloads/update_ifg_datenschutzbehoerde.pdf"
+  ],
+  [
+   "Die frühere Pflicht, Studien samt Kosten zu veröffentlichen (Art. 20 Abs. 5 B-VG), ist entfallen; das IFG verlangt weder Kosten noch Methoden (Forderung 4.19).",
+   "BGBl. I Nr. 5/2024",
+   "https://www.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2024_I_5/BGBLA_2024_I_5.html"
+  ],
+  [
+   "Ausschussprotokolle des Parlaments sind weiterhin nicht gesetzlich zu veröffentlichen (Forderung 4.17).",
+   "Parlament, „Was veröffentlicht das Parlament?“",
+   "https://www.parlament.gv.at/fachinfos/rlw/Was-veroeffentlicht-das-Parlament"
+  ],
+  [
+   "Die Schwellen für Direktvergaben wurden mit dem Vergaberechtsgesetz 2026 angehoben – Kritiker sehen weniger Transparenz (Forderung 4.18).",
+   "Parlamentskorrespondenz Nr. 1078/2025",
+   "https://www.parlament.gv.at/aktuelles/pk/jahr_2025/pk1078"
+  ]
+ ],
+ "regierungsprogramm": [
+  "Das Regierungsprogramm 2025–2029 sieht die „umfassende Umsetzung der Informationsfreiheit“ vor; ein Informationsfreiheitsbeauftragter, Ausschussprotokolle oder eine Studien-Veröffentlichungspflicht kommen darin nicht vor.",
+  "Regierungsprogramm 2025–2029, S. 135",
+  "https://www.bundeskanzleramt.gv.at/dam/jcr:8d78b028-70ba-4f60-a96e-2fca7324fd03/Regierungsprogramm_2025-2029.pdf"
+ ],
+ "initiatoren_2026": [
+  "Bei ihrer Bilanz am 24.6.2026 hoben die Initiatoren die Einführung des IFG und die Abschaffung des Amtsgeheimnisses ausdrücklich positiv hervor.",
+  "BVZ/APA",
+  "https://www.bvz.at/in-ausland/forderungen-ruf-nach-mehr-rechtsstaatlichkeit-und-gegen-korruption-528369953"
+ ],
+ "slug": "informationsfreiheit"
+}

@@ -440,3 +440,13 @@ details.faq p { margin: 0 0 18px; color: var(--ink-2); }
 .stat { text-align: center; }
 .play-dur { position: absolute; left: 50%; top: calc(56% + 54px); transform: translateX(-50%); white-space: nowrap; background: var(--ink); color: var(--bg); font: 600 .82rem/1 var(--head); padding: 7px 11px; letter-spacing: .02em; }
 @media (max-width: 860px) { .play-dur { top: calc(56% + 44px); font-size: .76rem; padding: 6px 9px; } }
+
+/* Themenseiten */
+.thema-forderungen { list-style: none; margin: 0 0 10px; padding: 0; display: grid; gap: 14px; }
+.thema-forderung { border: 1px solid var(--line); background: var(--bg); padding: 14px 16px; }
+.thema-forderung p { margin: 6px 0 8px; }
+.thema-forderung .fid { font: 700 .9rem var(--head); }
+.chips-row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.thema-liste { padding-left: 1.2em; display: grid; gap: 8px; }
+.thema-zeit { margin-top: 18px; }
+.thema-zeit .tl-body p { margin: 0 0 4px; }

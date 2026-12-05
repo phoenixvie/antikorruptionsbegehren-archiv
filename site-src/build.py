@@ -87,7 +87,7 @@ def zahl(n):
 def pct(x):
     return (f"{x:.1f}" if x != int(x) else f"{int(x)}").replace(".", ",") + " %"
 
-NAV = [("forderungen.html", "Forderungen"), ("parteien.html", "Parteien"), ("chronik.html", "Chronik"),
+NAV = [("forderungen.html", "Forderungen"), ("themen.html", "Themen"), ("parteien.html", "Parteien"), ("chronik.html", "Chronik"),
        ("menschen.html", "Menschen"), ("ergebnis.html", "Bilanz"), ("material.html", "Dokumente"), ("ueber.html", "Über")]
 
 def zaehler():
@@ -205,6 +205,18 @@ VB_THING = {"@type": "Thing", "name": "Rechtsstaat & Antikorruptionsvolksbegehre
             "description": "Österreichisches Volksbegehren 2021–2023 mit 72 Forderungen gegen Korruption und für Rechtsstaatlichkeit; 307.629 Unterschriften.",
             "sameAs": ["https://www.parlament.gv.at/gegenstand/XXVII/I/1626"]}
 def fslug(fid): return fid.replace(".", "-")
+
+# Themenseiten: recherchierte Entwicklungen seit 2021 (data/themen/*.json, jede Aussage mit Quelle)
+THEMEN_REIHE = ["informationsfreiheit", "parteienfinanzierung", "bundesstaatsanwaltschaft", "inseratenkorruption", "postenschacher", "lobbying"]
+THEMENSEITEN = [json.loads((ROOT / f"data/themen/{k}.json").read_text(encoding="utf-8")) for k in THEMEN_REIHE if (ROOT / f"data/themen/{k}.json").exists()]
+THEMA_ZU_FORDERUNG = {fid: t["slug"] for t in THEMENSEITEN for fid in t["forderungen"]}
+THEMEN_STAND = "2026-12-05"
+
+def datum_frei(s):
+    """„2026-12-05“ → „5. Dezember 2026“, „2022-09“ → „September 2022“."""
+    if len(s) == 10: return datum(s)
+    if len(s) == 7: return f"{MONATE[int(s[5:7])-1]} {s[:4]}"
+    return s
 
 FAQ = [
  ("Was war das Rechtsstaat & Anti-Korruptionsvolksbegehren?",
@@ -396,6 +408,13 @@ def build_index():
  </div>
 </section>
 {faq_html()}
+
+<section class="band">
+ <div class="wrap">
+  <div class="section-head"><div><span class="eyebrow">Stand Dezember 2026</span><h2>Was ist seit 2021 passiert?</h2><p>Die großen Themen des Volksbegehrens – mit Gesetzen, Entwürfen und offenen Punkten bis heute, jede Aussage mit Quelle.</p></div><a class="arrow-link" href="themen.html">Alle Themen {icon("arrow-right")}</a></div>
+  <div class="cards">{"".join(f'<a class="card" href="themen/{t["slug"]}.html"><div class="card-body"><h3>{e(t["titel"])}</h3><p>{e(t["einleitung"][:150].rsplit(" ", 1)[0])} …</p><span class="arrow-link">Zum Thema {icon("arrow-right")}</span></div></a>' for t in THEMENSEITEN)}</div>
+ </div>
+</section>
 
 <section class="band band-alt">
  <div class="wrap">
@@ -836,6 +855,10 @@ def build_forderung_pages():
                     if m["mehrheit"] else '<p class="muted small">Nach den Antworten der Parteien gab es 2021 für diese Forderung keine sichere Mehrheit im Nationalrat.</p>')
         neos = f'<div class="callout blue"><h3>Begründung der NEOS</h3><p>{e(m["neos_begruendung"])}</p><p class="small muted">Aus dem Antwortschreiben vom 1. Juli 2021 · <a href="../assets/dokumente/parteien-check-antwort-neos.pdf">PDF</a></p></div>' if m and m.get("neos_begruendung") else ""
         status = f'<div class="callout" style="border-left-color:var(--yes);background:var(--bg-soft)"><h3>Laut Bilanz 2026 umgesetzt</h3><p>{e(UMGESETZT_2026[f["id"]])}</p><p class="small muted">Bilanz der Initiatoren vom 24. Juni 2026 · <a href="../ergebnis.html#bilanz-2026">mehr dazu</a></p></div>' if f["id"] in UMGESETZT_2026 else ""
+        thema_link = ""
+        if f["id"] in THEMA_ZU_FORDERUNG:
+            tt = next(x for x in THEMENSEITEN if x["slug"] == THEMA_ZU_FORDERUNG[f["id"]])
+            thema_link = f'<div class="callout"><h3>Was ist seither passiert?</h3><p>Die Entwicklung seit 2021 – Gesetze, Entwürfe, offene Punkte – steht auf der Themenseite <a href="../themen/{tt["slug"]}.html">{e(tt["titel"])}</a>.</p></div>'
         kurz = f["text"] if len(f["text"]) <= 70 else f["text"][:70].rsplit(" ", 1)[0] + " …"
         title = f'Forderung {f["id"]}: {kurz}'
         pager = '<nav class="pager" aria-label="Weitere Forderungen">'
@@ -848,6 +871,7 @@ def build_forderung_pages():
  <h1>Forderung {f["id"]}</h1>
  <blockquote class="demand-quote">{e(f["text"])}</blockquote>
  {status}
+ {thema_link}
  <h2 style="font-size:1.3rem;margin-top:2rem">Wie standen die Parteien dazu? (Juli 2021)</h2>
  <div class="table-wrap" style="max-width:30rem"><table><tbody>{rows}</tbody></table></div>
  {mehr}
@@ -862,6 +886,65 @@ def build_forderung_pages():
         page(f'forderung/{fslug(f["id"])}.html', title, body, desc, "forderungen.html", jsonld=[cw], priority="0.7")
 
 # ---------------------------------------------------------------- Dateien für Suchmaschinen und KI
+def build_themen():
+    """Themenseiten: Was das Volksbegehren forderte – und was seit 2021 passiert ist (mit Quellen)."""
+    if not THEMENSEITEN: return
+    alle = {f["id"]: (t_, f) for t_ in THEMEN for f in t_["forderungen"]}
+    def quelle(titel, url):
+        return f'<a href="{e(url)}" rel="noopener">{e(titel)}</a>' if url else e(titel)
+    for t in THEMENSEITEN:
+        dem = ""
+        for fid in sorted(t["forderungen"], key=lambda x: [int(n) for n in x.split(".")]):
+            if fid not in alle: continue
+            _, f = alle[fid]; m = MX.get(fid)
+            chips = "".join(pos_chip(p, m["positionen"][p], label=True) for p in MATRIX["parteien"]) if m else ""
+            badge = '<span class="tag mehr">2021 Mehrheit möglich</span>' if m and m.get("mehrheit") else ""
+            ums = '<span class="tag" style="background:var(--yes);color:#fff">laut Bilanz 2026 umgesetzt</span>' if fid in UMGESETZT_2026 else ""
+            dem += f'''<li class="thema-forderung"><a class="fid" href="forderung/{fslug(fid)}.html">Forderung {fid}</a> {ums}<p>{e(f["text"])}</p>{('<div class="chips-row" aria-label="Positionen der Parteien 2021">' + chips + " " + badge + "</div>") if chips else ""}</li>'''
+        kd = lambda d: datum(d, True) if len(d) == 10 else (f"{d[5:7]}.{d[:4]}" if len(d) == 7 else d)
+        zeit = "".join(f'''<li class="tl parlament"><time datetime="{d}">{kd(d)}</time><span class="dot" aria-hidden="true"></span><div class="tl-body"><p>{e(txt)}</p><p class="small muted">Quelle: {quelle(qt, qu)}</p></div></li>''' for d, txt, qt, qu in sorted(t["fakten"], key=lambda x: x[0]))
+        regel = ""
+        if t.get("regelung"):
+            qt, qu = t["regelung_quelle"]
+            regel = '<h2>So regelt es das Gesetz</h2><ul class="thema-liste">' + "".join(f"<li>{e(x)}</li>" for x in t["regelung"]) + f'</ul><p class="small muted">Quelle: {quelle(qt, qu)}</p>'
+        offen = "".join(f'<li>{e(txt)} <span class="small muted">– {quelle(qt, qu)}</span></li>' for txt, qt, qu in t["offen"])
+        rp = t.get("regierungsprogramm")
+        rp_html = f'<h2>Was die Regierung plant</h2><p>{e(rp[0])}</p><p class="small muted">Quelle: {quelle(rp[1], rp[2])}</p>' if rp else ""
+        ini = t.get("initiatoren_2026")
+        ini_html = f'<div class="callout blue"><h3>Was die Initiatoren 2026 sagen</h3><p>{e(ini[0])}</p><p class="small muted">Quelle: {quelle(ini[1], ini[2])} · <a href="ergebnis.html#bilanz-2026">Bilanz 2026 im Archiv</a></p></div>' if ini else ""
+        andere = " · ".join(f'<a href="themen/{x["slug"]}.html">{e(x["kurz"])}</a>' for x in THEMENSEITEN if x["slug"] != t["slug"])
+        body = page_hero("Thema", e(t["titel"]), e(t["einleitung"])) + f'''
+<section class="band"><div class="wrap"><article class="article">
+ <p class="small muted">Stand: {datum(THEMEN_STAND)} · Zusammenstellung dieses inoffiziellen Archivs aus öffentlichen Quellen, keine Stellungnahme der Initiatoren.</p>
+ <h2>Was seit 2021 passiert ist</h2>
+ <ol class="timeline thema-zeit">{zeit}</ol>
+ {regel}
+ <h2>Was offen ist</h2>
+ <ul class="thema-liste">{offen}</ul>
+ {rp_html}
+ {ini_html}
+ <h2>Was das Volksbegehren 2021 forderte</h2>
+ <ul class="thema-forderungen">{dem}</ul>
+ <p class="small muted">Positionen der Parteien laut <a href="parteien.html">Parteien-Check vom Juli 2021</a>: ✓ Zustimmung · ~ offen oder mit Vorbehalt · ✕ Ablehnung.</p>
+ <div class="source-box"><p><strong>Hinweis:</strong> Jede Aussage auf dieser Seite ist mit ihrer Quelle verlinkt. Fehler oder Neuigkeiten bitte an die Adresse im <a href="impressum.html">Impressum</a>.</p></div>
+ <p style="margin-top:28px"><strong>Weitere Themen:</strong> {andere} · <a href="themen.html">Alle Themen</a></p>
+</article></div></section>'''
+        body = body.replace('href="themen/', 'href="').replace('href="forderung/', 'href="../forderung/').replace('href="parteien.html', 'href="../parteien.html').replace('href="ergebnis.html', 'href="../ergebnis.html').replace('href="impressum.html', 'href="../impressum.html').replace('href="themen.html', 'href="../themen.html')
+        art = {"@type": "Article", "headline": t["seo_titel"], "description": t["beschreibung"], "inLanguage": "de-AT",
+               "dateModified": THEMEN_STAND, "datePublished": "2026-12-05", "about": t["titel"],
+               "author": {"@type": "Organization", "name": "Antikorruptionsbegehren-Archiv (inoffiziell)", "url": SITE_URL},
+               "citation": sorted({x[3] for x in t["fakten"] if x[3]})}
+        page(f'themen/{t["slug"]}.html', t["seo_titel"], body, t["beschreibung"], "themen.html", jsonld=[art], og_type="article", lastmod=THEMEN_STAND, priority="0.8")
+    # Übersicht
+    karten = "".join(f'''<a class="card" href="themen/{t["slug"]}.html"><div class="card-body"><span class="eyebrow">{len(t["forderungen"])} Forderungen</span><h3>{e(t["titel"])}</h3><p>{e(t["beschreibung"])}</p><span class="arrow-link">Zum Thema {icon("arrow-right")}</span></div></a>''' for t in THEMENSEITEN)
+    body = page_hero("Themen", "Was gefordert wurde – und was seither passiert ist",
+                     "Die großen Dauerthemen des Volksbegehrens, verknüpft mit dem, was Parlament und Regierung seit 2021 beschlossen, geplant oder liegen gelassen haben. Jede Aussage mit Quelle.") + f'''
+<section class="band"><div class="wrap"><div class="cards">{karten}</div>
+<p class="small muted" style="margin-top:24px">Stand: {datum(THEMEN_STAND)}. Zusammenstellung dieses inoffiziellen Archivs, keine Stellungnahme der Initiatoren.</p></div></section>'''
+    page("themen.html", "Themen: Informationsfreiheit, Bundesstaatsanwaltschaft, Lobbying & mehr", body,
+         "Informationsfreiheit, Parteienfinanzierung, Bundesstaatsanwaltschaft, Inseratenkorruption, Postenschacher, Lobbying: Forderungen des Antikorruptionsvolksbegehrens und der Stand 2026.",
+         "themen.html", lastmod=THEMEN_STAND, priority="0.8")
+
 def build_seo_files():
     # Daten
     d = OUT / "daten"; d.mkdir(exist_ok=True)
@@ -899,6 +982,7 @@ def build_seo_files():
              "## Seiten",
              f"- [Die 72 Forderungen]({SITE_URL}forderungen.html): Volltext nach Themen, jede Forderung auch als eigene Seite unter {SITE_URL}forderung/<thema>-<nr>.html",
              f"- [Parteien-Check 2021]({SITE_URL}parteien.html): Position jeder Partei zu jeder Forderung",
+             f"- [Themen]({SITE_URL}themen.html): Was seit 2021 passiert ist, mit Quellen – " + ", ".join(f"[{t['kurz']}]({SITE_URL}themen/{t['slug']}.html)" for t in THEMENSEITEN),
              f"- [Ergebnis und Bilanz]({SITE_URL}ergebnis.html): Unterschriften nach Bundesland, Parlament, Bilanz 2023 und 2026",
              f"- [Chronik]({SITE_URL}chronik.html): Presseaussendungen, Website-Beiträge, Veranstaltungen, Parlament",
              f"- [Menschen]({SITE_URL}menschen.html): Proponent:innen und Unterstützer:innen",
@@ -1047,7 +1131,7 @@ def main():
     (OUT / ".nojekyll").write_text("")
     build_index(); build_forderungen(); build_parteien(); build_chronik(); build_presse()
     build_beitraege(); build_material()
-    build_menschen(); build_ergebnis(); build_ueber(); build_forderung_pages(); build_impressum(); build_404()
+    build_menschen(); build_ergebnis(); build_ueber(); build_forderung_pages(); build_themen(); build_impressum(); build_404()
     build_seo_files()
     n = len(list(OUT.rglob("*.html")))
     print(f"{n} Seiten nach {OUT} geschrieben")

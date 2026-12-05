@@ -1,0 +1,73 @@
+{
+ "titel": "Lobbying und legislativer Fußabdruck",
+ "kurz": "Lobbying",
+ "seo_titel": "Lobbying-Gesetz Österreich: Forderungen des Volksbegehrens und Stand 2026",
+ "beschreibung": "Das Lobbying-Gesetz gilt seit 2013 unverändert. Was das Antikorruptionsvolksbegehren forderte, was Rechnungshof, Europarat und EU-Kommission sagen – mit Quellen.",
+ "forderungen": [
+  "4.11",
+  "4.12",
+  "4.20"
+ ],
+ "einleitung": "Das Volksbegehren forderte ein schärferes Lobbying-Gesetz und einen „legislativen Fußabdruck“, der zeigt, wer an einem Gesetz mitgeschrieben hat. Hier hat sich seit 2021 kaum etwas bewegt.",
+ "fakten": [
+  [
+   "2019-11-15",
+   "Der Rechnungshof stellte fest, dass das Lobbying-Register kaum Aussagekraft hat: Nur in 9 von 364 Einträgen war angegeben, welches Gesetz beeinflusst werden sollte.",
+   "Rechnungshof",
+   "https://www.rechnungshof.gv.at/rh/home/news/news/news_1/Lobbyregister_soll_fuer_Buergerinnen_und_Buerger_informativ.html"
+  ],
+  [
+   "2023-03-01",
+   "Der Europarat (GRECO) nannte das Lobbying-Gesetz eher eine „bürokratische Übung“ und empfahl einen legislativen Fußabdruck sowie die Offenlegung von Treffen der Regierung mit Lobbyisten.",
+   "GRECO, 5. Evaluierungsrunde",
+   "https://www.parlament.gv.at/dokument/XXVII/AB/13102/imfname_1544455.pdf"
+  ],
+  [
+   "2026-04-23",
+   "Die Grünen beantragten im Parlament, das Register zu öffnen, Kontrollen und Sanktionen einzuführen und einen legislativen Fußabdruck zu schaffen. Der Justizausschuss vertagte den Antrag am 30.6.2026.",
+   "Parlament, 832/A(E)",
+   "https://www.parlament.gv.at/gegenstand/XXVIII/A/832"
+  ],
+  [
+   "2026-07-17",
+   "Der EU-Rechtsstaatlichkeitsbericht 2026 sieht – wie schon 2024 und 2025 – keine Fortschritte beim Lobbying-Rahmen. Treffen von Abgeordneten oder Beamten mit Interessenvertretern werden nicht veröffentlicht.",
+   "EU-Kommission, SWD(2026) 920",
+   "https://www.parlament.gv.at/dokument/XXVIII/EU/84741/imfname_11651267.pdf"
+  ],
+  [
+   "2026-08-27",
+   "Laut Europarat bleibt die Empfehlung zu Lobbying-Regeln für Abgeordnete „nicht umgesetzt“; Gesamturteil weiter „insgesamt unbefriedigend“.",
+   "GRECO, 4. Runde, Umsetzungsbericht 2026",
+   "https://www.bmj.gv.at/dam/jcr:25328f9f-c9e2-4c85-8121-cd9c96e7d8dc/GrecoRC4(2026)-Final-deu-4th%20Interim-Austria-PUBLIC.pdf"
+  ],
+  [
+   "2026-12-05",
+   "Das Lobbying- und Interessenvertretungs-Transparenz-Gesetz wurde seit seiner Stammfassung 2012 (in Kraft 2013) nie geändert.",
+   "RIS, LobbyG (geltende Fassung)",
+   "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007924"
+  ]
+ ],
+ "offen": [
+  [
+   "Keine Novelle des Lobbying-Gesetzes seit 2012 (Forderung 4.11).",
+   "RIS",
+   "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007924"
+  ],
+  [
+   "Kein legislativer Fußabdruck; Kontakte mit Lobbyisten werden nicht offengelegt (Forderung 4.12).",
+   "EU-Kommission, SWD(2026) 920",
+   "https://www.parlament.gv.at/dokument/XXVIII/EU/84741/imfname_11651267.pdf"
+  ],
+  [
+   "Keine allgemeine Offenlegungspflicht für Interessenkonflikte in Beratungs- und Entscheidungsgremien; ein Verhaltenskodex für Minister ist nicht beschlossen (Forderung 4.20).",
+   "EU-Kommission, SWD(2026) 920",
+   "https://www.parlament.gv.at/dokument/XXVIII/EU/84741/imfname_11651267.pdf"
+  ]
+ ],
+ "regierungsprogramm": [
+  "Lobbying, Lobbying-Gesetz und legislativer Fußabdruck kommen im Regierungsprogramm 2025–2029 nicht vor. Vorgesehen ist eine „Verpflichtung zur ausreichenden Begutachtung von Ministerialentwürfen“.",
+  "Regierungsprogramm 2025–2029, S. 135",
+  "https://www.bundeskanzleramt.gv.at/dam/jcr:8d78b028-70ba-4f60-a96e-2fca7324fd03/Regierungsprogramm_2025-2029.pdf"
+ ],
+ "slug": "lobbying"
+}
