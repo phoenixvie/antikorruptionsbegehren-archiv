@@ -67,6 +67,7 @@ SITE_URL = "https://example.org/"  # aus site-src/config.json, mit abschließend
 PAGES = []  # (pfad, lastmod, priority) für sitemap.xml
 CNAME = None
 IMPRESSUM = None
+INDEXNOW_KEY = ""  # öffentlicher IndexNow-Schlüssel aus config.json
 STATISTIK = ""  # Adresse des eigenen Statistik-Servers aus config.json; leer = keine Zählung
 BUILD_DATE = datetime.date.today().isoformat()
 e = lambda s: html.escape(str(s), quote=True)
@@ -882,6 +883,8 @@ def build_seo_files():
     bots = ["Googlebot", "Bingbot", "GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "Claude-User", "PerplexityBot", "Perplexity-User", "Google-Extended", "Applebot-Extended", "CCBot", "DuckAssistBot", "Meta-ExternalAgent"]
     robots = "# Antikorruptionsbegehren-Archiv: Inhalte dürfen gelesen, durchsucht und zitiert werden.\n" + "".join(f"User-agent: {x}\nAllow: /\n\n" for x in bots) + "User-agent: *\nAllow: /\n\n" + f"Sitemap: {SITE_URL}sitemap.xml\n"
     (OUT / "robots.txt").write_text(robots, encoding="utf-8")
+    # IndexNow (Bing, Yandex, Seznam …): öffentliche Schlüsseldatei, damit tools/indexnow.py neue/geänderte Seiten melden kann
+    if INDEXNOW_KEY: (OUT / f"{INDEXNOW_KEY}.txt").write_text(INDEXNOW_KEY, encoding="utf-8")
     # llms.txt (Kurzfassung) und llms-full.txt (Volltext)
     S_ = MATRIX["zusammenfassung"] if MATRIX else {}
     lines = [f"# {SITE}", "",
@@ -1035,11 +1038,11 @@ def build_404():
     page("404.html", "Nicht gefunden", body, "Seite nicht gefunden.", noindex=True)
 
 def main():
-    global REPO_URL, SITE_URL, CNAME, IMPRESSUM, STATISTIK
+    global REPO_URL, SITE_URL, CNAME, IMPRESSUM, STATISTIK, INDEXNOW_KEY
     cfg = ROOT / "site-src/config.json"
     if cfg.exists():
         c = json.loads(cfg.read_text())
-        IMPRESSUM = c["impressum"]; REPO_URL = c["repo_url"]; SITE_URL = c["site_url"].rstrip("/") + "/"; CNAME = c.get("cname"); STATISTIK = c.get("statistik", "")
+        IMPRESSUM = c["impressum"]; REPO_URL = c["repo_url"]; SITE_URL = c["site_url"].rstrip("/") + "/"; CNAME = c.get("cname"); STATISTIK = c.get("statistik", ""); INDEXNOW_KEY = c.get("indexnow_key", "")
     shutil.copytree(SRC / "assets", OUT / "assets", dirs_exist_ok=True)
     (OUT / ".nojekyll").write_text("")
     build_index(); build_forderungen(); build_parteien(); build_chronik(); build_presse()
