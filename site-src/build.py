@@ -652,6 +652,7 @@ def archiv_kopf(iso, key):
     """Kopfzeile für archivierte Texte der Initiative + ggf. redaktioneller Hinweis des Archivs."""
     out = f'<div class="archiv-kopf"><p>Archivierter Text der Initiative im Originalwortlaut vom {datum(iso)}. Keine Aussage des Archivs; spätere Entwicklungen sind nicht berücksichtigt.</p></div>'
     h = HINWEISE.get(key)
+    if isinstance(h, str): h = HINWEISE.get(h)
     if h:
         q = " ".join(f'<a href="{e(u)}" rel="noopener">{e(t)}</a>.' for t, u in h["quellen"])
         out += f'<div class="archiv-hinweis"><p><strong>Hinweis des Archivs (Stand {datum(h["stand"])}):</strong> {h["html"]} <span class="small">Quellen: {q}</span></p></div>'

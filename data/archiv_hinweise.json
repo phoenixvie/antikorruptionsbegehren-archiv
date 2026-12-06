@@ -1,12 +1,82 @@
 {
-  "_info": "Redaktionelle Hinweise des Archivs zu Aussendungen/Beiträgen, die namentliche Vorwürfe gegen Einzelpersonen enthalten. Schlüssel: Aussendungs-ID (Presse) oder Slug (Website-Beitrag). Nur mit mindestens zwei übereinstimmenden Quellen.",
+  "_info": "Redaktionelle Hinweise des Archivs zu Aussendungen/Beiträgen, die namentliche Vorwürfe gegen Einzelpersonen enthalten. Schlüssel: Aussendungs-ID (Presse) oder Slug (Website-Beitrag). Nur mit mindestens zwei übereinstimmenden Quellen. Ein Text als Wert verweist auf einen anderen Schlüssel (gleicher Text als Aussendung und Website-Beitrag).",
   "OTS_20210827_OTS0098": {
     "stand": "2026-12-06",
     "html": "Das hier erwähnte Urteil vom 27. August 2021 war zum Zeitpunkt der Aussendung nicht rechtskräftig. Das Oberlandesgericht Wien hob es 2022 auf (berichtet am 30. August 2022). Im wiederholten Verfahren wurden Heinz-Christian Strache und der Mitangeklagte am 10. Jänner 2023 am Landesgericht für Strafsachen Wien freigesprochen; nachdem die WKStA ihre Berufung zurückgezogen hatte, sind die Freisprüche seit 3. März 2023 rechtskräftig.",
     "quellen": [
-      ["vienna.at (APA), 3.3.2023: Freisprüche im Prozess um Strache sind rechtskräftig", "https://www.vienna.at/freisprueche-im-prozess-um-strache-sind-rechtskraeftig/7942144"],
-      ["Salzburg24 (APA), 3.3.2023: Strache-Freispruch ist rechtskräftig", "https://www.salzburg24.at/news/oesterreich/strache-freispruch-ist-rechtskraeftig-art-263098"],
-      ["Tiroler Tageszeitung, 30.8.2022: OLG Wien hob Prikraf-Verurteilung Straches auf", "https://www.tt.com/artikel/30830211/olg-wien-hob-prikraf-verurteilung-straches-auf"]
+      [
+        "vienna.at (APA), 3.3.2023: Freisprüche im Prozess um Strache sind rechtskräftig",
+        "https://www.vienna.at/freisprueche-im-prozess-um-strache-sind-rechtskraeftig/7942144"
+      ],
+      [
+        "Salzburg24 (APA), 3.3.2023: Strache-Freispruch ist rechtskräftig",
+        "https://www.salzburg24.at/news/oesterreich/strache-freispruch-ist-rechtskraeftig-art-263098"
+      ],
+      [
+        "Tiroler Tageszeitung, 30.8.2022: OLG Wien hob Prikraf-Verurteilung Straches auf",
+        "https://www.tt.com/artikel/30830211/olg-wien-hob-prikraf-verurteilung-straches-auf"
+      ]
     ]
-  }
+  },
+  "OTS_20210930_OTS0202": {
+    "stand": "2026-12-06",
+    "html": "Das hier erwähnte Urteil gegen Nicolas Sarkozy (Bygmalion-Verfahren) war zum Zeitpunkt der Aussendung nicht rechtskräftig. Das Berufungsgericht Paris verurteilte ihn am 14. Februar 2024 zu einem Jahr Haft, davon sechs Monate auf Bewährung; die Cour de cassation wies seine Revision am 26. November 2025 zurück, damit ist die Verurteilung endgültig.",
+    "quellen": [
+      [
+        "Public Sénat, 14.2.2024: Affaire Bygmalion – condamné en appel",
+        "https://www.publicsenat.fr/actualites/politique/affaire-bygmalion-nicolas-sarkozy-condamne-en-appel-a-un-an-de-prison-dont-six-mois-avec-sursis"
+      ],
+      [
+        "Le Monde du Droit, 26.11.2025: Affaire Bygmalion – définitivement condamné",
+        "https://www.lemondedudroit.fr/judiciaire/326-droit-penal/101842-affaire-bygmalion-nicolas-sarkozy-definitivement-condamne.html"
+      ],
+      [
+        "RTBF, 26.11.2025: la condamnation de Sarkozy confirmée",
+        "https://www.rtbf.be/article/affaire-bygmalion-la-condamnation-de-sarkozy-confirmee-sa-deuxieme-definitive-11637952"
+      ]
+    ]
+  },
+  "sarkozy-urteil-antikorruptionsbegehren-fordert-schaerfere-sanktionen-auch-in-oesterreich": "OTS_20210930_OTS0202",
+  "OTS_20211127_OTS0013": {
+    "stand": "2026-12-06",
+    "html": "Gabriele Aicher kündigte am 4. Mai 2022 an, ihre Funktion als Rechtsschutzbeauftragte mit 30. Juni 2022 zurückzulegen; Justizministerin Zadić sprach von einer persönlichen Entscheidung. Ein Ergebnis einer Untersuchung der hier erhobenen Vorwürfe ist dem Archiv nicht bekannt.",
+    "quellen": [
+      [
+        "ORF, 4.5.2022",
+        "https://orf.at/stories/3263610/"
+      ],
+      [
+        "vienna.at (APA), 4.5.2022: Zadić sieht persönliche Entscheidung hinter Amtsverzicht Aichers",
+        "https://www.vienna.at/zadic-sieht-persoenliche-entscheidung-hinter-amtsverzicht-aichers/7409746"
+      ]
+    ]
+  },
+  "antikorruptionsbegehren-fordert-rechtsschutzbeauftragte-zum-ruecktritt-auf": "OTS_20211127_OTS0013",
+  "OTS_20220313_OTS0020": {
+    "stand": "2026-12-06",
+    "html": "In einem Strafverfahren gegen Johann Fuchs (Verletzung des Amtsgeheimnisses, Falschaussage vor dem Ibiza-Untersuchungsausschuss) hob das Oberlandesgericht Innsbruck einen Schuldspruch aus dem Jahr 2022 auf; im neuen Verfahren wurde Fuchs am 14. März 2023 freigesprochen, das Oberlandesgericht Innsbruck bestätigte den Freispruch laut APA im August 2023. Christian Pilnacek war in einem Verfahren wegen Verletzung des Amtsgeheimnisses rechtskräftig freigesprochen worden (Juli 2022); er ist im Oktober 2023 verstorben.",
+    "quellen": [
+      [
+        "Tiroler Tageszeitung, 21.12.2022: OLG Innsbruck hob Schuldsprüche in Causa Fuchs auf",
+        "https://www.tt.com/artikel/30841067/olg-innsbruck-hob-schuldsprueche-in-causa-fuchs-auf"
+      ],
+      [
+        "vienna.at (APA), 14.3.2023: Freispruch für Wiener OStA-Leiter Fuchs",
+        "https://www.vienna.at/freispruch-fur-wiener-osta-leiter-fuchs/7962223"
+      ],
+      [
+        "vienna.at (APA), 24.8.2023: OLG bestätigt Freispruch für OStA-Leiter Fuchs",
+        "https://www.vienna.at/olg-bestatigt-freispruch-fur-osta-leiter-fuchs/8253235"
+      ],
+      [
+        "ORF, 7.7.2022: Freispruch für Pilnacek in Amtsgeheimnisprozess bestätigt",
+        "https://orf.at/stories/3274994/"
+      ],
+      [
+        "Der Standard, 12.6.2026: Staatsanwaltschaft Eisenstadt beendet Pilnacek-Verfahren",
+        "https://www.derstandard.at/story/3000000327040/staatsanwaltschaft-eisenstadt-beendet-pilnacek-verfahren"
+      ]
+    ]
+  },
+  "causa-fuchs-pilnacek-volksbegehren-kritisiert-bm-zadic-und-fordert-bundesstaatsanwaltschaft": "OTS_20220313_OTS0020"
 }
