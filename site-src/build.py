@@ -4,7 +4,7 @@
 Aufruf:  python3 site-src/build.py
 Keine Abhängigkeiten außer der Python-Standardbibliothek.
 """
-import json, html, re, shutil, pathlib, datetime
+import json, html, re, shutil, pathlib, datetime, sys
 from icons import icon, LOGO, HERO, THEME_ART, ALL_ART
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -23,6 +23,7 @@ TERMINE = _load("termine", [])
 UNTERST = _load("unterstuetzer", [])
 NEOS = _load("neos_antwort", None)
 MATRIX = _load("parteien_matrix", None)
+HINWEISE = {k: v for k, v in _load("archiv_hinweise", {}).items() if not k.startswith("_")}
 MX = {r["id"]: r for r in MATRIX["forderungen"]} if MATRIX else {}
 POS_CLS = {"Ja": "ja", "o/mV": "omv", "Nein": "nein"}
 POS_SYM = {"Ja": "✓", "o/mV": "~", "Nein": "✕"}
@@ -489,7 +490,7 @@ def build_parteien():
  </div>
  <figure>
   <a href="assets/img/parteien-infografik.jpg"><img class="figure-frame" src="assets/img/parteien-infografik.jpg" width="1753" height="1240" loading="lazy" alt="Original-Infografik des Volksbegehrens: Für ÖVP, SPÖ, FPÖ, Grüne und NEOS zeigt je ein Tortendiagramm pro Themenblock den Anteil an Zustimmung (grün), offener Position oder Zustimmung mit Vorbehalt (gelb) und Ablehnung (rot). Gesamtübereinstimmung: ÖVP 51,4 %, SPÖ 97,2 %, FPÖ 71,5 %, Grüne 89,6 %, NEOS 94,4 %. Die ÖVP-Diagramme sind fast vollständig gelb; Ablehnungen gab es vereinzelt bei FPÖ, Grünen und NEOS."></a>
-  <figcaption>Original-Infografik des Volksbegehrens vom 27. Juli 2021, nach Themenblock. Grün: Zustimmung · Gelb: offen oder mit Vorbehalt · Rot: Ablehnung. Zum Vergrößern anklicken.</figcaption>
+  <figcaption>Original-Infografik des Volksbegehrens vom 27. Juli 2021, nach Themenblock. Grün: Zustimmung · Gelb: offen oder mit Vorbehalt · Rot: Ablehnung. Zum Vergrößern anklicken.<br>Quelle: <a href="https://www.ots.at/presseaussendung/OBS_20210727_OBS0026" rel="noopener">OTS-Aussendung des Volksbegehrens vom 27.7.2021</a>.</figcaption>
  </figure>
 </div></section>
 
@@ -647,6 +648,15 @@ def build_chronik():
 <section class="band-tight"><div class="wrap"><ol class="timeline" style="margin-top:12px">{items}</ol></div></section>'''
     page("chronik.html", "Chronik 2021–2023: Presse, Veranstaltungen, Parlament", body, "Chronik des Antikorruptionsvolksbegehrens 2021–2023: alle Presseaussendungen, Termine und parlamentarischen Schritte.", "chronik.html")
 
+def archiv_kopf(iso, key):
+    """Kopfzeile für archivierte Texte der Initiative + ggf. redaktioneller Hinweis des Archivs."""
+    out = f'<div class="archiv-kopf"><p>Archivierter Text der Initiative im Originalwortlaut vom {datum(iso)}. Keine Aussage des Archivs; spätere Entwicklungen sind nicht berücksichtigt.</p></div>'
+    h = HINWEISE.get(key)
+    if h:
+        q = " ".join(f'<a href="{e(u)}" rel="noopener">{e(t)}</a>.' for t, u in h["quellen"])
+        out += f'<div class="archiv-hinweis"><p><strong>Hinweis des Archivs (Stand {datum(h["stand"])}):</strong> {h["html"]} <span class="small">Quellen: {q}</span></p></div>'
+    return out
+
 def build_presse():
     for i, p in enumerate(PRESS):
         prev = PRESS[i-1] if i > 0 else None
@@ -664,6 +674,7 @@ def build_presse():
         body = f'''<section class="band-tight band-alt"><div class="wrap"><a class="arrow-link" href="../chronik.html">{icon("arrow-left")} Zur Chronik</a></div></section>
 <section class="band" style="padding-top:40px"><div class="wrap"><article class="article">
  <div class="article-meta"><span>{icon("calendar", "")} {datum(p["datum"])}, {p["zeit"]} Uhr</span><span>{art}</span><span>{p["woerter"]} Wörter</span></div>
+ {archiv_kopf(p["datum"], p["id"])}
  <h1>{e(p["titel"])}</h1>
  {f'<p class="lead">{e(p["lead"])}</p>' if p["lead"] else ""}
  <div class="prose">{p["html"]}</div>
@@ -689,6 +700,7 @@ def build_beitraege():
         body = f'''<section class="band-tight band-alt"><div class="wrap"><a class="arrow-link" href="../chronik.html">{icon("arrow-left")} Zur Chronik</a></div></section>
 <section class="band" style="padding-top:40px"><div class="wrap"><article class="article">
  <div class="article-meta"><span>{icon("calendar")} {datum(w["datum"])}</span><span>Beitrag auf antikorruptionsbegehren.at</span><span>{w["woerter"]} Wörter</span></div>
+ {archiv_kopf(w["datum"], w["slug"])}
  <h1>{e(w["titel"])}</h1>
  <div class="prose">{body_html}</div>
  <div class="source-box"><p><strong>Quelle:</strong> Beitrag auf der Website des Rechtsstaat &amp; Anti-Korruptionsvolksbegehrens, {datum(w["datum"])}, gesichert über das Internet Archive: <a href="{e("https://web.archive.org/web/2023/" + w["url_alt"])}" rel="noopener">Originalseite in der Wayback Machine</a>. Bilder wurden nicht übernommen; Links zur alten Website führen ins Archiv.</p></div>
@@ -1121,6 +1133,29 @@ def build_404():
     body = page_hero("404", "Diese Seite gibt es nicht (mehr).", 'Vielleicht hilft die <a href="index.html">Startseite</a> oder die <a href="forderungen.html">Liste der Forderungen</a>.')
     page("404.html", "Nicht gefunden", body, "Seite nicht gefunden.", noindex=True)
 
+# Erlaubte E-Mail-Adressen (Organisationen, Veranstaltungsreihen, Betreiber laut Impressum). Alles andere bricht den Build ab.
+ERLAUBTE_ADRESSEN = {"kontakt@antikorruptionsbegehren.at", "oberoesterreich@neos.eu", "humanrightstalk@lbi-gmr.at"}
+
+def pruefe_kontakte():
+    """Meldet persönliche E-Mail-Adressen und Telefonnummern in data/ und docs/ (Datenschutz)."""
+    import re
+    mail = re.compile(r"[A-Za-z0-9._%+-]+(?:@|&#64;)[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}")
+    tel = re.compile(r"(?:\+43|0043)[ /-]?\(?0?\)?[1-9][0-9]{1,3}[ /-]?[0-9][0-9 /-]{4,}[0-9]|\b0[67][0-9]{2}[ /-]?[0-9]{3}[ /-]?[0-9]{3,5}\b")
+    erlaubt = ERLAUBTE_ADRESSEN | {IMPRESSUM.get("email", "").lower()}
+    funde = []
+    dateien = list(DATA.glob("*.json")) + [f for f in OUT.rglob("*") if f.suffix in (".html", ".txt", ".xml", ".json")]
+    for f in dateien:
+        t = f.read_text(encoding="utf-8", errors="ignore")
+        for m in mail.finditer(t):
+            a = m.group(0).replace("&#64;", "@").lower()
+            if a not in erlaubt and not re.search(r"\.(png|jpe?g|svg|webp|gif|js|css)$", a): funde.append((f, a))
+        for m in tel.finditer(t): funde.append((f, m.group(0)))
+    if funde:
+        for f, a in sorted(set(funde))[:30]: print(f"  PERSÖNLICHER KONTAKT? {f.relative_to(ROOT)}: {a}")
+        sys.exit("Build abgebrochen: neue E-Mail-Adresse oder Telefonnummer gefunden. Persönliche Kontakte mit tools/kontakte_entfernen.py "
+                 "durch „[Kontakt entfernt]“ ersetzen, Organisations-Adressen in ERLAUBTE_ADRESSEN (site-src/build.py) eintragen.")
+    print("Kontaktprüfung: keine persönlichen E-Mail-Adressen oder Telefonnummern")
+
 def main():
     global REPO_URL, SITE_URL, CNAME, IMPRESSUM, STATISTIK, INDEXNOW_KEY
     cfg = ROOT / "site-src/config.json"
@@ -1133,6 +1168,7 @@ def main():
     build_beitraege(); build_material()
     build_menschen(); build_ergebnis(); build_ueber(); build_forderung_pages(); build_themen(); build_impressum(); build_404()
     build_seo_files()
+    pruefe_kontakte()
     n = len(list(OUT.rglob("*.html")))
     print(f"{n} Seiten nach {OUT} geschrieben")
 

@@ -85,13 +85,13 @@
      },
      {
       "type": "text",
-      "content": "Um Anmeldung via E-Mail an [hofmann@skills.at]\n(mailto:hofmann@skills.at) wird gebeten.",
-      "contenthtml": "Um Anmeldung via E-Mail an [<a href=\"mailto:hofmann@skills.at\">hofmann@skills.at</a>]<br /> (mailto:<a href=\"mailto:hofmann@skills.at\">hofmann@skills.at</a>) wird gebeten."
+      "content": "Um Anmeldung via E-Mail an [[Kontakt entfernt]]\n(mailto:[Kontakt entfernt]) wird gebeten.",
+      "contenthtml": "Um Anmeldung via E-Mail an [[Kontakt entfernt]]<br /> (mailto:[Kontakt entfernt]) wird gebeten."
      },
      {
       "type": "inquiryHint",
-      "content": "Jan Hofmann, The Skills Group \n   E: hofmann@skills.at \n   M: +43 664 88236197",
-      "contenthtml": "Jan Hofmann, The Skills Group <br /> E: <a href=\"mailto:hofmann@skills.at\">hofmann@skills.at</a> <br /> M: +43 664 88236197"
+      "content": "Jan Hofmann, The Skills Group \n   E: [Kontakt entfernt] \n   M: [Kontakt entfernt]",
+      "contenthtml": "Jan Hofmann, The Skills Group <br /> E: [Kontakt entfernt] <br /> M: [Kontakt entfernt]"
      }
     ],
     "pressreleasenumber": "OTS0054",
@@ -102,10 +102,10 @@
     "emittentName": "Antikorruptionsbegehren",
     "emittentId": "34871",
     "slugLine": "Justiz/Gesellschaft/Aviso/Medien/Recht",
-    "articleHtml": "<p>Gut drei Tage vor dem Ende der Eintragungswoche lädt das Rechtsstaat &amp; Anti-Korruptionsvolksbegehren die Vertreter/innen der Medien sehr herzlich zu einer Medienaktion ein. Neben einem „letzten Aufruf“ zur Beteiligung geht es dabei um die von Korruption ausgehenden Gefahren für Rechtsstaat, Demokratie und Justitia. Im Zuge dieses Termins gibt es die Möglichkeit für Interviews, Fotos und Videoaufnahmen.&nbsp;</p><p>Datum: Freitag, 6. Mai 2022 <br> Beginn: 10.00 Uhr<br> Ort: Heldenplatz, 1010 Wien, im Bereich der Erzherzog Karl-Reiterstatue&nbsp; <br></p><p>Als Gesprächspartner/innen werden zur Verfügung stehen (in alphabetischer Reihung):&nbsp;</p><ul><li>Em. o. Univ.-Prof. Dr. Werner Doralt, emeritierter Universitätsprofessor der Universität Wien</li><li>Mag. Michael Ikrath, ehem. Abgeordneter zum Nationalrat und Justizsprecher der ÖVP</li><li>Mag. Martin Kreutner, MSc, Dean Emeritus Internationale Antikorruptions-Akademie (IACA)</li><li>Mag. Daniel Landau, yeswecare-Mitinitiator</li><li>Mag. Maria Mayrhofer, Geschäftsführerin der zivilgesellschaftlichen NGO #aufstehn</li><li>Dr. Oliver Scheiber, Jurist</li><li>Dr. Heide Schmidt, ehem. dritte Präsidentin des Nationalrates</li><li>DDr. Hubert Sickinger, Politikwissenschafter und Korruptionsforscher&nbsp;<br></li></ul><p>Um Anmeldung via E-Mail an <a target=\"_blank\" href=\"mailto:hofmann@skills.at\">hofmann@skills.at</a> wird gebeten.&nbsp;<br></p>",
+    "articleHtml": "<p>Gut drei Tage vor dem Ende der Eintragungswoche lädt das Rechtsstaat &amp; Anti-Korruptionsvolksbegehren die Vertreter/innen der Medien sehr herzlich zu einer Medienaktion ein. Neben einem „letzten Aufruf“ zur Beteiligung geht es dabei um die von Korruption ausgehenden Gefahren für Rechtsstaat, Demokratie und Justitia. Im Zuge dieses Termins gibt es die Möglichkeit für Interviews, Fotos und Videoaufnahmen.&nbsp;</p><p>Datum: Freitag, 6. Mai 2022 <br> Beginn: 10.00 Uhr<br> Ort: Heldenplatz, 1010 Wien, im Bereich der Erzherzog Karl-Reiterstatue&nbsp; <br></p><p>Als Gesprächspartner/innen werden zur Verfügung stehen (in alphabetischer Reihung):&nbsp;</p><ul><li>Em. o. Univ.-Prof. Dr. Werner Doralt, emeritierter Universitätsprofessor der Universität Wien</li><li>Mag. Michael Ikrath, ehem. Abgeordneter zum Nationalrat und Justizsprecher der ÖVP</li><li>Mag. Martin Kreutner, MSc, Dean Emeritus Internationale Antikorruptions-Akademie (IACA)</li><li>Mag. Daniel Landau, yeswecare-Mitinitiator</li><li>Mag. Maria Mayrhofer, Geschäftsführerin der zivilgesellschaftlichen NGO #aufstehn</li><li>Dr. Oliver Scheiber, Jurist</li><li>Dr. Heide Schmidt, ehem. dritte Präsidentin des Nationalrates</li><li>DDr. Hubert Sickinger, Politikwissenschafter und Korruptionsforscher&nbsp;<br></li></ul><p>Um Anmeldung via E-Mail an <a target=\"_blank\" href=\"mailto:[Kontakt entfernt]\">[Kontakt entfernt]</a> wird gebeten.&nbsp;<br></p>",
     "inquiryHint": {
-     "content": "Jan Hofmann, The Skills Group \nE: hofmann@skills.at \nM: +43 664 88236197",
-     "contenthtml": "Jan Hofmann, The Skills Group <br /> E: <a href=\"mailto:hofmann@skills.at\">hofmann@skills.at</a> <br /> M: +43 664 88236197"
+     "content": "Jan Hofmann, The Skills Group \nE: [Kontakt entfernt] \nM: [Kontakt entfernt]",
+     "contenthtml": "Jan Hofmann, The Skills Group <br /> E: [Kontakt entfernt] <br /> M: [Kontakt entfernt]"
     },
     "docsrc": "OTS",
     "subtitle": {

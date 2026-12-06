@@ -100,13 +100,13 @@
      },
      {
       "type": "text",
-      "content": "Um Anmeldung per E-Mail an [hofmann@skills.at]\n(mailto:hofmann@skills.at) bis spätestens Donnerstag, den 28. April\n2022 wird gebeten.",
-      "contenthtml": "Um Anmeldung per E-Mail an [<a href=\"mailto:hofmann@skills.at\">hofmann@skills.at</a>]<br /> (mailto:<a href=\"mailto:hofmann@skills.at\">hofmann@skills.at</a>) bis spätestens Donnerstag, den 28. April<br /> 2022 wird gebeten."
+      "content": "Um Anmeldung per E-Mail an [[Kontakt entfernt]]\n(mailto:[Kontakt entfernt]) bis spätestens Donnerstag, den 28. April\n2022 wird gebeten.",
+      "contenthtml": "Um Anmeldung per E-Mail an [[Kontakt entfernt]]<br /> (mailto:[Kontakt entfernt]) bis spätestens Donnerstag, den 28. April<br /> 2022 wird gebeten."
      },
      {
       "type": "inquiryHint",
-      "content": "Jan Hofmann, The Skills Group \n   E: hofmann@skills.at \n   M: +43 664 88236197",
-      "contenthtml": "Jan Hofmann, The Skills Group <br /> E: <a href=\"mailto:hofmann@skills.at\">hofmann@skills.at</a> <br /> M: +43 664 88236197"
+      "content": "Jan Hofmann, The Skills Group \n   E: [Kontakt entfernt] \n   M: [Kontakt entfernt]",
+      "contenthtml": "Jan Hofmann, The Skills Group <br /> E: [Kontakt entfernt] <br /> M: [Kontakt entfernt]"
      }
     ],
     "pressreleasenumber": "OTS0109",
@@ -117,10 +117,10 @@
     "emittentName": "Antikorruptionsbegehren",
     "emittentId": "34871",
     "slugLine": "Veranstaltung/Justiz/Recht/Gesellschaft/Leute",
-    "articleHtml": "<p>Das Rechtsstaat &amp; Anti-Korruptionsvolksbegehren lädt die MedienvertreterInnen herzlich ein zur „Matineé für Demokratie, für den Rechtsstaat, gegen Korruption“:&nbsp;</p><p>Am Freitag, den 29. April 2022<br> Beginn: 10:30 (Einlass ab 10:00)<br>Ort: Theater in der Josefstadt, Josefstädterstraße 26, 1080 Wien&nbsp;</p><p>Anlässlich der Jahrestage der Österreichischen Unabhängigkeitserklärung, des Endes des Zweiten Weltkriegs (in Europa), sowie der Europatage lädt das Volksbegehren zur Matineé ein, um gemeinsam einen Blick auf den Zustand des Rechtsstaats zu werfen. </p><p>Auf dem Programm dieser Matineé stehen auch gerade deswegen neben einem musikalischen Rahmenprogramm (Villarmé-Quartett) insbesondere eine hochrangig besetzte Panel-Diskussion über „Demokratie &amp; Rechtsstaat – konstanter Diskurs oder Selbstläufer?“.&nbsp;</p><p><u>Es diskutieren</u>:</p><ul><li>Univ.-Prof. Dr. <b>Heinz Fischer</b>, Bundespräsident a.D.</li><li>Dr. <b>Irmgard Griss</b>, ehemalige Präsidentin des Obersten Gerichtshofes</li><li>Mag. <b>Ursula Bittner</b>, MBA, Wirtschaftsexpertin bei Greenpeace</li><li>Dipl.-Ing. <b>Dr. Franz Fischler</b>, ehem. EU-Kommissar &amp; Präsident des Europ. Forum Alpbach</li></ul><p>Nähere Informationen zum Programm finden Sie hier: <a target=\"_blank\" href=\"https://antikorruptionsbegehren.at/termine/termin/matinee-fu%cc%88r-demokratie-fu%cc%88r-den-rechtsstaat-gegen-korruption/\">https://antikorruptionsbegehren.at/termine/termin/matinee-fu%cc%88r-demokratie-fu%cc%88r-den-rechtsstaat-gegen-korruption/</a></p><p>Um Anmeldung per E-Mail an <a target=\"_blank\" href=\"mailto:hofmann@skills.at\">hofmann@skills.at</a> bis spätestens Donnerstag, den 28. April 2022 wird gebeten.&nbsp;</p>",
+    "articleHtml": "<p>Das Rechtsstaat &amp; Anti-Korruptionsvolksbegehren lädt die MedienvertreterInnen herzlich ein zur „Matineé für Demokratie, für den Rechtsstaat, gegen Korruption“:&nbsp;</p><p>Am Freitag, den 29. April 2022<br> Beginn: 10:30 (Einlass ab 10:00)<br>Ort: Theater in der Josefstadt, Josefstädterstraße 26, 1080 Wien&nbsp;</p><p>Anlässlich der Jahrestage der Österreichischen Unabhängigkeitserklärung, des Endes des Zweiten Weltkriegs (in Europa), sowie der Europatage lädt das Volksbegehren zur Matineé ein, um gemeinsam einen Blick auf den Zustand des Rechtsstaats zu werfen. </p><p>Auf dem Programm dieser Matineé stehen auch gerade deswegen neben einem musikalischen Rahmenprogramm (Villarmé-Quartett) insbesondere eine hochrangig besetzte Panel-Diskussion über „Demokratie &amp; Rechtsstaat – konstanter Diskurs oder Selbstläufer?“.&nbsp;</p><p><u>Es diskutieren</u>:</p><ul><li>Univ.-Prof. Dr. <b>Heinz Fischer</b>, Bundespräsident a.D.</li><li>Dr. <b>Irmgard Griss</b>, ehemalige Präsidentin des Obersten Gerichtshofes</li><li>Mag. <b>Ursula Bittner</b>, MBA, Wirtschaftsexpertin bei Greenpeace</li><li>Dipl.-Ing. <b>Dr. Franz Fischler</b>, ehem. EU-Kommissar &amp; Präsident des Europ. Forum Alpbach</li></ul><p>Nähere Informationen zum Programm finden Sie hier: <a target=\"_blank\" href=\"https://antikorruptionsbegehren.at/termine/termin/matinee-fu%cc%88r-demokratie-fu%cc%88r-den-rechtsstaat-gegen-korruption/\">https://antikorruptionsbegehren.at/termine/termin/matinee-fu%cc%88r-demokratie-fu%cc%88r-den-rechtsstaat-gegen-korruption/</a></p><p>Um Anmeldung per E-Mail an <a target=\"_blank\" href=\"mailto:[Kontakt entfernt]\">[Kontakt entfernt]</a> bis spätestens Donnerstag, den 28. April 2022 wird gebeten.&nbsp;</p>",
     "inquiryHint": {
-     "content": "Jan Hofmann, The Skills Group \nE: hofmann@skills.at \nM: +43 664 88236197",
-     "contenthtml": "Jan Hofmann, The Skills Group <br /> E: <a href=\"mailto:hofmann@skills.at\">hofmann@skills.at</a> <br /> M: +43 664 88236197"
+     "content": "Jan Hofmann, The Skills Group \nE: [Kontakt entfernt] \nM: [Kontakt entfernt]",
+     "contenthtml": "Jan Hofmann, The Skills Group <br /> E: [Kontakt entfernt] <br /> M: [Kontakt entfernt]"
     },
     "docsrc": "OTS",
     "subtitle": {

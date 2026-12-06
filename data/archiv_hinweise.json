@@ -1,0 +1,12 @@
+{
+  "_info": "Redaktionelle Hinweise des Archivs zu Aussendungen/Beiträgen, die namentliche Vorwürfe gegen Einzelpersonen enthalten. Schlüssel: Aussendungs-ID (Presse) oder Slug (Website-Beitrag). Nur mit mindestens zwei übereinstimmenden Quellen.",
+  "OTS_20210827_OTS0098": {
+    "stand": "2026-12-06",
+    "html": "Das hier erwähnte Urteil vom 27. August 2021 war zum Zeitpunkt der Aussendung nicht rechtskräftig. Das Oberlandesgericht Wien hob es 2022 auf (berichtet am 30. August 2022). Im wiederholten Verfahren wurden Heinz-Christian Strache und der Mitangeklagte am 10. Jänner 2023 am Landesgericht für Strafsachen Wien freigesprochen; nachdem die WKStA ihre Berufung zurückgezogen hatte, sind die Freisprüche seit 3. März 2023 rechtskräftig.",
+    "quellen": [
+      ["vienna.at (APA), 3.3.2023: Freisprüche im Prozess um Strache sind rechtskräftig", "https://www.vienna.at/freisprueche-im-prozess-um-strache-sind-rechtskraeftig/7942144"],
+      ["Salzburg24 (APA), 3.3.2023: Strache-Freispruch ist rechtskräftig", "https://www.salzburg24.at/news/oesterreich/strache-freispruch-ist-rechtskraeftig-art-263098"],
+      ["Tiroler Tageszeitung, 30.8.2022: OLG Wien hob Prikraf-Verurteilung Straches auf", "https://www.tt.com/artikel/30830211/olg-wien-hob-prikraf-verurteilung-straches-auf"]
+    ]
+  }
+}
