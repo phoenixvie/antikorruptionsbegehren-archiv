@@ -122,7 +122,7 @@ def page(path, title, body, desc, current=None, jsonld=None, og_type="website", 
 <title>{e(full_title)}</title>
 <meta name="description" content="{e(desc)}">
 <link rel="canonical" href="{e(url)}">
-<meta name="robots" content="{"noindex, follow" if noindex else "index, follow, max-image-preview:large, max-snippet:-1"}">
+<meta name="robots" content="{("noindex, nofollow, noimageindex" if noindex == "recht" else "noindex, follow") if noindex else "index, follow, max-image-preview:large, max-snippet:-1"}">
 <meta property="og:site_name" content="{e(SITE)}">
 <meta property="og:locale" content="de_AT">
 <meta property="og:title" content="{e(title or full_title)}">
@@ -163,7 +163,7 @@ def page(path, title, body, desc, current=None, jsonld=None, og_type="website", 
    <div>
     <a class="brand" href="{r}index.html">{LOGO}<span class="brand-text">Antikorruptions&shy;begehren<span>ARCHIV 2021–2023</span></span></a>
     <p class="foot-claim">72 Forderungen. 307.629 Unterschriften.<br>Damit sie nicht verloren gehen.</p>
-    <p class="small muted" style="margin-top:10px">Ein Projekt von <a href="{r}ueber.html#betreiber">{e(IMPRESSUM["name"]) if IMPRESSUM else ""}</a></p>
+    <p class="small muted" style="margin-top:10px">Ein Projekt von <a href="{r}impressum.html">Betreiber: siehe Impressum</a></p>
    </div>
    <div><h4>Inhalte</h4><ul><li><a href="{r}forderungen.html">Die 72 Forderungen</a></li><li><a href="{r}parteien.html">Parteien-Check</a></li><li><a href="{r}chronik.html">Chronik &amp; Presse</a></li><li><a href="{r}material.html">Dokumente &amp; Videos</a></li></ul></div>
    <div><h4>Hintergrund</h4><ul><li><a href="{r}menschen.html">Proponent:innen</a></li><li><a href="{r}ergebnis.html">Ergebnis &amp; Bilanz</a></li><li><a href="{r}ueber.html#quellen">Quellen</a></li></ul></div>
@@ -1040,10 +1040,9 @@ def build_ueber():
     body = page_hero("Über dieses Archiv", "Damit gute Arbeit nicht verloren geht", "Das Volksbegehren hat 2021 und 2022 viel Wissen gesammelt: konkrete Reformvorschläge, Antworten der Parteien, Pressetexte, Videos. Nach dem Ende wurde die Website abgeschaltet. Dieses Archiv macht die Inhalte wieder zugänglich.") + f'''
 <section class="band band-soft" id="betreiber"><div class="wrap">
  <div class="operator">
-  <img src="assets/img/marco-hans.jpg" width="180" height="180" alt="Marco Hans" loading="lazy">
   <div>
    <span class="eyebrow">Bereitgestellt von</span>
-   <h2>{e(IMPRESSUM["name"])}</h2>
+   <h2>Eine Privatperson aus Wien</h2>
    <p>Hat dieses Archiv erstellt und betreibt es als Privatperson: kostenlos, werbefrei und unabhängig von Parteien und vom Volksbegehren.</p>
    <p>Fragen, Ergänzungen und Kritik sind willkommen, ebenso fehlendes Material wie die Begleitschreiben der Parteien. Ich antworte innerhalb einer Woche.</p>
    <p><strong>Schreib an {e(IMPRESSUM["email"]).replace("@", "&#64;")}.</strong></p>
@@ -1128,7 +1127,7 @@ def build_impressum():
   <p class="muted small">Stand: {datum(BUILD_DATE)}</p>
  </div>
 </div></section>'''
-    page("impressum.html", "Impressum & Datenschutz", body, "Impressum, Offenlegung nach § 25 Mediengesetz und Datenschutzerklärung des Antikorruptionsbegehren-Archivs.", priority="0.3")
+    page("impressum.html", "Impressum & Datenschutz", body, "Impressum, Offenlegung nach § 25 Mediengesetz und Datenschutzerklärung des Antikorruptionsbegehren-Archivs.", priority="0.3", noindex="recht")
 
 def build_404():
     body = page_hero("404", "Diese Seite gibt es nicht (mehr).", 'Vielleicht hilft die <a href="index.html">Startseite</a> oder die <a href="forderungen.html">Liste der Forderungen</a>.')
