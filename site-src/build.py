@@ -206,6 +206,10 @@ VB_THING = {"@type": "Thing", "name": "Rechtsstaat & Antikorruptionsvolksbegehre
             "description": "Österreichisches Volksbegehren 2021–2023 mit 72 Forderungen gegen Korruption und für Rechtsstaatlichkeit; 307.629 Unterschriften.",
             "sameAs": ["https://www.parlament.gv.at/gegenstand/XXVII/I/1626"]}
 def fslug(fid): return fid.replace(".", "-")
+def pslug(name):
+    import unicodedata
+    t = unicodedata.normalize("NFKD", name.replace("ß", "ss")).encode("ascii", "ignore").decode().lower()
+    return "p-" + re.sub(r"[^a-z0-9]+", "-", re.sub(r"^(dr|mag|ddr|prof|univ|dipl|ing|em|o)\.?\s+", "", t)).strip("-")
 
 # Themenseiten: recherchierte Entwicklungen seit 2021 (data/themen/*.json, jede Aussage mit Quelle)
 THEMEN_REIHE = ["informationsfreiheit", "parteienfinanzierung", "bundesstaatsanwaltschaft", "inseratenkorruption", "postenschacher", "lobbying"]
@@ -756,7 +760,7 @@ def build_menschen():
     def ini(n):
         parts = n.split()
         return (parts[0][0] + parts[-1][0]).upper()
-    cards = "".join(f'''<article class="person"><blockquote>{e(x["zitat"])}</blockquote><div class="who"><span class="avatar" aria-hidden="true">{ini(x["name"])}</span><div><b>{e(vollname(x))}</b><span>{e(x["funktion"])}</span></div></div></article>''' for x in pr["personen"])
+    cards = "".join(f'''<article class="person" id="{pslug(x["name"])}"><blockquote>{e(x["zitat"])}</blockquote><div class="who"><span class="avatar" aria-hidden="true">{ini(x["name"])}</span><div><h3 class="pname">{e(vollname(x))}</h3><span>{e(x["funktion"])}</span></div></div></article>''' for x in pr["personen"])
     org = "".join(f"<li>{e(o)}</li>" for o in A["allianz"]["organisationen"])
     body = page_hero("Menschen", "Wer hinter dem Volksbegehren stand", "Zwölf Proponentinnen und Proponenten, viele mit jahrzehntelanger Erfahrung in Justiz, Rechnungshof, Politik, Wissenschaft und Medien, ohne eine Partei oder große Organisation im Rücken.") + f'''
 <section class="band"><div class="wrap">
@@ -765,7 +769,8 @@ def build_menschen():
 </div></section>
 <section class="band band-soft" id="unterstuetzer"><div class="wrap">
  <div class="section-head"><div><span class="eyebrow">Unterstützer:innen</span><h2>{len(UNTERST)} bekannte Stimmen für das Volksbegehren</h2><p>Auszug, wie ihn die Website zuletzt (2023) zeigte, in alphabetischer Reihenfolge.</p></div></div>
- <div class="quote-grid">{"".join(f'<article class="person"><blockquote>{e(u["zitat"])}</blockquote><div class="who"><span class="avatar" aria-hidden="true">{ini(u["name"])}</span><div><b>{e(u["name"])}</b><span>{e(u["funktion"])}</span></div></div></article>' for u in sorted(UNTERST, key=lambda u: u["name"].split()[-1]))}</div>
+ <nav class="namen" aria-label="Alle Unterstützer:innen">{" · ".join(f'<a href="#{pslug(u["name"])}">{e(u["name"])}</a>' for u in UNTERST)}</nav>
+ <div class="quote-grid">{"".join(f'<article class="person" id="{pslug(u["name"])}"><blockquote>{e(u["zitat"])}</blockquote><div class="who"><span class="avatar" aria-hidden="true">{ini(u["name"])}</span><div><h3 class="pname">{e(u["name"])}</h3><span>{e(u["funktion"])}</span></div></div></article>' for u in sorted(UNTERST, key=lambda u: u["name"].split()[-1]))}</div>
  <p class="muted small" style="margin-top:24px">Quelle: Seite „Unterstützer/innen“ auf antikorruptionsbegehren.at, gesichert über das Internet Archive. Die Porträtfotos wurden nicht übernommen.</p>
 </div></section>
 <section class="band band-alt"><div class="wrap two-col">
@@ -777,7 +782,10 @@ def build_menschen():
  <div class="feature"><div class="icon-circle">{icon("megaphone")}</div><h3>Ohne Werbekampagne</h3><p>Finanziert aus eigenen Mitteln und Kleinspenden; geplant waren „deutlich weniger als 100.000 Euro“. Gesetzt wurde auf „die Kraft der Argumente“.</p></div>
  <div class="feature"><div class="icon-circle red">{icon("calendar")}</div><h3>Aktionen statt Plakate</h3><p>Pressekonferenzen, Kinoabende zur Ibiza-Affäre, eine Matinée vor der Eintragungswoche und die Medienaktion „Justitia in Not“.</p></div>
 </div></section>'''
-    page("menschen.html", "Proponent:innen und Unterstützer:innen", body, "Wer hinter dem Antikorruptionsvolksbegehren stand: Irmgard Griss, Heinz Mayer, Franz Fiedler, Walter Geyer, Martin Kreutner, Heide Schmidt und weitere Proponent:innen sowie 53 bekannte Unterstützer:innen.", "menschen.html")
+    personen_ld = {"@type": "ItemList", "name": "Proponent:innen und Unterstützer:innen des Rechtsstaat & Antikorruptionsvolksbegehrens",
+        "itemListElement": [{"@type": "ListItem", "position": i + 1, "item": {"@type": "Person", "name": n, "description": f, "url": SITE_URL + "menschen.html#" + pslug(n)}}
+                            for i, (n, f) in enumerate([(vollname(x), x["funktion"]) for x in pr["personen"]] + [(u["name"], u["funktion"]) for u in UNTERST])]}
+    page("menschen.html", "Proponent:innen und Unterstützer:innen des Antikorruptionsvolksbegehrens", body, "Wer hinter dem Antikorruptionsvolksbegehren stand: Irmgard Griss, Heinz Mayer, Franz Fiedler, Walter Geyer, Martin Kreutner, Heide Schmidt und weitere Proponent:innen sowie 53 bekannte Unterstützer:innen.", "menschen.html", jsonld=[personen_ld])
 
 # ---------------------------------------------------------------- Ergebnis & Bilanz
 def build_ergebnis():
