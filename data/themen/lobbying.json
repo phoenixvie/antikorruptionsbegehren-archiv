@@ -18,7 +18,7 @@
   ],
   [
    "2023-03-01",
-   "Der Europarat (GRECO) nannte das Lobbying-Gesetz eher eine „bürokratische Übung“ und empfahl einen legislativen Fußabdruck sowie die Offenlegung von Treffen der Regierung mit Lobbyisten.",
+   "Laut Europarat (GRECO) nannten die meisten Gesprächspartner das Lobbying-Gesetz eher eine „bürokratische Übung“. GRECO empfahl einen legislativen Fußabdruck sowie die Offenlegung von Treffen der Regierung mit Lobbyisten.",
    "GRECO, 5. Evaluierungsrunde",
    "https://www.parlament.gv.at/dokument/XXVII/AB/13102/imfname_1544455.pdf"
   ],
@@ -56,10 +56,12 @@
   [
    "Kein legislativer Fußabdruck; Kontakte mit Lobbyisten werden nicht offengelegt (Forderung 4.12).",
    "EU-Kommission, SWD(2026) 920",
-   "https://www.parlament.gv.at/dokument/XXVIII/EU/84741/imfname_11651267.pdf"
+   "https://www.parlament.gv.at/dokument/XXVIII/EU/84741/imfname_11651267.pdf",
+   "GRECO, 5. Evaluierungsrunde",
+   "https://www.parlament.gv.at/dokument/XXVII/AB/13102/imfname_1544455.pdf"
   ],
   [
-   "Keine allgemeine Offenlegungspflicht für Interessenkonflikte in Beratungs- und Entscheidungsgremien; ein Verhaltenskodex für Minister ist nicht beschlossen (Forderung 4.20).",
+   "Laut EU-Kommission fehlen Vorschriften zu Vermögens- und Interessenerklärungen von Abgeordneten; ein Verhaltenskodex für Minister ist nicht beschlossen (Forderung 4.20).",
    "EU-Kommission, SWD(2026) 920",
    "https://www.parlament.gv.at/dokument/XXVIII/EU/84741/imfname_11651267.pdf"
   ]
@@ -69,5 +71,6 @@
   "Regierungsprogramm 2025–2029, S. 135",
   "https://www.bundeskanzleramt.gv.at/dam/jcr:8d78b028-70ba-4f60-a96e-2fca7324fd03/Regierungsprogramm_2025-2029.pdf"
  ],
- "slug": "lobbying"
+ "slug": "lobbying",
+ "stand": "2026-12-22"
 }

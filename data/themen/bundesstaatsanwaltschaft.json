@@ -9,7 +9,8 @@
   "3.5",
   "3.9",
   "3.2",
-  "4.5"
+  "4.5",
+  "3.13"
  ],
  "einleitung": "Kernforderung des Volksbegehrens: Die Staatsanwaltschaften sollen nicht mehr der Justizministerin unterstehen, sondern einer politisch unabhängigen Bundesstaatsanwaltschaft. Ende 2026 lag dafür ein Gesetzesentwurf im Parlament. Weil die Zweidrittelmehrheit fehlte, erklärte die ÖVP das Projekt am 13. Dezember 2026 für beendet; SPÖ und NEOS wollen daran festhalten.",
  "fakten": [
@@ -21,7 +22,7 @@
   ],
   [
    "2023-06-01",
-   "Die Reform stockte: Die Grünen wollten Dreiersenate, die ÖVP mehr parlamentarische Kontrolle. Ein Gesetzesentwurf kam in der Periode 2019–2024 nicht zustande.",
+   "Die Reform stockte: Die Grünen wollten Dreiersenate, die ÖVP mehr parlamentarische Kontrolle.",
    "ORF",
    "https://orf.at/stories/3318765/"
   ],
@@ -42,12 +43,6 @@
    "Der Ministerrat beschloss Eckpunkte: eine Dreierspitze, gewählt vom Nationalrat auf Vorschlag einer Kommission.",
    "ORF",
    "https://orf.at/stories/3399136/"
-  ],
-  [
-   "2026-06-30",
-   "Die Gesetzesentwürfe gingen in Begutachtung. Laut ORF kritisierten Generalprokuratur, Staatsanwältevereinigung und OGH-Präsident scharf; Initiator Ikrath sprach von einem „Trojanischen Pferd“, Kreutner von „einem Schritt nach vorne und drei zurück“.",
-   "ORF",
-   "https://orf.at/stories/3437153/"
   ],
   [
    "2026-11-18",
@@ -78,6 +73,18 @@
    "Die Grünen wiesen die Schuld zurück und sind nach eigenen Angaben zu Verhandlungen bereit, wenn ein neuer Vorschlag kommt. Justizministerin Sporrer hält eine Mehrheit weiter für möglich, die NEOS sehen die Verhandlungen nicht als völlig gescheitert.",
    "ORF",
    "https://orf.at/stories/3450993/"
+  ],
+  [
+   "2026-06-30",
+   "Erstmals ging ein Gesetzesentwurf in Begutachtung (bis 31.8.2026).",
+   "Parlament, 732 d.B. (Erläuterungen)",
+   "https://www.parlament.gv.at/gegenstand/XXVIII/I/732"
+  ],
+  [
+   "2026-07-24",
+   "Laut ORF kritisierten Generalprokuratur, Staatsanwältevereinigung und OGH-Präsident den Entwurf scharf; Initiator Ikrath sprach von einem „Trojanischen Pferd“, Kreutner warnte, man dürfe nicht „einen Schritt nach vorne und drei zurück“ machen.",
+   "ORF",
+   "https://orf.at/stories/3437153/"
   ]
  ],
  "offen": [
@@ -92,9 +99,11 @@
    "https://www.parlament.gv.at/dokument/XXVIII/EU/85170/imfname_11651980.pdf"
   ],
   [
-   "Ressourcen (Forderung 3.2): Die WKStA wuchs von 65 Planstellen (2020) auf 77 (2025); der Rechnungshof bemängelt fehlende Personalbemessung, 2025 und 2026 gab es keine zusätzlichen Justizplanstellen.",
+   "Ressourcen (Forderung 3.13): Die WKStA wuchs von 65 Planstellen (2020) auf 77 (2025); der Rechnungshof bemängelt fehlende Personalbemessung, 2025 und 2026 gab es keine zusätzlichen Justizplanstellen.",
    "Rechnungshof, BUND 2026/27",
-   "https://www.rechnungshof.gv.at/rh/home/home/2026_27_Management_Ermittlungsverfahren.pdf"
+   "https://www.rechnungshof.gv.at/rh/home/home/2026_27_Management_Ermittlungsverfahren.pdf",
+   "EU-Kommission, SWD(2026) 920",
+   "https://www.parlament.gv.at/dokument/XXVIII/EU/85170/imfname_11651980.pdf"
   ]
  ],
  "regierungsprogramm": [
@@ -103,9 +112,9 @@
   "https://www.bundeskanzleramt.gv.at/dam/jcr:8d78b028-70ba-4f60-a96e-2fca7324fd03/Regierungsprogramm_2025-2029.pdf"
  ],
  "initiatoren_2026": [
-  "Bei ihrer Bilanz am 24.6.2026 forderten die Initiatoren die „zeitnahe Schaffung einer unabhängigen Bundesstaatsanwaltschaft“ samt „Entrümpelung des staatsanwaltschaftlichen Berichts- und Weisungswesens“ und kritisierten die geplante Wahl durch das Parlament.",
-  "ORF",
-  "https://orf.at/stories/3434270/"
+  "Bei ihrer Bilanz am 24.6.2026 forderten die Initiatoren die „zeitnahe Schaffung einer unabhängigen Bundesstaatsanwaltschaft“ samt „Entrümpelung des staatsanwaltschaftlichen Berichts- und Weisungswesens“. Die Kontrolle der Staatsanwaltschaften solle bei Fachaufsicht und Gerichten liegen, nicht bei politischen Institutionen.",
+  "BVZ/APA",
+  "https://www.bvz.at/in-ausland/forderungen-ruf-nach-mehr-rechtsstaatlichkeit-und-gegen-korruption-528369953"
  ],
  "slug": "bundesstaatsanwaltschaft",
  "stand": "2026-12-22"

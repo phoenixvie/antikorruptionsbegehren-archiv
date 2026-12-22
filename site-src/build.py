@@ -228,7 +228,7 @@ def pslug(name):
 THEMEN_REIHE = ["informationsfreiheit", "parteienfinanzierung", "bundesstaatsanwaltschaft", "inseratenkorruption", "postenschacher", "lobbying"]
 THEMENSEITEN = [json.loads((ROOT / f"data/themen/{k}.json").read_text(encoding="utf-8")) for k in THEMEN_REIHE if (ROOT / f"data/themen/{k}.json").exists()]
 THEMA_ZU_FORDERUNG = {fid: t["slug"] for t in THEMENSEITEN for fid in t["forderungen"]}
-THEMEN_STAND = "2026-12-05"
+THEMEN_STAND = "2026-12-22"
 
 def datum_frei(s):
     """„2026-12-05“ → „5. Dezember 2026“, „2022-09“ → „September 2022“."""
@@ -926,6 +926,8 @@ def build_themen():
     alle = {f["id"]: (t_, f) for t_ in THEMEN for f in t_["forderungen"]}
     def quelle(titel, url):
         return f'<a href="{e(url)}" rel="noopener">{e(titel)}</a>' if url else e(titel)
+    def quellen(l):  # [Titel, Adresse, Titel, Adresse, …]
+        return ", ".join(quelle(l[i], l[i+1]) for i in range(0, len(l), 2))
     for t in THEMENSEITEN:
         stand = t.get("stand", THEMEN_STAND)
         dem = ""
@@ -937,16 +939,15 @@ def build_themen():
             ums = '<span class="tag" style="background:var(--yes);color:#fff">laut Bilanz 2026 umgesetzt</span>' if fid in UMGESETZT_2026 else ""
             dem += f'''<li class="thema-forderung"><a class="fid" href="forderung/{fslug(fid)}.html">Forderung {fid}</a> {ums}<p>{e(f["text"])}</p>{('<div class="chips-row" aria-label="Positionen der Parteien 2021">' + chips + " " + badge + "</div>") if chips else ""}</li>'''
         kd = lambda d: datum(d, True) if len(d) == 10 else (f"{d[5:7]}.{d[:4]}" if len(d) == 7 else d)
-        zeit = "".join(f'''<li class="tl parlament"><time datetime="{d}">{kd(d)}</time><span class="dot" aria-hidden="true"></span><div class="tl-body"><p>{e(txt)}</p><p class="small muted">Quelle: {quelle(qt, qu)}</p></div></li>''' for d, txt, qt, qu in sorted(t["fakten"], key=lambda x: x[0]))
+        zeit = "".join(f'''<li class="tl parlament"><time datetime="{d}">{kd(d)}</time><span class="dot" aria-hidden="true"></span><div class="tl-body"><p>{e(txt)}</p><p class="small muted">Quelle: {quellen(q)}</p></div></li>''' for d, txt, *q in sorted(t["fakten"], key=lambda x: x[0]))
         regel = ""
         if t.get("regelung"):
-            qt, qu = t["regelung_quelle"]
-            regel = '<h2>So regelt es das Gesetz</h2><ul class="thema-liste">' + "".join(f"<li>{e(x)}</li>" for x in t["regelung"]) + f'</ul><p class="small muted">Quelle: {quelle(qt, qu)}</p>'
-        offen = "".join(f'<li>{e(txt)} <span class="small muted">– {quelle(qt, qu)}</span></li>' for txt, qt, qu in t["offen"])
+            regel = '<h2>So regelt es das Gesetz</h2><ul class="thema-liste">' + "".join(f"<li>{e(x)}</li>" for x in t["regelung"]) + f'</ul><p class="small muted">Quelle: {quellen(t["regelung_quelle"])}</p>'
+        offen = "".join(f'<li>{e(txt)} <span class="small muted">– {quellen(q)}</span></li>' for txt, *q in t["offen"])
         rp = t.get("regierungsprogramm")
         rp_html = f'<h2>Was die Regierung plant</h2><p>{e(rp[0])}</p><p class="small muted">Quelle: {quelle(rp[1], rp[2])}</p>' if rp else ""
         ini = t.get("initiatoren_2026")
-        ini_html = f'<div class="callout blue"><h3>Was die Initiatoren 2026 sagen</h3><p>{e(ini[0])}</p><p class="small muted">Quelle: {quelle(ini[1], ini[2])} · <a href="ergebnis.html#bilanz-2026">Bilanz 2026 im Archiv</a></p></div>' if ini else ""
+        ini_html = f'<div class="callout blue"><h3>Was die Initiatoren 2026 sagen</h3><p>{e(ini[0])}</p><p class="small muted">Quelle: {quellen(ini[1:])} · <a href="ergebnis.html#bilanz-2026">Bilanz 2026 im Archiv</a></p></div>' if ini else ""
         andere = " · ".join(f'<a href="themen/{x["slug"]}.html">{e(x["kurz"])}</a>' for x in THEMENSEITEN if x["slug"] != t["slug"])
         body = page_hero("Thema", e(t["titel"]), e(t["einleitung"])) + f'''
 <section class="band"><div class="wrap"><article class="article">

@@ -45,7 +45,7 @@
   ],
   [
    "2025-07-09",
-   "Das Anpassungsgesetz ersetzte im Strafrecht das Amtsgeheimnis-Delikt durch die „Verletzung einer Pflicht zur Geheimhaltung“. Förderungen ab 1.500 € kommen in die Transparenzdatenbank.",
+   "Das Anpassungsgesetz ersetzte im Strafrecht das Amtsgeheimnis-Delikt durch die „Verletzung einer Pflicht zur Geheimhaltung“. Förderungen ab 1.500 €, die nicht an Privatpersonen gehen, werden im Transparenzportal veröffentlicht.",
    "Parlamentskorrespondenz Nr. 666/2025",
    "https://www.parlament.gv.at/aktuelles/pk/jahr_2025/pk0666"
   ],
@@ -63,7 +63,7 @@
   ],
   [
    "2026-07-17",
-   "Der EU-Rechtsstaatlichkeitsbericht 2026 sieht das IFG positiv, verlangt aber Klarstellungen. Manche Ministerien veröffentlichen laut Forum Informationsfreiheit keinerlei Studien.",
+   "Laut EU-Rechtsstaatlichkeitsbericht 2026 wurde das IFG positiv aufgenommen; Interessenträger halten weitere Klarstellungen für nötig. Manche Ministerien veröffentlichen laut Forum Informationsfreiheit keinerlei Studien.",
    "EU-Kommission, SWD(2026) 920",
    "https://www.parlament.gv.at/dokument/XXVIII/EU/84741/imfname_11651267.pdf"
   ],
@@ -96,12 +96,12 @@
    "https://www.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2024_I_5/BGBLA_2024_I_5.html"
   ],
   [
-   "Spezialgesetze gehen dem IFG vor; Gerichte wenden diese Öffnungsklausel breit an.",
+   "Besondere Zugangsregeln in anderen Gesetzen gehen dem IFG vor (§ 16 IFG); Gerichte haben das unter anderem für die Akteneinsicht (§ 17 AVG) und das Bundesarchivgesetz bejaht.",
    "Datenschutzbehörde, Update IFG (30.6.2026)",
    "https://dsb.gv.at/sites/site0344/media/downloads/update_ifg_datenschutzbehoerde.pdf"
   ],
   [
-   "Die frühere Pflicht, Studien samt Kosten zu veröffentlichen (Art. 20 Abs. 5 B-VG), ist entfallen; das IFG verlangt weder Kosten noch Methoden (Forderung 4.19).",
+   "Studien, Gutachten und Umfragen sind weiter zu veröffentlichen (§§ 2, 4 IFG), Gemeinden unter 5.000 Einwohnern sind aber ausgenommen. Die ausdrückliche Pflicht, auch die Kosten anzugeben (Art. 20 Abs. 5 B-VG), ist entfallen; Methoden und Datengrundlagen verlangt das Gesetz nicht (Forderung 4.19).",
    "BGBl. I Nr. 5/2024",
    "https://www.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2024_I_5/BGBLA_2024_I_5.html"
   ],
@@ -111,9 +111,11 @@
    "https://www.parlament.gv.at/fachinfos/rlw/Was-veroeffentlicht-das-Parlament"
   ],
   [
-   "Die Schwellen für Direktvergaben wurden mit dem Vergaberechtsgesetz 2026 angehoben – Kritiker sehen weniger Transparenz (Forderung 4.18).",
+   "Die Schwellen für Direktvergaben wurden mit dem Vergaberechtsgesetz 2026 angehoben; die Grünen kritisierten, das trage zu Intransparenz bei (Forderung 4.18).",
    "Parlamentskorrespondenz Nr. 1078/2025",
-   "https://www.parlament.gv.at/aktuelles/pk/jahr_2025/pk1078"
+   "https://www.parlament.gv.at/aktuelles/pk/jahr_2025/pk1078",
+   "Parlament, 302 d.B.",
+   "https://www.parlament.gv.at/gegenstand/XXVIII/I/302"
   ]
  ],
  "regierungsprogramm": [
@@ -126,5 +128,6 @@
   "BVZ/APA",
   "https://www.bvz.at/in-ausland/forderungen-ruf-nach-mehr-rechtsstaatlichkeit-und-gegen-korruption-528369953"
  ],
- "slug": "informationsfreiheit"
+ "slug": "informationsfreiheit",
+ "stand": "2026-12-22"
 }

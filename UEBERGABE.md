@@ -22,12 +22,14 @@ Zugangsdaten, keine privaten Angaben hier ablegen.
 1. Links aus Originaltexten zur alten Domain führen auf die Archivkopie oder die eigenen PDF-Dateien.
 2. Warnhinweis bei „Freiwillige vor!“: alte Kontaktadresse nicht mehr verwenden.
 3. Themenseite Bundesstaatsanwaltschaft auf den Stand 22.12.2026 gebracht (ÖVP erklärte das Projekt am 13.12. für beendet).
-4. Neue Seite `korruption-melden.html` (Daten: `data/korruption_melden.json`).
+4. Alle sechs Themenseiten nach einer Gegenprüfung korrigiert (116 Aussagen geprüft, 34 geändert; Bericht:
+   `data/entwuerfe/gegenpruefung-themen-2026-12.json`). Mehrere Quellen je Aussage sind jetzt möglich: `[…, Titel, Adresse, Titel, Adresse]`.
+5. Neue Seite `korruption-melden.html` (Daten: `data/korruption_melden.json`).
 
 Veröffentlichen: Zweig in `main` übernehmen, `python3 site-src/build.py`, pushen, danach `tools/indexnow.py themen korruption-melden`.
 
 ## Vorarbeit für die nächsten Monate (nach Nutzen)
-1. Zweig veröffentlichen (Themenseite Bundesstaatsanwaltschaft ist live veraltet).
+1. Zweig veröffentlichen (live stehen drei falsche und mehrere veraltete Angaben auf den Themenseiten).
 2. Google: Sitemap neu einreichen, Themenseiten zur Indexierung anmelden (nur der Eigentümer, Search Console). Am 20.12. kannte
    Google keine der sechs Themenseiten.
 3. Verweise von außen: Diskussionsseiten der Wikipedia-Artikel, die noch auf die alte Domain verlinken; Initiatoren informieren.

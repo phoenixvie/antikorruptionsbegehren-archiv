@@ -1,0 +1,1046 @@
+[
+ {
+  "thema": "bundesstaatsanwaltschaft",
+  "feld": "einleitung",
+  "aussage_kurz": "Kernforderung: Staatsanwaltschaften nicht mehr der Justizministerin, sondern einer politisch unabhängigen Bundesstaatsanwaltschaft unterstellen",
+  "urteil": "stimmt",
+  "begruendung": "Entspricht Forderung 3.3 in data/forderungen.json (Entkoppelung vom BMJ, politisch unabhängige Bundesstaatsanwaltschaft).",
+  "korrekturvorschlag": "",
+  "quelle_url": "https://antikorruptionsbegehren-archiv.at/forderungen.html"
+ },
+ {
+  "thema": "bundesstaatsanwaltschaft",
+  "feld": "einleitung",
+  "aussage_kurz": "Nach fünf Jahren liegt ein Gesetzesentwurf im Parlament – beschlossen ist er nicht (Stand 5.12.2026)",
+  "urteil": "stimmt",
+  "begruendung": "Zum 5.12.2026 richtig: Regierungsvorlage 732 d.B. am 18.11.2026 eingelangt, Justizausschuss am 2.12.2026 (Bericht 806 d.B.), kein Plenarbeschluss bis dahin. Entwicklung nach dem 5.12. wurde hier auftragsgemäß nicht geprüft; die Parlamentsseite zu 732 d.B. zeigte am 22.12.2026 als letzten Verfahrensschritt weiterhin den Ausschussbericht vom 2.12., im Statusfeld aber das Wort „Beschlossen“ – das sollte die parallele Recherche klären.",
+  "korrekturvorschlag": "",
+  "quelle_url": "https://www.parlament.gv.at/gegenstand/XXVIII/I/732"
+ },
+ {
+  "thema": "bundesstaatsanwaltschaft",
+  "feld": "fakten 2022-09",
+  "aussage_kurz": "Arbeitsgruppe im BMJ empfahl Generalstaatsanwaltschaft mit Dreiersenaten für Weisungen; den Weisungsrat wollte niemand behalten",
+  "urteil": "stimmt",
+  "begruendung": "Endbericht September 2022: Entscheidung in Weisungsangelegenheiten „in Senaten aus jeweils drei Generalanwältinnen bzw. Generalanwälten“; „Kein Mitglied der Arbeitsgruppe sprach sich für ein Weiterbestehen eines externen Beratungsgremiums wie des Weisungsrates … aus“.",
+  "korrekturvorschlag": "",
+  "quelle_url": "https://www.bmj.gv.at/dam/jcr:62444f8f-c8f7-409e-ad1c-37b16539b196/AG_Bundesstaatsanwaltschaft_-_Endbericht.pdf"
+ },
+ {
+  "thema": "bundesstaatsanwaltschaft",
+  "feld": "fakten 2023-06-01",
+  "aussage_kurz": "Reform stockte: Grüne wollten Dreiersenate, ÖVP mehr parlamentarische Kontrolle",
+  "urteil": "stimmt",
+  "begruendung": "ORF 1.6.2023: Reform „ins Stocken geraten“; Grüne beharren auf Dreiersenaten, ÖVP pochte auf stärkere parlamentarische Kontrolle (und wollte eine Einzelperson an der Spitze).",
+  "korrekturvorschlag": "",
+  "quelle_url": "https://orf.at/stories/3318765/"
+ },
+ {
+  "thema": "bundesstaatsanwaltschaft",
+  "feld": "fakten 2023-06-01",
+  "aussage_kurz": "Ein Gesetzesentwurf kam in der Periode 2019–2024 nicht zustande",
+  "urteil": "ungenau",
+  "begruendung": "Nur Quellenbeleg: Inhaltlich zutreffend (laut Erläuterungen zu 732 d.B. ging erstmals am 30.6.2026 ein Entwurf in Begutachtung), aber der ORF-Artikel vom 1.6.2023 kann das Ende der Periode nicht belegen; er sagt nur, der Zeitpunkt eines Entwurfs sei offen.",
+  "korrekturvorschlag": "Zweiten Satz mit eigener Quelle belegen (z. B. Erläuterungen 732 d.B., S. 1, oder ORF 15.7.2024: „über die … seit Langem verhandelt wird“) oder als eigenen Eintrag führen.",
+  "quelle_url": "https://orf.at/stories/3318765/"
+ },
+ {
+  "thema": "bundesstaatsanwaltschaft",
+  "feld": "fakten 2024-07-15",
+  "aussage_kurz": "Untersuchungskommission unter Martin Kreutner bestätigte Interventionen („Zweiklassenjustiz“) und empfahl unabhängige Generalstaatsanwaltschaft",
+  "urteil": "stimmt",
+  "begruendung": "ORF 15.7.2024: „Es hat diese Interventionen gegeben“; „Zweiklassenjustiz, die schon in der Rechtslage angelegt ist“; Kommission forderte die unabhängige Generalstaatsanwaltschaft. Hinweis: Laut Kreutner betrafen die Einflussnahmen die ÖVP, „aber auch andere Parteien“ – die Aussage nennt keine Partei, das ist in Ordnung.",
+  "korrekturvorschlag": "",
+  "quelle_url": "https://orf.at/stories/3363595/"
+ },
+ {
+  "thema": "bundesstaatsanwaltschaft",
+  "feld": "fakten 2025-01-01",
+  "aussage_kurz": "§ 35c StAG abgeschafft und durch §§ 197a–197c StPO ersetzt (Forderung 4.5)",
+  "urteil": "stimmt",
+  "begruendung": "BGBl. I Nr. 157/2024 (ausgegeben 27.12.2024): „§ 35c entfällt“, neue §§ 197a–197c StPO (inkl. Antrag auf Verfolgung), Inkrafttreten 1.1.2025. Zuordnung zu Forderung 4.5 passt.",
+  "korrekturvorschlag": "",
+  "quelle_url": "https://www.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2024_I_157/BGBLA_2024_I_157.pdfsig"
+ },
+ {
+  "thema": "bundesstaatsanwaltschaft",
+  "feld": "fakten 2025-07-09",
+  "aussage_kurz": "Ministerrat beschloss Eckpunkte: Dreierspitze, gewählt vom Nationalrat auf Vorschlag einer Kommission",
+  "urteil": "stimmt",
+  "begruendung": "ORF 9.7.2025 deckt Datum, Dreiergremium und Wahl durch den Nationalrat auf Vorschlag einer Kommission (damals: sechs Jahre Amtszeit).",
+  "korrekturvorschlag": "",
+  "quelle_url": "https://orf.at/stories/3399136/"
+ },
+ {
+  "thema": "bundesstaatsanwaltschaft",
+  "feld": "fakten 2026-06-30",
+  "aussage_kurz": "Die Gesetzesentwürfe gingen (am 30.6.2026) in Begutachtung",
+  "urteil": "ungenau",
+  "begruendung": "Nur Quellenbeleg: Datum stimmt (Erläuterungen 732 d.B.: Begutachtung 30.6.–31.8.2026, 126/ME und 127/ME; ebenso EU-Bericht), der verlinkte ORF-Artikel ist aber vom 24.7.2026 und nennt keinen Beginn der Begutachtung.",
+  "korrekturvorschlag": "Für das Datum die Erläuterungen zu 732 d.B. (S. 1) oder 127/ME zitieren; die Kritik getrennt mit „ORF, 24.7.2026“ datieren.",
+  "quelle_url": "https://orf.at/stories/3437153/"
+ },
+ {
+  "thema": "bundesstaatsanwaltschaft",
+  "feld": "fakten 2026-06-30",
+  "aussage_kurz": "Laut ORF kritisierten Generalprokuratur, Staatsanwältevereinigung und OGH-Präsident scharf; Ikrath: „Trojanisches Pferd“",
+  "urteil": "stimmt",
+  "begruendung": "ORF 24.7.2026: „schärfste Kritik“ der Generalprokuratur; Staatsanwältevereinigung und OGH-Präsident Kodek „meldeten ernste Bedenken an“; Ikrath: „Eine Bundesstaatsanwaltschaft als ‚Trojanisches Pferd‘ der Parteipolitik … ist gänzlich inakzeptabel“. „Scharf“ trägt die Quelle wörtlich nur für die Generalprokuratur.",
+  "korrekturvorschlag": "Genauer: „Die Generalprokuratur kritisierte scharf, Staatsanwältevereinigung und OGH-Präsident meldeten ernste Bedenken an.“",
+  "quelle_url": "https://orf.at/stories/3437153/"
+ },
+ {
+  "thema": "bundesstaatsanwaltschaft",
+  "feld": "fakten 2026-06-30",
+  "aussage_kurz": "Kreutner sprach von „einem Schritt nach vorne und drei zurück“",
+  "urteil": "ungenau",
+  "begruendung": "Zitat verändert und verkürzt: Laut ORF sagte Kreutner, es sei gut, „dass sich was tut“, man müsse aber aufpassen, nicht „einen Schritt nach vorne und drei zurück“ zu machen. Das ist eine Warnung, keine Feststellung; der Wortlaut in Anführungszeichen wurde gebeugt („einem“).",
+  "korrekturvorschlag": "„Kreutner warnte, man dürfe nicht „einen Schritt nach vorne und drei zurück“ machen.“",
+  "quelle_url": "https://orf.at/stories/3437153/"
+ },
+ {
+  "thema": "bundesstaatsanwaltschaft",
+  "feld": "fakten 2026-11-18",
+  "aussage_kurz": "Regierungsvorlagen: drei Bundesstaatsanwält:innen, neun Jahre Amtszeit; Kommission unter Vorsitz des OGH-Präsidenten schlägt vor, Nationalrat wählt, Bundespräsident ernennt",
+  "urteil": "stimmt",
+  "begruendung": "Erläuterungen 732 d.B.: drei Mitglieder, Funktionsperiode neun Jahre ohne Wiederbestellung, Kommission mit OGH-Präsident als Vorsitzendem, Ernennung durch den Bundespräsidenten; Einlangen im Nationalrat 18.11.2026. Feinheit: Der Nationalrat „wählt“ nicht formell, sondern erstattet je Mitglied einen Ernennungsvorschlag (mit Mehrheit), die Ernennung erfolgt nach Vorlage durch die Bundesregierung.",
+  "korrekturvorschlag": "Optional präziser: „… der Nationalrat schlägt je Mitglied eine Person vor, der Bundespräsident ernennt.“",
+  "quelle_url": "https://www.parlament.gv.at/dokument/XXVIII/I/732/fname_1790272.pdf"
+ },
+ {
+  "thema": "bundesstaatsanwaltschaft",
+  "feld": "fakten 2026-12-02",
+  "aussage_kurz": "Justizausschuss nahm die Vorlagen nur mit ÖVP, SPÖ und NEOS an; Zweidrittelmehrheit im Plenum nötig; FPÖ und Grüne lehnen derzeit ab",
+  "urteil": "stimmt",
+  "begruendung": "PK Nr. 1187 vom 2.12.2026: „stimmten heute ÖVP, SPÖ und NEOS für das Paket“, Zweidrittelmehrheit im Plenum offen, FPÖ „neuerlich gegen den Vorschlag“, Grüne beharren auf ihrer Kritik. Zum Stand 2.12./5.12. richtig.",
+  "korrekturvorschlag": "",
+  "quelle_url": "https://www.parlament.gv.at/aktuelles/pk/jahr_2026/pk1187"
+ },
+ {
+  "thema": "bundesstaatsanwaltschaft",
+  "feld": "offen",
+  "aussage_kurz": "Plenarbeschluss mit Zweidrittelmehrheit offen; strittig vor allem Bestellmodus und Berichtspflichten",
+  "urteil": "ungenau",
+  "begruendung": "Zum 5.12.2026 war der Plenarbeschluss offen (stimmt). „Berichtspflichten“ trifft den Streitpunkt aber nicht genau: Laut PK 1187 sind Bestellmodus/Auswahlverfahren, möglicher Parteieneinfluss und die parlamentarische Kontrolle (Auskünfte auch zu laufenden Verfahren) strittig; die staatsanwaltschaftlichen Berichtspflichten werden dort nur als neu geregelt erwähnt. Stand nach dem 5.12. nicht geprüft.",
+  "korrekturvorschlag": "„… strittig sind vor allem der Bestellmodus und die parlamentarische Kontrolle (Auskünfte zu laufenden Verfahren).“",
+  "quelle_url": "https://www.parlament.gv.at/aktuelles/pk/jahr_2026/pk1187"
+ },
+ {
+  "thema": "bundesstaatsanwaltschaft",
+  "feld": "offen",
+  "aussage_kurz": "Bis zu einem Beschluss erteilt die Ministerin weiterhin Weisungen; 2025 prüfte der Weisungsrat 34 fallbezogene Weisungen",
+  "urteil": "stimmt",
+  "begruendung": "SWD(2026) 920: „Im Jahr 2025 hat der Weisungsrat 34 auf bestimmte Verfahren bezogene Weisungen geprüft“; Ministerin macht „weiterhin“ vom Weisungsrecht Gebrauch. (Die beiden auf der Website verwendeten Parlaments-Links 84741 und 85170 führen zum selben Kommissionsdokument.)",
+  "korrekturvorschlag": "",
+  "quelle_url": "https://www.parlament.gv.at/dokument/XXVIII/EU/85170/imfname_11651980.pdf"
+ },
+ {
+  "thema": "bundesstaatsanwaltschaft",
+  "feld": "offen",
+  "aussage_kurz": "WKStA wuchs von 65 Planstellen (2020) auf 77 (2025); Rechnungshof bemängelt fehlende Personalbemessung",
+  "urteil": "stimmt",
+  "begruendung": "RH BUND 2026/27: WKStA-Planstellen gesamt 65 (2020), 77 (2025) (davon Staatsanwält:innen 40 → 47); RH kritisiert, dass keine strategische Personalbedarfsplanung vorliegt.",
+  "korrekturvorschlag": "Optional ergänzen: „(alle Planstellen; Staatsanwält:innen: 40 → 47)“.",
+  "quelle_url": "https://www.rechnungshof.gv.at/rh/home/home/2026_27_Management_Ermittlungsverfahren.pdf"
+ },
+ {
+  "thema": "bundesstaatsanwaltschaft",
+  "feld": "offen",
+  "aussage_kurz": "2025 und 2026 gab es keine zusätzlichen Justizplanstellen",
+  "urteil": "ungenau",
+  "begruendung": "Nur Quellenbeleg: Der zitierte RH-Bericht belegt nur 2025 (Planstellen von StA Wien und WKStA bis Oktober 2025 unverändert; Budget lasse keine zusätzlichen Planstellen zu). Die Aussage für 2025 und 2026 steht im EU-Rechtsstaatlichkeitsbericht („2025 und 2026 keine zusätzlichen Stellen im öffentlichen Dienst, einschließlich der Justiz“).",
+  "korrekturvorschlag": "Als zweite Quelle „EU-Kommission, SWD(2026) 920“ ergänzen.",
+  "quelle_url": "https://www.rechnungshof.gv.at/rh/home/home/2026_27_Management_Ermittlungsverfahren.pdf"
+ },
+ {
+  "thema": "bundesstaatsanwaltschaft",
+  "feld": "offen (Zuordnung)",
+  "aussage_kurz": "Ressourcen „(Forderung 3.2)“",
+  "urteil": "falsch",
+  "begruendung": "Forderung 3.2 verlangt die verfassungsgesetzliche Unabhängigkeit der Ermittlungsstellen (WKStA, BAK). Die Ausstattung mit „ausreichenden und längerfristig planbaren personellen und materiellen Ressourcen“ ist Forderung 3.13.",
+  "korrekturvorschlag": "„Ressourcen (Forderung 3.13)“; 3.13 gegebenenfalls in die Liste „forderungen“ des Themas aufnehmen.",
+  "quelle_url": "https://antikorruptionsbegehren-archiv.at/forderungen.html"
+ },
+ {
+  "thema": "bundesstaatsanwaltschaft",
+  "feld": "regierungsprogramm",
+  "aussage_kurz": "Regierungsprogramm: Bundesstaatsanwaltschaft als Kollegialorgan, gewählt vom Parlament auf Vorschlag einer unabhängigen Kommission, mit vertraulicher parlamentarischer Kontrolle (S. 134 f.)",
+  "urteil": "stimmt",
+  "begruendung": "S. 134 f.: „eigenes Kollegialorgan“, „Auf Vorschlag einer unabhängigen Kommission … erfolgt die Wahl durch das Parlament“, „Einbeziehung des Parlaments bei der laufenden Kontrolle (unter Wahrung der notwendigen Vertraulichkeit)“. Seitenangabe stimmt.",
+  "korrekturvorschlag": "",
+  "quelle_url": "https://www.bundeskanzleramt.gv.at/dam/jcr:8d78b028-70ba-4f60-a96e-2fca7324fd03/Regierungsprogramm_2025-2029.pdf"
+ },
+ {
+  "thema": "bundesstaatsanwaltschaft",
+  "feld": "initiatoren_2026",
+  "aussage_kurz": "Bilanz 24.6.2026: „zeitnahe Schaffung einer unabhängigen Bundesstaatsanwaltschaft“ samt „Entrümpelung des staatsanwaltschaftlichen Berichts- und Weisungswesens“",
+  "urteil": "ungenau",
+  "begruendung": "Nur Quellenbeleg: Datum und beide Zitate stimmen wörtlich, stehen aber nicht im verlinkten ORF-Artikel (dort nur „Forderung nach einer unabhängigen Bundesstaatsanwaltschaft“), sondern in der APA-Meldung (BVZ).",
+  "korrekturvorschlag": "Quelle auf „BVZ/APA“ ändern oder beide Quellen nennen: https://www.bvz.at/in-ausland/forderungen-ruf-nach-mehr-rechtsstaatlichkeit-und-gegen-korruption-528369953",
+  "quelle_url": "https://orf.at/stories/3434270/"
+ },
+ {
+  "thema": "bundesstaatsanwaltschaft",
+  "feld": "initiatoren_2026",
+  "aussage_kurz": "… und kritisierten die geplante Wahl durch das Parlament",
+  "urteil": "falsch",
+  "begruendung": "Weder ORF noch APA/BVZ vom 24.6.2026 berichten eine Kritik an der Wahl durch das Parlament. Belegt ist: Die Kontrolle der Staatsanwaltschaften müsse bei Fachaufsicht und ordentlichen Gerichten liegen und dürfe „keinesfalls bei den politischen Institutionen angesiedelt sein“; Staatsanwaltschaften müssten Organe der ordentlichen Gerichtsbarkeit bleiben. Die Kritik an parteipolitischer Auswahl äußerte Ikrath erst am 24.7.2026 (ORF), und der Regierungsentwurf ging erst am 30.6.2026 in Begutachtung.",
+  "korrekturvorschlag": "„… und verlangten, dass die Kontrolle der Staatsanwaltschaften bei Fachaufsicht und Gerichten liegt, nicht bei politischen Institutionen.“ (Quelle: BVZ/APA)",
+  "quelle_url": "https://www.bvz.at/in-ausland/forderungen-ruf-nach-mehr-rechtsstaatlichkeit-und-gegen-korruption-528369953"
+ },
+ {
+  "thema": "informationsfreiheit",
+  "feld": "einleitung",
+  "aussage_kurz": "Volksbegehren forderte 2021 Abschaffung des Amtsgeheimnisses und umfassendes IFG; seit 1.9.2025 gilt ein Grundrecht auf Zugang zu Informationen; Reichweite umstritten",
+  "urteil": "stimmt",
+  "begruendung": "Forderung 4.8; Art. 22a B-VG in Kraft seit 1.9.2025 (BGBl. I Nr. 5/2024).",
+  "korrekturvorschlag": "",
+  "quelle_url": "https://www.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2024_I_5/BGBLA_2024_I_5.html"
+ },
+ {
+  "thema": "informationsfreiheit",
+  "feld": "fakten 2022-07-28",
+  "aussage_kurz": "Verfassungsnovelle: alle Verwaltungsorgane müssen ab 1.1.2023 beauftragte Studien, Gutachten und Umfragen samt Kosten veröffentlichen (Art. 20 Abs. 5 B-VG)",
+  "urteil": "stimmt",
+  "begruendung": "BGBl. I Nr. 141/2022, ausgegeben 28.7.2022; Wortlaut und Inkrafttreten 1.1.2023 stimmen (gilt nur für ab dann beauftragte Studien).",
+  "korrekturvorschlag": "",
+  "quelle_url": "https://www.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2022_I_141/BGBLA_2022_I_141.html"
+ },
+ {
+  "thema": "informationsfreiheit",
+  "feld": "fakten 2023-03-01",
+  "aussage_kurz": "GRECO verlangte IFG nach internationalem Standard mit proaktiver Veröffentlichung und wirksamer Aufsicht",
+  "urteil": "stimmt",
+  "begruendung": "GRECO-Bericht 5. Runde, Empfehlung: IFG nach Standard der Konvention CETS 205, Veröffentlichung von Amts wegen, wirksame Aufsichts- und Durchsetzungsmechanismen. Hinweis: Das Dokument selbst nennt nur das Annahmedatum 2.12.2022; das Veröffentlichungsdatum 1.3.2023 ist aus dieser Quelle nicht ersichtlich.",
+  "korrekturvorschlag": "Optional: „(angenommen 2.12.2022, veröffentlicht 1.3.2023)“.",
+  "quelle_url": "https://www.parlament.gv.at/dokument/XXVII/AB/13102/imfname_1544455.pdf"
+ },
+ {
+  "thema": "informationsfreiheit",
+  "feld": "fakten 2023-10-06",
+  "aussage_kurz": "Regierungsvorlage kam ins Parlament; Heinz Mayer laut APA: „eine große Enttäuschung“, Geheimhaltungsgründe blieben, Behörde entscheide selbst",
+  "urteil": "stimmt",
+  "begruendung": "Parlament: Einlangen 2238 d.B. am 6.10.2023. vienna.at/APA 6.10.2023: Mayer im Ö1-Morgenjournal: „Es ist eine große Enttäuschung.“ Alle Geheimhaltungsgründe blieben aufrecht, die Behörde entscheide selbst.",
+  "korrekturvorschlag": "Optional: „sagte im Ö1-Morgenjournal (laut APA)“.",
+  "quelle_url": "https://www.vienna.at/experten-kritisieren-neues-informationsfreiheitsgesetz/8335711"
+ },
+ {
+  "thema": "informationsfreiheit",
+  "feld": "fakten 2024-01-31",
+  "aussage_kurz": "Nationalrat beschloss IFG samt Verfassungsänderung mit ÖVP, SPÖ, Grünen gegen FPÖ und NEOS; Bundesrat folgte am 15.2.2024",
+  "urteil": "stimmt",
+  "begruendung": "Parlamentsseite 2238 d.B.: Beschluss NR 31.1.2024 (dafür ÖVP, SPÖ, Grüne; dagegen FPÖ, NEOS), Bundesrat 15.2.2024.",
+  "korrekturvorschlag": "",
+  "quelle_url": "https://www.parlament.gv.at/gegenstand/XXVII/I/2238"
+ },
+ {
+  "thema": "informationsfreiheit",
+  "feld": "fakten 2024-02-26",
+  "aussage_kurz": "Kundmachung: Amtsgeheimnis aus der Verfassung gestrichen, Grundrecht auf Information (Art. 22a B-VG)",
+  "urteil": "stimmt",
+  "begruendung": "BGBl. I Nr. 5/2024, ausgegeben 26.2.2024: Art. 20 Abs. 3 bis 5 entfällt, Art. 22a eingefügt (wirksam ab 1.9.2025).",
+  "korrekturvorschlag": "",
+  "quelle_url": "https://www.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2024_I_5/BGBLA_2024_I_5.html"
+ },
+ {
+  "thema": "informationsfreiheit",
+  "feld": "fakten 2025-07-09",
+  "aussage_kurz": "Anpassungsgesetz ersetzte Amtsgeheimnis-Delikt durch „Verletzung einer Pflicht zur Geheimhaltung“",
+  "urteil": "stimmt",
+  "begruendung": "PK Nr. 666 vom 9.7.2025, wörtlich so; Strafdrohung bleibt bei bis zu drei Jahren.",
+  "korrekturvorschlag": "",
+  "quelle_url": "https://www.parlament.gv.at/aktuelles/pk/jahr_2025/pk0666"
+ },
+ {
+  "thema": "informationsfreiheit",
+  "feld": "fakten 2025-07-09",
+  "aussage_kurz": "Förderungen ab 1.500 € kommen in die Transparenzdatenbank",
+  "urteil": "ungenau",
+  "begruendung": "Verkürzt: Laut PK 666 gilt das für staatliche Förderungen, „die nicht an Privatpersonen gehen“ (Veröffentlichung im Transparenzportal ab September 2025).",
+  "korrekturvorschlag": "„Förderungen ab 1.500 €, die nicht an Privatpersonen gehen, werden im Transparenzportal veröffentlicht.“",
+  "quelle_url": "https://www.parlament.gv.at/aktuelles/pk/jahr_2025/pk0666"
+ },
+ {
+  "thema": "informationsfreiheit",
+  "feld": "fakten 2025-09-01",
+  "aussage_kurz": "IFG trat in Kraft; laut BKA fallen 259 von 2.093 Gemeinden unter die proaktive Veröffentlichungspflicht",
+  "urteil": "stimmt",
+  "begruendung": "BKA-Meldung: „Gemeinden mit mehr als 5.000 Einwohnern – derzeit 259 von insgesamt 2.093 Gemeinden“.",
+  "korrekturvorschlag": "",
+  "quelle_url": "https://www.bundeskanzleramt.gv.at/bundeskanzleramt/nachrichten-der-bundesregierung/2025/09/proell-informationsfreiheit-tritt-in-kraft-paradigmenwechsel-in-der-verwaltung-eingelaeutet.html"
+ },
+ {
+  "thema": "informationsfreiheit",
+  "feld": "fakten 2026-02-05",
+  "aussage_kurz": "Erste Gerichtsentscheidungen laut ORF ohne klare Linie; manche Behörden geben aus Unsicherheit weniger heraus",
+  "urteil": "stimmt",
+  "begruendung": "ORF 5.2.2026 (APA): bei knapp drei Dutzend Entscheidungen „noch keine Tendenz“; Behörden geben „aufgrund von Unsicherheit weniger Informationen“ heraus (Einschätzung Lehofer).",
+  "korrekturvorschlag": "",
+  "quelle_url": "https://orf.at/stories/3419254/"
+ },
+ {
+  "thema": "informationsfreiheit",
+  "feld": "fakten 2026-07-17",
+  "aussage_kurz": "EU-Rechtsstaatlichkeitsbericht 2026 sieht das IFG positiv, verlangt aber Klarstellungen",
+  "urteil": "ungenau",
+  "begruendung": "Der Bericht (17.7.2026) gibt die Sicht der Interessenträger wieder: Das IFG sei von ihnen „positiv aufgenommen“ worden; „den Interessenträgern zufolge“ seien „weitere Klarstellungen und Unterstützung nötig“. Die Kommission selbst „verlangt“ das nicht und richtet dazu keine Empfehlung an Österreich.",
+  "korrekturvorschlag": "„Laut EU-Rechtsstaatlichkeitsbericht 2026 wurde das IFG positiv aufgenommen; Interessenträger halten weitere Klarstellungen für nötig.“",
+  "quelle_url": "https://www.parlament.gv.at/dokument/XXVIII/EU/84741/imfname_11651267.pdf"
+ },
+ {
+  "thema": "informationsfreiheit",
+  "feld": "fakten 2026-07-17",
+  "aussage_kurz": "Manche Ministerien veröffentlichen laut Forum Informationsfreiheit keinerlei Studien",
+  "urteil": "stimmt",
+  "begruendung": "EU-Bericht (Fußnote zum Abschnitt Informationszugang): manche Ministerien legen „keinerlei Studien oder Berichte“ offen, selbst wenn Pressemitteilungen darauf verweisen (Quelle: Forum Informationsfreiheit).",
+  "korrekturvorschlag": "",
+  "quelle_url": "https://www.parlament.gv.at/dokument/XXVIII/EU/84741/imfname_11651267.pdf"
+ },
+ {
+  "thema": "informationsfreiheit",
+  "feld": "fakten 2026-08-30",
+  "aussage_kurz": "Nach einem Jahr: Forum Informationsfreiheit „vieles besser geworden“, Fristen meist eingehalten; Kritik: kein Informationsfreiheitsbeauftragter, uneinheitliche Entscheidungen",
+  "urteil": "stimmt",
+  "begruendung": "TT/APA 30.8.2026: „Vieles ist besser geworden“ (Hametner); Fristen „im Großteil der Fälle eingehalten“; es fehle ein Informationsfreiheitsbeauftragter; „sehr unterschiedliche Entscheidungspraxis“. Zitat leicht gekürzt, Sinn unverändert.",
+  "korrekturvorschlag": "Wörtlich: „Vieles ist besser geworden“.",
+  "quelle_url": "https://www.tt.com/artikel/30941163/ein-jahr-informationsfreiheit-laut-ngo-nun-vieles-besser"
+ },
+ {
+  "thema": "informationsfreiheit",
+  "feld": "regelung",
+  "aussage_kurz": "Auskunft binnen 4 Wochen, Verlängerung um 4 Wochen; bei Ablehnung Bescheid und Beschwerde ans Verwaltungsgericht; gebührenfrei (§§ 8, 11, 12 IFG)",
+  "urteil": "stimmt",
+  "begruendung": "§ 8 (vier Wochen, Verlängerung um weitere vier), § 11 (Bescheid auf schriftlichen Antrag binnen zwei Monaten, Beschwerde, Entscheidung des Verwaltungsgerichts binnen zwei Monaten), § 12 (Gebührenbefreiung).",
+  "korrekturvorschlag": "Optional: „Bescheid auf Antrag“.",
+  "quelle_url": "https://www.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2024_I_5/BGBLA_2024_I_5.html"
+ },
+ {
+  "thema": "informationsfreiheit",
+  "feld": "regelung",
+  "aussage_kurz": "Geheimhaltung nur nach Abwägung, z. B. nationale Sicherheit, Vorbereitung einer Entscheidung, Datenschutz, Geschäftsgeheimnisse (§ 6 IFG)",
+  "urteil": "stimmt",
+  "begruendung": "§ 6 Abs. 1 IFG nennt diese Gründe; Geheimhaltung nur „soweit … erforderlich und verhältnismäßig“ nach Abwägung.",
+  "korrekturvorschlag": "",
+  "quelle_url": "https://www.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2024_I_5/BGBLA_2024_I_5.html"
+ },
+ {
+  "thema": "informationsfreiheit",
+  "feld": "regelung",
+  "aussage_kurz": "Verträge ab 100.000 € gelten als Information von allgemeinem Interesse (§ 2); Veröffentlichung über das Informationsregister auf data.gv.at (§ 5)",
+  "urteil": "stimmt",
+  "begruendung": "§ 2 Abs. 2 letzter Satz; § 5 Abs. 1.",
+  "korrekturvorschlag": "",
+  "quelle_url": "https://www.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2024_I_5/BGBLA_2024_I_5.html"
+ },
+ {
+  "thema": "informationsfreiheit",
+  "feld": "regelung",
+  "aussage_kurz": "Datenschutzbehörde berät, ist keine Beschwerdestelle; Evaluierungsbericht bis spätestens 1.9.2028 (§§ 15, 20)",
+  "urteil": "stimmt",
+  "begruendung": "§ 15 (Beratung, begleitende Evaluierung), § 20 Abs. 2 (Bericht spätestens drei Jahre nach dem 1.9.2025). Rechtsschutz läuft über die Verwaltungsgerichte.",
+  "korrekturvorschlag": "",
+  "quelle_url": "https://www.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2024_I_5/BGBLA_2024_I_5.html"
+ },
+ {
+  "thema": "informationsfreiheit",
+  "feld": "offen",
+  "aussage_kurz": "Keine unabhängige Kontroll- oder Schlichtungsstelle (Informationsfreiheitsbeauftragter)",
+  "urteil": "stimmt",
+  "begruendung": "TT/APA 30.8.2026: Hametner fehlt weiterhin ein Informationsfreiheitsbeauftragter; das Gesetz sieht keinen vor. Passt zu Forderung 4.8.",
+  "korrekturvorschlag": "",
+  "quelle_url": "https://www.tt.com/artikel/30941163/ein-jahr-informationsfreiheit-laut-ngo-nun-vieles-besser"
+ },
+ {
+  "thema": "informationsfreiheit",
+  "feld": "offen",
+  "aussage_kurz": "Gemeinden unter 5.000 Einwohnern müssen nicht von sich aus veröffentlichen; Landtage sind ausgenommen",
+  "urteil": "stimmt",
+  "begruendung": "Gemeinden: Art. 22a B-VG und § 4 IFG. Landtage: im BGBl. nicht ausdrücklich „ausgenommen“, sondern schlicht nicht erfasst (genannt sind Verwaltung, Gerichte, Nationalrat, Bundesrat, Rechnungshof, Volksanwaltschaft).",
+  "korrekturvorschlag": "Genauer: „Landtage sind nicht erfasst.“",
+  "quelle_url": "https://www.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2024_I_5/BGBLA_2024_I_5.html"
+ },
+ {
+  "thema": "informationsfreiheit",
+  "feld": "offen",
+  "aussage_kurz": "Spezialgesetze gehen dem IFG vor; Gerichte wenden diese Öffnungsklausel breit an",
+  "urteil": "ungenau",
+  "begruendung": "Erster Halbsatz stimmt (§ 16 IFG). Die DSB-Übersicht (Stand 30.6.2026; per Download gelesen, direkter Abruf brach mehrfach ab) listet rund 30 Entscheidungen zu § 16 auf – viele werten Sonderregeln (z. B. § 17 AVG Akteneinsicht, § 9 BArchG, Gemeindeordnungen) als vorrangig, mehrere verneinen das aber. Die Wertung „breit“ und das Wort „Öffnungsklausel“ stammen nicht aus der Quelle.",
+  "korrekturvorschlag": "„Besondere Zugangsregeln in anderen Gesetzen gehen dem IFG vor (§ 16 IFG); Gerichte haben das u. a. für die Akteneinsicht (§ 17 AVG) und das Bundesarchivgesetz bejaht.“",
+  "quelle_url": "https://dsb.gv.at/sites/site0344/media/downloads/update_ifg_datenschutzbehoerde.pdf"
+ },
+ {
+  "thema": "informationsfreiheit",
+  "feld": "offen",
+  "aussage_kurz": "Die frühere Pflicht, Studien samt Kosten zu veröffentlichen (Art. 20 Abs. 5 B-VG), ist entfallen; das IFG verlangt weder Kosten noch Methoden (Forderung 4.19)",
+  "urteil": "ungenau",
+  "begruendung": "Unzulässige Verkürzung: Art. 20 Abs. 5 B-VG ist mit 1.9.2025 entfallen, aber Studien, Gutachten und Umfragen bleiben nach § 2 Abs. 2 und § 4 IFG als „Informationen von allgemeinem Interesse“ proaktiv zu veröffentlichen. Entfallen ist die ausdrückliche Pflicht zur Kostenangabe; neu ausgenommen sind Gemeinden unter 5.000 Einwohnern. Der Satz liest sich, als gäbe es keine Studien-Veröffentlichungspflicht mehr. Zuordnung zu 4.19 passt.",
+  "korrekturvorschlag": "„Studien, Gutachten und Umfragen sind weiter zu veröffentlichen (§ 2 Abs. 2, § 4 IFG), die frühere ausdrückliche Pflicht zur Angabe der Kosten (Art. 20 Abs. 5 B-VG) ist aber entfallen, Gemeinden unter 5.000 Einwohnern sind ausgenommen; Methoden und Datengrundlagen verlangt das Gesetz nicht (Forderung 4.19).“",
+  "quelle_url": "https://www.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2024_I_5/BGBLA_2024_I_5.html"
+ },
+ {
+  "thema": "informationsfreiheit",
+  "feld": "offen",
+  "aussage_kurz": "Ausschussprotokolle des Parlaments sind weiterhin nicht gesetzlich zu veröffentlichen (Forderung 4.17)",
+  "urteil": "stimmt",
+  "begruendung": "Parlament-Fachinfo: Über Ausschussverhandlungen werden in der Regel keine Wortprotokolle verfasst; eine auszugsweise Darstellung wird nur veröffentlicht, wenn der Ausschuss es beschließt. Zuordnung zu 4.17 passt.",
+  "korrekturvorschlag": "",
+  "quelle_url": "https://www.parlament.gv.at/fachinfos/rlw/Was-veroeffentlicht-das-Parlament"
+ },
+ {
+  "thema": "informationsfreiheit",
+  "feld": "offen",
+  "aussage_kurz": "Schwellen für Direktvergaben mit dem Vergaberechtsgesetz 2026 angehoben – Kritiker sehen weniger Transparenz (Forderung 4.18)",
+  "urteil": "ungenau",
+  "begruendung": "Nur Quellenbeleg und Gewichtung: Inhalt stimmt (Vergaberechtsgesetz 2026, 302 d.B., im Nationalrat am 11.12.2025 und im Bundesrat am 17.12.2025 beschlossen; dafür ÖVP, SPÖ und NEOS). Die verlinkte PK 1078 vom 25.11.2025 berichtet aber nur aus dem Justizausschuss („vorgesehen“). Die Kritik stammt dort von den Grünen (Zadić: Anhebung „würde zu Intransparenz beitragen“); dieselbe Quelle sagt auch, das Gesetz solle die Transparenz in Vergabeverfahren stärken (eForms).",
+  "korrekturvorschlag": "Quelle auf die Parlamentsseite 302 d.B. (https://www.parlament.gv.at/gegenstand/XXVIII/I/302) ergänzen; „Kritiker“ durch „die Grünen“ ersetzen.",
+  "quelle_url": "https://www.parlament.gv.at/aktuelles/pk/jahr_2025/pk1078"
+ },
+ {
+  "thema": "informationsfreiheit",
+  "feld": "regierungsprogramm",
+  "aussage_kurz": "Regierungsprogramm: „umfassende Umsetzung der Informationsfreiheit“; Informationsfreiheitsbeauftragter, Ausschussprotokolle, Studien-Veröffentlichungspflicht kommen nicht vor (S. 135)",
+  "urteil": "stimmt",
+  "begruendung": "S. 135: „Umfassende Umsetzung der Informationsfreiheit“. Volltextsuche im PDF: kein Treffer für Informationsfreiheitsbeauftragte, Ausschussprotokoll oder eine Studien-Veröffentlichungspflicht. Zitat im Original mit großem „U“.",
+  "korrekturvorschlag": "",
+  "quelle_url": "https://www.bundeskanzleramt.gv.at/dam/jcr:8d78b028-70ba-4f60-a96e-2fca7324fd03/Regierungsprogramm_2025-2029.pdf"
+ },
+ {
+  "thema": "informationsfreiheit",
+  "feld": "initiatoren_2026",
+  "aussage_kurz": "Bilanz 24.6.2026: Initiatoren hoben IFG-Einführung und Abschaffung des Amtsgeheimnisses ausdrücklich positiv hervor",
+  "urteil": "stimmt",
+  "begruendung": "BVZ/APA 24.6.2026: „Auch die Einführung des Informationsfreiheitsgesetzes und die Abschaffung des Amtsgeheimnisses hob Kreutner positiv hervor.“ (Sprecher war Kreutner.)",
+  "korrekturvorschlag": "",
+  "quelle_url": "https://www.bvz.at/in-ausland/forderungen-ruf-nach-mehr-rechtsstaatlichkeit-und-gegen-korruption-528369953"
+ },
+ {
+  "thema": "inseratenkorruption",
+  "feld": "einleitung",
+  "aussage_kurz": "Forderung: Inserate und Medienförderung nach objektiven Kriterien, Öffentlichkeitsarbeit der Ministerien deckeln; seit 2024 jede Werbeschaltung meldepflichtig, keine Obergrenze",
+  "urteil": "stimmt",
+  "begruendung": "Forderungen 5.1 und 1.17; Meldepflicht ohne Bagatellgrenze seit 1.1.2024 (MedKF-TG i. d. F. BGBl. I Nr. 50/2023); keine gesetzliche Obergrenze in der geltenden Fassung (RIS, 22.12.2026).",
+  "korrekturvorschlag": "",
+  "quelle_url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007610"
+ },
+ {
+  "thema": "inseratenkorruption",
+  "feld": "fakten 2021-10-06",
+  "aussage_kurz": "WKStA durchsuchte ÖVP-Zentrale, Bundeskanzleramt und eine Abteilung des Finanzministeriums wegen des Verdachts, über Scheinrechnungen bezahlte Umfragen seien mit Inseraten verknüpft worden; Beschuldigte wiesen zurück; Unschuldsvermutung",
+  "urteil": "stimmt",
+  "begruendung": "ORF 6.10.2021 trägt Orte (Finanzministerium laut „Kurier“), Verdacht (Scheinrechnungen, Umfragen, Inserate), Zurückweisung durch ÖVP und Mediengruppe sowie den Hinweis auf die Unschuldsvermutung. Keine Namen genannt; Unschuldsvermutung korrekt. Bis 14.12.2026 keine WKStA-Pressemitteilung über eine Anklage in diesem Komplex gefunden.",
+  "korrekturvorschlag": "",
+  "quelle_url": "https://orf.at/stories/3231331/"
+ },
+ {
+  "thema": "inseratenkorruption",
+  "feld": "fakten 2023-04-27",
+  "aussage_kurz": "Nationalrat beschloss Novelle des Medientransparenzgesetzes (BGBl. I Nr. 50/2023); Kernbestimmungen seit 1.1.2024; Anträge auf Obergrenze fanden keine Mehrheit",
+  "urteil": "ungenau",
+  "begruendung": "Nur Quellenbeleg: Inhalt stimmt (Beschluss NR 27.4.2023 laut Parlamentsseite 3294/A; Inkrafttreten 1.1.2024 laut RIS). Die verlinkte PK 431 ist aber vom 19.4.2023 und berichtet aus dem Verfassungsausschuss („Zweidrittelmehrheit im Nationalrat noch offen“); dort fand ein FPÖ-Antrag auf Deckelung der Inseratenausgaben keine Mehrheit.",
+  "korrekturvorschlag": "Quelle für den Beschluss ergänzen (https://www.parlament.gv.at/gegenstand/XXVII/A/3294) und formulieren: „Ein FPÖ-Antrag auf eine Obergrenze fand im Ausschuss keine Mehrheit.“",
+  "quelle_url": "https://www.parlament.gv.at/aktuelles/pk/jahr_2023/pk0431"
+ },
+ {
+  "thema": "inseratenkorruption",
+  "feld": "fakten 2023-12-22",
+  "aussage_kurz": "Qualitätsjournalismus-Förderung trat in Kraft (rund 20 Mio. € pro Jahr); Zuschläge für Redaktionsstatut, Fehlermanagement, Qualitätssicherung",
+  "urteil": "ungenau",
+  "begruendung": "Inhalt stimmt (Summe der Fördertöpfe rund 20,04 Mio. €; Zuschläge von je 10 %, zusätzlich für Frauenförderpläne). Datum: Das Gesetz wurde am 22.12.2023 kundgemacht und trat laut § 24 „mit dem der Kundmachung folgenden Tag“ in Kraft, also am 23.12.2023.",
+  "korrekturvorschlag": "„wurde kundgemacht“ statt „trat in Kraft“ (oder Datum 23.12.2023).",
+  "quelle_url": "https://ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2023_I_163/BGBLA_2023_I_163.pdf"
+ },
+ {
+  "thema": "inseratenkorruption",
+  "feld": "fakten 2024-02-09",
+  "aussage_kurz": "Rechnungshof: Kanzleramt und Finanzministerium änderten Schaltpläne auch zugunsten parteinaher Medien; Direktvergaben; Rahmenvereinbarung über 180 Mio. € ohne nachvollziehbare Grundlage",
+  "urteil": "stimmt",
+  "begruendung": "RH-Presseinformation 9.2.2024 trägt alle drei Punkte. Feinheit: Die Rahmenvereinbarung (April 2021 bis April 2025) war eine der Bundesbeschaffung GmbH, nicht eine der beiden Ministerien.",
+  "korrekturvorschlag": "Optional: „eine Rahmenvereinbarung der Bundesbeschaffung GmbH über 180 Mio. €“.",
+  "quelle_url": "https://rechnungshof.gv.at/rh/home/home_1/fragen-medien/Presseinformation_Kostentransparenz_090224_BF.pdf"
+ },
+ {
+  "thema": "inseratenkorruption",
+  "feld": "fakten 2024-11-28",
+  "aussage_kurz": "WKStA gab Thomas Schmid im Verfahrenskomplex, zu dem laut ORF auch die Inseratenaffäre gehört, den Kronzeugenstatus",
+  "urteil": "ungenau",
+  "begruendung": "Datum und Kronzeugenstatus stimmen (WKStA-Presseinformation 28.11.2024, „Verfahrenskomplex CASAG“, „mehrere Ermittlungsstränge“). Die verlinkte Quelle nennt die Inseratenaffäre aber nicht, und für „laut ORF“ ist kein ORF-Artikel verlinkt. Zur Einordnung fehlt: Das Verfahren gegen Schmid wird erst nach Erfüllung der Auflagen (Geldbuße samt Kosten 60.000 €, Teilschadensgutmachung 200.000 €) unter Vorbehalt späterer Verfolgung eingestellt.",
+  "korrekturvorschlag": "Für den Zusatz einen ORF-Beleg verlinken oder streichen: „Die WKStA erkannte Thomas Schmid im CASAG-Verfahrenskomplex den Kronzeugenstatus zu.“",
+  "quelle_url": "https://www.justiz.gv.at/wksta/wirtschafts-und-korruptionsstaatsanwaltschaft/medienstelle/pressemitteilungen/pressemitteilungen-2024/verfahrenskomplex-casag-kronzeugenstatus-zuerkannt.f4c.de.html"
+ },
+ {
+  "thema": "inseratenkorruption",
+  "feld": "fakten 2025-07-25",
+  "aussage_kurz": "Rechnungshof: Bundesmedienförderung stieg 2019–2024 um 88 % auf rund 87 Mio. €; Qualitätskriterien spielen kaum eine Rolle",
+  "urteil": "stimmt",
+  "begruendung": "ORF 25.7.2025: von 46 auf rund 87 Mio. € (+88 %); „konkrete Qualitätskriterien kaum eine Rolle“.",
+  "korrekturvorschlag": "",
+  "quelle_url": "https://orf.at/stories/3400693/"
+ },
+ {
+  "thema": "inseratenkorruption",
+  "feld": "fakten 2026-03-03",
+  "aussage_kurz": "Laut Falter war in der Inseratenaffäre noch keine Anklage erhoben; Sichtungsverfahren verzögern; Unschuldsvermutung",
+  "urteil": "stimmt",
+  "begruendung": "Falter 3.3.2026 trägt beides. Zum Stand 22.12.2026: auf der WKStA-Presseseite 2026 (letzter Eintrag 14.12.2026) keine Mitteilung über eine Anklage im Inseratenkomplex; die Websuche ergab nichts Neueres. Der Falter erwartete „noch in diesem Jahr“ einen Vorhabensbericht – ob es ihn gibt, konnte ich nicht klären.",
+  "korrekturvorschlag": "Stand vor der nächsten Veröffentlichung neu prüfen.",
+  "quelle_url": "https://www.falter.at/maily/20260303/warum-die-wksta-so-lange-braucht"
+ },
+ {
+  "thema": "inseratenkorruption",
+  "feld": "fakten 2026-03-25",
+  "aussage_kurz": "EMFG-Begleitgesetz: Medien müssen Einnahmen aus staatlicher Werbung jährlich melden; striktes Werbeverbot für Regierungsinserate laut Parlament gelockert",
+  "urteil": "stimmt",
+  "begruendung": "PK Nr. 242 vom 25.3.2026 (Titel: „Striktes Werbeverbot für Regierungsinserate wird gelockert“); jährliche Meldepflicht der Mediendiensteanbieter; beschlossen mit den Stimmen der Koalition. In Kraft seit 1.5.2026 (BGBl. I Nr. 20/2026).",
+  "korrekturvorschlag": "",
+  "quelle_url": "https://www.parlament.gv.at/aktuelles/pk/jahr_2026/pk0242"
+ },
+ {
+  "thema": "inseratenkorruption",
+  "feld": "fakten 2026-04-15",
+  "aussage_kurz": "Bundesregierung gab 2025 rund 11,8 Mio. € für Werbung aus (2024: 34 Mio. €); öffentliche Hand insgesamt 384,3 Mio. €",
+  "urteil": "stimmt",
+  "begruendung": "ORF 15.4.2026, Zahlen wörtlich (2024 insgesamt: 417,5 Mio. €).",
+  "korrekturvorschlag": "",
+  "quelle_url": "https://orf.at/stories/3426987/"
+ },
+ {
+  "thema": "inseratenkorruption",
+  "feld": "regelung",
+  "aussage_kurz": "Alle Werbeaufträge ab dem ersten Euro halbjährlich an KommAustria zu melden, auch Plakate und Beilagen; ab 10.000 € pro Halbjahr auch die Sujets",
+  "urteil": "stimmt",
+  "begruendung": "MedKF-TG § 2 (geltende Fassung 22.12.2026); Wegfall der Bagatellgrenze und Einbeziehung nicht periodischer Medien laut PK 431/2023.",
+  "korrekturvorschlag": "",
+  "quelle_url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007610"
+ },
+ {
+  "thema": "inseratenkorruption",
+  "feld": "regelung",
+  "aussage_kurz": "Kampagnen über 150.000 € brauchen veröffentlichten Kampagnenbericht, über 1 Mio. € zusätzlich Wirkungsanalyse",
+  "urteil": "stimmt",
+  "begruendung": "MedKF-TG § 2 (geltende Fassung 22.12.2026): Bericht nach Z 1, Wirkungsanalyse binnen sechs Monaten bei Kampagnen über 1 Mio. €.",
+  "korrekturvorschlag": "",
+  "quelle_url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007610"
+ },
+ {
+  "thema": "inseratenkorruption",
+  "feld": "regelung",
+  "aussage_kurz": "Verstöße gegen die Meldepflicht: bis 50.000 €, im Wiederholungsfall bis 100.000 €",
+  "urteil": "stimmt",
+  "begruendung": "Strafbestimmung des MedKF-TG (geltende Fassung 22.12.2026).",
+  "korrekturvorschlag": "",
+  "quelle_url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007610"
+ },
+ {
+  "thema": "inseratenkorruption",
+  "feld": "offen",
+  "aussage_kurz": "Keine gesetzliche Obergrenze für Regierungsinserate oder Öffentlichkeitsarbeit der Ministerien (Forderung 1.17)",
+  "urteil": "stimmt",
+  "begruendung": "Geltende Fassung des MedKF-TG enthält keine Obergrenze; PK 431/2023 belegt, dass die Deckelung 2023 keine Mehrheit fand. Zuordnung zu 1.17 passt. Die Quelle von 2023 belegt den heutigen Stand allerdings nicht allein.",
+  "korrekturvorschlag": "Zweite Quelle: RIS, MedKF-TG (geltende Fassung).",
+  "quelle_url": "https://www.parlament.gv.at/aktuelles/pk/jahr_2023/pk0431"
+ },
+ {
+  "thema": "inseratenkorruption",
+  "feld": "offen",
+  "aussage_kurz": "Keine Pflicht zu Compliance-Systemen in Medienunternehmen; die Förderung setzt nur Anreize (Forderung 5.2)",
+  "urteil": "stimmt",
+  "begruendung": "BGBl. I Nr. 163/2023 sieht nur Zuschläge (Redaktionsstatut, Fehlermanagement, Qualitätssicherung) vor, keine Pflicht. Zuordnung zu 5.2 passt.",
+  "korrekturvorschlag": "",
+  "quelle_url": "https://ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2023_I_163/BGBLA_2023_I_163.pdf"
+ },
+ {
+  "thema": "inseratenkorruption",
+  "feld": "offen",
+  "aussage_kurz": "Die vom Rechnungshof empfohlene Gesamtübersicht über Förderungen und Inserate gibt es nicht; Qualitätskriterien spielen kaum eine Rolle (Forderung 5.1)",
+  "urteil": "ungenau",
+  "begruendung": "Der ORF-Artikel vom 25.7.2025 belegt die Empfehlung und die Kritik, nicht aber, dass es die Gesamtübersicht im Dezember 2026 weiterhin nicht gibt. Seit 1.5.2026 gilt § 4a MedKF-TG (Medien melden jährlich ihre Einnahmen aus staatlicher Werbung; KommAustria veröffentlicht ab spätestens 1.8.2026) – das ist ein Teilschritt, aber keine gemeinsame Übersicht über Förderungen und Inserate. Zuordnung zu 5.1 passt.",
+  "korrekturvorschlag": "„Der Rechnungshof empfahl 2025 eine Gesamtübersicht über Förderungen und Inserate; seit 2026 veröffentlicht die KommAustria zusätzlich die Einnahmen der Medien aus staatlicher Werbung, eine gemeinsame Übersicht fehlt.“",
+  "quelle_url": "https://orf.at/stories/3400693/"
+ },
+ {
+  "thema": "inseratenkorruption",
+  "feld": "offen",
+  "aussage_kurz": "Wegen der erweiterten Meldepflicht seit 2024 sind die Inseratenzahlen nur eingeschränkt mit früheren Jahren vergleichbar",
+  "urteil": "stimmt",
+  "begruendung": "ORF 15.4.2025: Der Sprung von 2023 auf 2024 sei „auf ein verschärftes Medientransparenzgesetz zurückzuführen“.",
+  "korrekturvorschlag": "",
+  "quelle_url": "https://orf.at/stories/3390709/"
+ },
+ {
+  "thema": "inseratenkorruption",
+  "feld": "regierungsprogramm",
+  "aussage_kurz": "Regierungsprogramm: „Umgang mit Inseraten von Regierung und öffentlicher Hand definieren“, Medientransparenzgesetz evaluieren, Budgets für Informationstätigkeit um 10 % kürzen, Redaktionsstatut als Fördervoraussetzung (S. 141–145)",
+  "urteil": "stimmt",
+  "begruendung": "S. 141 (Redaktionsstatut als Grundvoraussetzung), S. 144 (Überschrift und Evaluierung des Med-KF-TG), S. 145 (Budgetansätze für Informationstätigkeiten −10 % gegenüber den Vorjahresausgaben).",
+  "korrekturvorschlag": "",
+  "quelle_url": "https://www.bundeskanzleramt.gv.at/dam/jcr:8d78b028-70ba-4f60-a96e-2fca7324fd03/Regierungsprogramm_2025-2029.pdf"
+ },
+ {
+  "thema": "lobbying",
+  "feld": "einleitung",
+  "aussage_kurz": "Forderung: schärferes Lobbying-Gesetz und „legislativer Fußabdruck“; seit 2021 hat sich kaum etwas bewegt",
+  "urteil": "stimmt",
+  "begruendung": "Forderungen 4.11 und 4.12; EU-Bericht 2026: keine Fortschritte; LobbyG seit der Stammfassung unverändert.",
+  "korrekturvorschlag": "",
+  "quelle_url": "https://www.parlament.gv.at/dokument/XXVIII/EU/84741/imfname_11651267.pdf"
+ },
+ {
+  "thema": "lobbying",
+  "feld": "fakten 2019-11-15",
+  "aussage_kurz": "Rechnungshof: Lobbying-Register kaum aussagekräftig; nur in 9 von 364 Einträgen war angegeben, welches Gesetz beeinflusst werden sollte",
+  "urteil": "stimmt",
+  "begruendung": "RH-Meldung vom 15.11.2019 (unter dem Link wird die englische Fassung ausgeliefert): „Only in nine of overall 364 entries such information was provided.“",
+  "korrekturvorschlag": "",
+  "quelle_url": "https://www.rechnungshof.gv.at/rh/home/news/news/news_1/Lobbyregister_soll_fuer_Buergerinnen_und_Buerger_informativ.html"
+ },
+ {
+  "thema": "lobbying",
+  "feld": "fakten 2023-03-01",
+  "aussage_kurz": "GRECO nannte das Lobbying-Gesetz eher eine „bürokratische Übung“",
+  "urteil": "ungenau",
+  "begruendung": "Zuschreibung: Im Bericht heißt es, „die meisten befragten Gesprächspartner räumten ein, das Gesetz sei eher eine bürokratische Übung als ein sinnvolles Transparenzinstrument“. GRECO gibt also eine Einschätzung der Befragten wieder. Das Datum 1.3.2023 (Veröffentlichung) steht nicht im Dokument (dort: angenommen 2.12.2022).",
+  "korrekturvorschlag": "„Laut GRECO nannten die meisten Gesprächspartner das Lobbying-Gesetz eher eine „bürokratische Übung“ …“",
+  "quelle_url": "https://www.parlament.gv.at/dokument/XXVII/AB/13102/imfname_1544455.pdf"
+ },
+ {
+  "thema": "lobbying",
+  "feld": "fakten 2023-03-01",
+  "aussage_kurz": "GRECO empfahl legislativen Fußabdruck sowie Offenlegung von Treffen der Regierung mit Lobbyisten",
+  "urteil": "stimmt",
+  "begruendung": "Empfehlungen zur Transparenz des Gesetzgebungsprozesses (legislativer Fußabdruck) und zu Lobbyisten (Einzelheiten über Treffen offenlegen, Agenden veröffentlichen).",
+  "korrekturvorschlag": "",
+  "quelle_url": "https://www.parlament.gv.at/dokument/XXVII/AB/13102/imfname_1544455.pdf"
+ },
+ {
+  "thema": "lobbying",
+  "feld": "fakten 2026-04-23",
+  "aussage_kurz": "Grüne beantragten: Register öffnen, Kontrollen und Sanktionen, legislativer Fußabdruck; Justizausschuss vertagte am 30.6.2026",
+  "urteil": "stimmt",
+  "begruendung": "832/A(E) (Tomaselli), eingebracht 23.4.2026; Antragstext: öffentliche Einsehbarkeit der Registerabteilung A2, Kontrollmechanismen, legislativer Fußabdruck, Sanktionsmechanismen; „In der Sitzung vom 30. Juni 2026 vertagt“. Am 22.12.2026 unverändert.",
+  "korrekturvorschlag": "",
+  "quelle_url": "https://www.parlament.gv.at/gegenstand/XXVIII/A/832"
+ },
+ {
+  "thema": "lobbying",
+  "feld": "fakten 2026-07-17",
+  "aussage_kurz": "EU-Rechtsstaatlichkeitsbericht 2026 sieht wie 2024 und 2025 keine Fortschritte beim Lobbying-Rahmen; Treffen von Abgeordneten oder Beamten mit Interessenvertretern werden nicht veröffentlicht",
+  "urteil": "stimmt",
+  "begruendung": "Empfehlungsteil und Fußnote („In den Jahren 2025 und 2024 … keine Fortschritte“); „keine Informationen über Treffen zwischen Abgeordneten oder Regierungsbeamtinnen und -beamten und Interessenvertretern veröffentlicht“.",
+  "korrekturvorschlag": "",
+  "quelle_url": "https://www.parlament.gv.at/dokument/XXVIII/EU/84741/imfname_11651267.pdf"
+ },
+ {
+  "thema": "lobbying",
+  "feld": "fakten 2026-08-27",
+  "aussage_kurz": "GRECO: Empfehlung zu Lobbying-Regeln für Abgeordnete „nicht umgesetzt“; Gesamturteil weiter „insgesamt unbefriedigend“",
+  "urteil": "stimmt",
+  "begruendung": "GrecoRC4(2026)8, veröffentlicht 27.8.2026: Empfehlung v (Lobbying) unter den nicht umgesetzten; Umsetzungsgrad „weiterhin ‚insgesamt unbefriedigend‘“.",
+  "korrekturvorschlag": "",
+  "quelle_url": "https://www.bmj.gv.at/dam/jcr:25328f9f-c9e2-4c85-8121-cd9c96e7d8dc/GrecoRC4(2026)-Final-deu-4th%20Interim-Austria-PUBLIC.pdf"
+ },
+ {
+  "thema": "lobbying",
+  "feld": "fakten 2026-12-05",
+  "aussage_kurz": "LobbyG seit der Stammfassung 2012 (in Kraft 2013) nie geändert",
+  "urteil": "stimmt",
+  "begruendung": "RIS, Fassung vom 22.12.2026: nur Stammfassung BGBl. I Nr. 64/2012, keine Novelle (lediglich ein redaktioneller Hinweis zum „Dachverband“). Inkrafttreten 1.1.2013 laut Rechnungshof.",
+  "korrekturvorschlag": "",
+  "quelle_url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007924"
+ },
+ {
+  "thema": "lobbying",
+  "feld": "offen",
+  "aussage_kurz": "Keine Novelle des Lobbying-Gesetzes seit 2012 (Forderung 4.11)",
+  "urteil": "stimmt",
+  "begruendung": "Wie oben; Zuordnung zu 4.11 passt.",
+  "korrekturvorschlag": "",
+  "quelle_url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007924"
+ },
+ {
+  "thema": "lobbying",
+  "feld": "offen",
+  "aussage_kurz": "Kein legislativer Fußabdruck; Kontakte mit Lobbyisten werden nicht offengelegt (Forderung 4.12)",
+  "urteil": "ungenau",
+  "begruendung": "Nur Quellenbeleg: Der EU-Bericht trägt den zweiten Halbsatz. Das Wort „legislativer Fußabdruck“ kommt dort nicht vor; der Bericht hält sogar fest, dass Parlament und Regierung Stellungnahmen aus Begutachtungen veröffentlichen. Dass ein Fußabdruck fehlt, belegt der GRECO-Bericht der 5. Runde. Zuordnung zu 4.12 passt.",
+  "korrekturvorschlag": "GRECO (5. Runde) als zweite Quelle ergänzen; optional: „Veröffentlicht werden nur Stellungnahmen aus Begutachtungen.“",
+  "quelle_url": "https://www.parlament.gv.at/dokument/XXVIII/EU/84741/imfname_11651267.pdf"
+ },
+ {
+  "thema": "lobbying",
+  "feld": "offen",
+  "aussage_kurz": "Keine allgemeine Offenlegungspflicht für Interessenkonflikte in Beratungs- und Entscheidungsgremien (Forderung 4.20)",
+  "urteil": "ungenau",
+  "begruendung": "Diesen Halbsatz trägt der EU-Bericht nicht: Er behandelt Vermögens- und Interessenerklärungen von Abgeordneten und Minister:innen sowie Nebenbeschäftigungen von Beamt:innen, nicht Beratungs- und Entscheidungsgremien. Die Aussage ist plausibel, aber unbelegt. Zuordnung zu 4.20 passt.",
+  "korrekturvorschlag": "Eigene Quelle suchen oder auf das Belegte beschränken: „Keine Vorschriften zu Vermögens- und Interessenerklärungen von Abgeordneten; für Minister:innen ist ein System erst in Vorbereitung.“",
+  "quelle_url": "https://www.parlament.gv.at/dokument/XXVIII/EU/84741/imfname_11651267.pdf"
+ },
+ {
+  "thema": "lobbying",
+  "feld": "offen",
+  "aussage_kurz": "Ein Verhaltenskodex für Minister ist nicht beschlossen",
+  "urteil": "stimmt",
+  "begruendung": "EU-Bericht (17.7.2026): „auf technischer Ebene ausgearbeitet“, „noch kein Zeitplan für seine politische Billigung“. Stand danach nicht gesondert geprüft.",
+  "korrekturvorschlag": "",
+  "quelle_url": "https://www.parlament.gv.at/dokument/XXVIII/EU/84741/imfname_11651267.pdf"
+ },
+ {
+  "thema": "lobbying",
+  "feld": "regierungsprogramm",
+  "aussage_kurz": "Lobbying, Lobbying-Gesetz und legislativer Fußabdruck kommen im Regierungsprogramm nicht vor; vorgesehen ist eine „Verpflichtung zur ausreichenden Begutachtung von Ministerialentwürfen“ (S. 135)",
+  "urteil": "stimmt",
+  "begruendung": "Volltextsuche im PDF: kein Treffer für „Lobby“ oder „Fußabdruck“; Zitat wörtlich auf S. 135.",
+  "korrekturvorschlag": "",
+  "quelle_url": "https://www.bundeskanzleramt.gv.at/dam/jcr:8d78b028-70ba-4f60-a96e-2fca7324fd03/Regierungsprogramm_2025-2029.pdf"
+ },
+ {
+  "thema": "parteienfinanzierung",
+  "feld": "einleitung",
+  "aussage_kurz": "Forderung: strengere Regeln gegen verdeckte Parteispenden, Strafen auch für Spender, volle Prüfrechte für den Rechnungshof; Novelle 2022 brachte vieles teilweise, gerichtliche Strafbarkeit und umfassendes Prüfrecht fehlen",
+  "urteil": "stimmt",
+  "begruendung": "Forderungen 1.10 (Umgehung verhindern), 1.11/1.12 (Sanktionen, Geberseite), 1.13 (Prüfkompetenz). PartG-Novelle BGBl. I Nr. 125/2022: nur Verwaltungsstrafen, Einschau nur gestuft bei konkreten Anhaltspunkten. „Verdeckte Parteispenden“ ist eine freie Umschreibung von „Umgehungsmöglichkeiten“.",
+  "korrekturvorschlag": "",
+  "quelle_url": "https://ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2022_I_125/BGBLA_2022_I_125.pdf"
+ },
+ {
+  "thema": "parteienfinanzierung",
+  "feld": "fakten 2021-10-22",
+  "aussage_kurz": "Rechnungshof legte eigenen Entwurf vor: Prüfrechte, Offenlegung von Vermögen und Schulden, genauere Wahlkampfabrechnung, Geldbußen bis 100.000 €",
+  "urteil": "stimmt",
+  "begruendung": "ORF 22.10.2021 trägt alle Punkte (100.000 € für fehlende detaillierte Wahlkampfkostenabrechnung).",
+  "korrekturvorschlag": "",
+  "quelle_url": "https://orf.at/stories/3233759/"
+ },
+ {
+  "thema": "parteienfinanzierung",
+  "feld": "fakten 2022-07-07",
+  "aussage_kurz": "Nationalrat beschloss Parteiengesetz-Novelle mit ÖVP, Grünen und SPÖ; Bundesrat 13.7.2022 (BGBl. I Nr. 125/2022); Großteil gilt seit 1.1.2023",
+  "urteil": "stimmt",
+  "begruendung": "PK Nr. 845 vom 7.7.2022 (Koalition plus SPÖ). Bundesrat 13.7.2022 laut Parlamentsseite 2487/A; Kundmachung 27.7.2022; Inkrafttreten laut Fachdossier teils 1.1.2023, teils 1.1.2024. Bundesrat und Inkrafttreten stehen nicht in der verlinkten PK.",
+  "korrekturvorschlag": "Optional zweite Quelle: https://www.parlament.gv.at/gegenstand/XXVII/A/2487",
+  "quelle_url": "https://www.parlament.gv.at/PAKT/PR/JAHR_2022/PK0845/index.shtml"
+ },
+ {
+  "thema": "parteienfinanzierung",
+  "feld": "fakten 2023-07-07",
+  "aussage_kurz": "KorrStrÄG 2023: „Mandatskauf“ strafbar (§ 265a StGB, in Kraft 1.9.2023); zulässige Parteispenden ausdrücklich ausgenommen",
+  "urteil": "stimmt",
+  "begruendung": "BGBl. I Nr. 100/2023 (ausgegeben 20.7.2023): § 265a, Inkrafttreten 1.9.2023; zulässige Parteispenden ausgenommen. Der 7.7.2023 ist der Tag des Nationalratsbeschlusses (Parlamentsseite 2098 d.B.), nicht der Kundmachung.",
+  "korrekturvorschlag": "Optional: „Nationalratsbeschluss 7.7.2023“.",
+  "quelle_url": "https://ris.bka.gv.at/eli/bgbl/I/2023/100"
+ },
+ {
+  "thema": "parteienfinanzierung",
+  "feld": "fakten 2024-04-18",
+  "aussage_kurz": "Parteien-Transparenz-Senat verhängte Geldbußen gegen ÖVP, SPÖ und Grüne, u. a. wegen nicht ausgewiesener nahestehender Organisationen und einer unzulässigen Spende",
+  "urteil": "ungenau",
+  "begruendung": "Geldbußen gegen alle drei stimmen (ORF 18.4.2024: 35.400 €, 53.100 €, 13.600 €). Begriff falsch: Bei der ÖVP ging es um nicht ausgewiesene Einnahmen und Ausgaben der Tiroler Jungbauernschaft/Landjugend, die der Senat als Zweigverein des Bauernbunds und damit als Teil der ÖVP wertete – nicht als „nahestehende Organisation“. Verfahrensstand fehlt: Die ÖVP kündigte an, das Bundesverwaltungsgericht anzurufen; die Entscheidungen waren also nicht rechtskräftig. Weiterer Ausgang nicht geprüft.",
+  "korrekturvorschlag": "„… u. a. wegen nicht ausgewiesener Einnahmen und Ausgaben einer Teilorganisation (Tiroler Jungbauernschaft/Landjugend) und unzulässiger Spenden; die ÖVP kündigte Beschwerde an.“",
+  "quelle_url": "https://orf.at/stories/3354863/"
+ },
+ {
+  "thema": "parteienfinanzierung",
+  "feld": "fakten 2025-07-01",
+  "aussage_kurz": "Spenden seit 1.7.2025 nur noch jährlich statt vierteljährlich an den Rechnungshof zu melden; Parteienförderung für 2026 nicht valorisiert",
+  "urteil": "stimmt",
+  "begruendung": "Budgetbegleitgesetz 2025, BGBl. I Nr. 25/2025 (ausgegeben 30.6.2025): § 6 Abs. 2 PartG „Kalendervierteljahres“ → „Kalenderjahres“, Inkrafttreten 1.7.2025; Parteien-Förderungsgesetz: für 2026 keine Anpassung an den Verbraucherpreisindex.",
+  "korrekturvorschlag": "",
+  "quelle_url": "https://ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2025_I_25/BGBLA_2025_I_25.html"
+ },
+ {
+  "thema": "parteienfinanzierung",
+  "feld": "fakten 2025-07-09",
+  "aussage_kurz": "Novelle erlaubte Kabinettsmitarbeiter:innen, Beiträge auf Partei- und Politiker-Accounts zu erstellen, ohne dass das als Spende gilt",
+  "urteil": "stimmt",
+  "begruendung": "PK Nr. 664 vom 9.7.2025 (beschlossen mit ÖVP, SPÖ, NEOS und weiten Teilen der Grünen; mit Kennzeichnungsauflagen). Diese Regel hat der VfGH im November 2026 aufgehoben – steht im späteren Eintrag.",
+  "korrekturvorschlag": "",
+  "quelle_url": "https://www.parlament.gv.at/aktuelles/pk/jahr_2025/pk0664"
+ },
+ {
+  "thema": "parteienfinanzierung",
+  "feld": "fakten 2025-09-19",
+  "aussage_kurz": "Laut Rechnungshof hielten ÖVP, SPÖ, NEOS, Grüne, Bierpartei und KPÖ bei der NR-Wahl 2024 die Wahlkampfkostengrenze von 8,66 Mio. € ein",
+  "urteil": "stimmt",
+  "begruendung": "ORF 19.9.2025 („gestern bekannt“ – also 18.9.). Die Prüfung des FPÖ-Berichts lief damals noch; die Aussage nennt die FPÖ zu Recht nicht.",
+  "korrekturvorschlag": "Optional ergänzen: „Die Prüfung der FPÖ war noch offen.“",
+  "quelle_url": "https://orf.at/stories/3405974/"
+ },
+ {
+  "thema": "parteienfinanzierung",
+  "feld": "fakten 2026-03-31",
+  "aussage_kurz": "VfGH: FPÖ muss dem Rechnungshof zum EU-Wahlkampf 2024 Einsicht in Belege geben; Prüfrechte verfassungskonform",
+  "urteil": "stimmt",
+  "begruendung": "ORF 31.3.2026: Antrag des Rechnungshofs „im Wesentlichen“ stattgegeben; Einsicht widerspreche der Betätigungsfreiheit der Parteien nicht.",
+  "korrekturvorschlag": "",
+  "quelle_url": "https://orf.at/stories/3425519/"
+ },
+ {
+  "thema": "parteienfinanzierung",
+  "feld": "fakten 2026-10-02",
+  "aussage_kurz": "Rechnungshof nannte die Betreuung von Social-Media-Accounts durch Ministerkabinette (1,62 Mio. € Personalkosten) eine „intransparente indirekte Parteienförderung“",
+  "urteil": "ungenau",
+  "begruendung": "Zahl und Datum stimmen, aber verkürzt: Die 1,62 Mio. € betreffen den Zeitraum 2020 bis Juli 2024, und laut ORF sieht der Rechnungshof darin „eine potenziell ungedeckelte und intransparente indirekte Parteienförderung“. Derselbe Bericht fand im Übrigen „keine Rückschlüsse auf eine strukturierte oder systematische Bevorzugung“ einzelner Parteien durch die Ministerien.",
+  "korrekturvorschlag": "„… (1,62 Mio. € Personalaufwand von 2020 bis Juli 2024) eine „potenziell ungedeckelte und intransparente indirekte Parteienförderung“.“",
+  "quelle_url": "https://orf.at/stories/3443893/"
+ },
+ {
+  "thema": "parteienfinanzierung",
+  "feld": "fakten 2026-11-04",
+  "aussage_kurz": "VfGH hob die Social-Media-Ausnahme auf, weil sie die Chancengleichheit der Parteien verletzt",
+  "urteil": "stimmt",
+  "begruendung": "ORF 4.11.2026: Regelung für Kabinetts- und Büromitarbeiter:innen von Mitgliedern der Bundes- und Landesregierungen aufgehoben (Chancengleichheit, Äquidistanz).",
+  "korrekturvorschlag": "",
+  "quelle_url": "https://orf.at/stories/3447177/"
+ },
+ {
+  "thema": "parteienfinanzierung",
+  "feld": "fakten 2026-11-04",
+  "aussage_kurz": "… eine Reparatur liegt im Parlament (1201/A)",
+  "urteil": "ueberholt",
+  "begruendung": "Am 5.12.2026 richtig (Antrag vom 18.11.2026, Ausschussbericht 26.11.2026). Inzwischen beschlossen: Nationalrat 11.12.2026 (dafür ÖVP, SPÖ, NEOS, Grüne; dagegen FPÖ), Bundesrat 17.12.2026. Kundmachung im BGBl. nicht geprüft. Der Halbsatz steht außerdem nicht im verlinkten ORF-Artikel.",
+  "korrekturvorschlag": "„Der Nationalrat beschloss die Reparatur am 11.12.2026 (1201/A), der Bundesrat am 17.12.2026.“ Als eigenen Eintrag mit Quelle https://www.parlament.gv.at/gegenstand/XXVIII/A/1201 führen; Inhalt der Neuregelung vorher lesen.",
+  "quelle_url": "https://www.parlament.gv.at/gegenstand/XXVIII/A/1201"
+ },
+ {
+  "thema": "parteienfinanzierung",
+  "feld": "regelung",
+  "aussage_kurz": "Rechnungshof: Einschau vor Ort bei konkreten Anhaltspunkten, wenn schriftliche Aufklärung nicht reicht; Streitfälle entscheidet der VfGH",
+  "urteil": "stimmt",
+  "begruendung": "PartG i. d. F. BGBl. I Nr. 125/2022 und Fachdossier des Parlaments.",
+  "korrekturvorschlag": "",
+  "quelle_url": "https://www.parlament.gv.at/fachinfos/rlw/Was-ist-neu-im-Bereich-der-Parteienfinanzierung"
+ },
+ {
+  "thema": "parteienfinanzierung",
+  "feld": "regelung",
+  "aussage_kurz": "Spenden: höchstens 7.500 € je Spender und Jahr, Namen ab 500 € öffentlich; gilt für das ganze Parteiumfeld inkl. nahestehender Organisationen und Personenkomitees",
+  "urteil": "ungenau",
+  "begruendung": "Struktur stimmt. Die 7.500 € sind aber ein Grundbetrag: Laut Fachdossier unterliegen die mit * markierten Beträge „einer Anpassung nach dem Verbraucherpreisindex“; der aktuell geltende Höchstbetrag ist daher höher (Werte veröffentlicht der Rechnungshof). Die 500-€-Grenze ist nicht als valorisiert markiert.",
+  "korrekturvorschlag": "„höchstens 7.500 € je Spender und Jahr (Grundbetrag, wird jährlich an die Inflation angepasst)“ – oder den aktuellen Wert des Rechnungshofs einsetzen.",
+  "quelle_url": "https://www.parlament.gv.at/fachinfos/rlw/Was-ist-neu-im-Bereich-der-Parteienfinanzierung"
+ },
+ {
+  "thema": "parteienfinanzierung",
+  "feld": "regelung",
+  "aussage_kurz": "Wahlkampfkosten: gestaffelte Geldbußen bis 200 % des Überschreitungsbetrags; Wahlwerbungsbericht binnen sechs Monaten",
+  "urteil": "stimmt",
+  "begruendung": "PartG i. d. F. BGBl. I Nr. 125/2022: gestaffelte Geldbußen bis 200 % des jeweiligen Überschreitungsteils; Wahlwerbungsbericht innerhalb von sechs Monaten nach dem Wahltag.",
+  "korrekturvorschlag": "",
+  "quelle_url": "https://ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2022_I_125/BGBLA_2022_I_125.pdf"
+ },
+ {
+  "thema": "parteienfinanzierung",
+  "feld": "regelung",
+  "aussage_kurz": "Spender-Seite: Wer Spenden stückelt, zahlt bis 15.000 € – Verwaltungsstrafe, keine gerichtliche Straftat",
+  "urteil": "stimmt",
+  "begruendung": "§ 12a Abs. 3 PartG: vorsätzliche Zerlegung in Teilbeträge durch den Spender, Geldstrafe bis 15.000 €, dazu Verfall des übersteigenden Betrags.",
+  "korrekturvorschlag": "",
+  "quelle_url": "https://ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2022_I_125/BGBLA_2022_I_125.pdf"
+ },
+ {
+  "thema": "parteienfinanzierung",
+  "feld": "offen",
+  "aussage_kurz": "Keine gerichtliche Strafbarkeit für illegale Parteienfinanzierung; Anträge dazu 2022 abgelehnt",
+  "urteil": "stimmt",
+  "begruendung": "PK 845/2022: Die NEOS-Forderung nach Straftatbeständen für illegale Parteienfinanzierung wurde vom Plenum mehrheitlich abgelehnt. Es war laut PK ein Antrag (der NEOS).",
+  "korrekturvorschlag": "„ein NEOS-Antrag dazu wurde 2022 abgelehnt“.",
+  "quelle_url": "https://www.parlament.gv.at/PAKT/PR/JAHR_2022/PK0845/index.shtml"
+ },
+ {
+  "thema": "parteienfinanzierung",
+  "feld": "offen (Zuordnung)",
+  "aussage_kurz": "Keine gerichtliche Strafbarkeit … „(Forderung 1.12)“",
+  "urteil": "falsch",
+  "begruendung": "Neue Straftatbestände für Verstöße gegen die Parteienfinanzierung verlangt Forderung 1.11. Forderung 1.12 betrifft die Sanktionierung auf der „Geberseite“ – die ist als Verwaltungsstrafe teilweise umgesetzt (§ 12a Abs. 3 PartG).",
+  "korrekturvorschlag": "„(Forderung 1.11)“; 1.12 allenfalls beim Punkt zur Spender-Seite nennen.",
+  "quelle_url": "https://antikorruptionsbegehren-archiv.at/forderungen.html"
+ },
+ {
+  "thema": "parteienfinanzierung",
+  "feld": "offen",
+  "aussage_kurz": "Rechnungshof darf nur anlassbezogen und gestuft prüfen, nicht umfassend (Forderung 1.13)",
+  "urteil": "stimmt",
+  "begruendung": "PartG i. d. F. BGBl. I Nr. 125/2022 (konkrete Anhaltspunkte → schriftliche Auskunft → Einschau). Zuordnung zu 1.13 passt.",
+  "korrekturvorschlag": "",
+  "quelle_url": "https://ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2022_I_125/BGBLA_2022_I_125.pdf"
+ },
+ {
+  "thema": "parteienfinanzierung",
+  "feld": "offen",
+  "aussage_kurz": "Wer als „nahestehende Organisation“ gilt, bleibt umstritten – der Fall Seniorenbund liegt beim Verwaltungsgerichtshof (Forderung 1.10)",
+  "urteil": "ungenau",
+  "begruendung": "Begriff: Im Fall Seniorenbund geht es darum, ob der Verein Teil bzw. Gliederung der ÖVP ist (das BVwG verneinte das am 29.7.2025 mangels Nennung in der Satzung), nicht um die Kategorie „nahestehende Organisation“. Revision des Senats: Beschluss vom 8.9.2025. Ob der VwGH inzwischen entschieden hat, konnte ich nicht feststellen (UPTS-Presseseite am 22.12.2026 ohne neuere Meldung). Zuordnung zu 1.10 vertretbar.",
+  "korrekturvorschlag": "„Wer als Teil (Gliederung) einer Partei gilt, bleibt umstritten – im Fall Seniorenbund hat der Parteien-Transparenz-Senat 2025 Revision an den Verwaltungsgerichtshof erhoben.“",
+  "quelle_url": "https://www.bundeskanzleramt.gv.at/bundeskanzleramt/unabhaengige-verwaltungsbehoerden/unabhaengiger-parteien-transparenz-senat/pressemitteilungen/revision-gegen-die-entscheidung-des-bundesverwaltungsgerichts-betreffend-den-oesterreichischen-seniorenbund.html"
+ },
+ {
+  "thema": "parteienfinanzierung",
+  "feld": "offen",
+  "aussage_kurz": "Indirekte Parteienförderung über Ministerien und Social-Media-Teams: Die Reparatur nach dem VfGH-Erkenntnis ist offen",
+  "urteil": "ueberholt",
+  "begruendung": "Der Antrag 1201/A wurde am 11.12.2026 im Nationalrat und am 17.12.2026 im Bundesrat beschlossen. Laut Antragstext entfällt § 2 Z 5b lit. j PartG, lit. k (Klub- und parlamentarische Mitarbeiter:innen) wird neu gefasst; den beschlossenen Text samt Abänderungsantrag habe ich nicht im Einzelnen gelesen.",
+  "korrekturvorschlag": "Punkt streichen oder ersetzen durch den neuen Stand (Beschluss Dezember 2026) – erst nach Lektüre der PK vom 11.12.2026 formulieren.",
+  "quelle_url": "https://www.parlament.gv.at/gegenstand/XXVIII/A/1201"
+ },
+ {
+  "thema": "parteienfinanzierung",
+  "feld": "regierungsprogramm",
+  "aussage_kurz": "Regierungsprogramm: „Evaluierung und Lückenschluss im Parteiengesetz unter Einbindung von Expertinnen und Experten“; kein Straftatbestand, kein volles Prüfrecht (S. 136)",
+  "urteil": "stimmt",
+  "begruendung": "Zitat wörtlich auf S. 136; Volltextsuche ohne Treffer für einen Straftatbestand oder erweiterte Prüfrechte. Dort stehen auch die 2025 umgesetzten Punkte (keine Valorisierung 2026, jährliche Spendenmeldung).",
+  "korrekturvorschlag": "",
+  "quelle_url": "https://www.bundeskanzleramt.gv.at/dam/jcr:8d78b028-70ba-4f60-a96e-2fca7324fd03/Regierungsprogramm_2025-2029.pdf"
+ },
+ {
+  "thema": "parteienfinanzierung",
+  "feld": "initiatoren_2026",
+  "aussage_kurz": "Bilanz 24.6.2026: Initiatoren forderten „wirksame und (vor)gelebte Verhaltenskodizes“ in den politischen Parteien",
+  "urteil": "ungenau",
+  "begruendung": "Zitat gebeugt: Im Original (ORF und APA) heißt es „zeitnahe Etablierung wirksamer und (vor)gelebter Verhaltenskodizes“. Inhaltlich gehört der Punkt eher zu Forderung 1.8 (Compliance in Parteien) als zur Parteienfinanzierung; eine Aussage der Initiatoren zur Parteienfinanzierung enthält keine der beiden Meldungen.",
+  "korrekturvorschlag": "Wörtlich zitieren: die „zeitnahe Etablierung wirksamer und (vor)gelebter Verhaltenskodizes“ in politischen Parteien; Einleitung „unter anderem“ beibehalten.",
+  "quelle_url": "https://orf.at/stories/3434270/"
+ },
+ {
+  "thema": "postenschacher",
+  "feld": "einleitung",
+  "aussage_kurz": "Volksbegehren forderte Postenvergabe nach Qualifikation „mit transparenten Ausschreibungen, Hearings und unabhängigen Kommissionen“; gesetzlich wenig geändert",
+  "urteil": "ungenau",
+  "begruendung": "Transparente Verfahren nach objektivierbaren Kriterien (2.2) stimmen. „Hearings“ und „unabhängige Kommissionen“ stehen so nicht in den zugeordneten Forderungen: 2.3 nennt unabhängige Personalberatungsunternehmen, 5.6 ein objektiviertes Verfahren für die ORF-Leitung, 3.7 die Angleichung der Ernennungsverfahren; ein Hearing kommt nur in 5.5 (Stiftungsräte im Parlament) vor, das dem Thema nicht zugeordnet ist.",
+  "korrekturvorschlag": "„… mit transparenten Ausschreibungen, objektivierbaren Kriterien und unabhängigen Personalberatern.“",
+  "quelle_url": "https://antikorruptionsbegehren-archiv.at/forderungen.html"
+ },
+ {
+  "thema": "postenschacher",
+  "feld": "fakten 2021-03",
+  "aussage_kurz": "Rechnungshof kritisierte, dass Generalsekretär:innen ohne Ausschreibung bestellt werden, aber Weisungsrecht gegenüber den Sektionen haben",
+  "urteil": "stimmt",
+  "begruendung": "RH BUND 2021/12 (März 2021): Bestellung ohne Ausschreibung, Vorgesetztenfunktion und Weisungsrecht gegenüber den nach Ausschreibung bestellten Sektionsleitungen.",
+  "korrekturvorschlag": "",
+  "quelle_url": "https://www.rechnungshof.gv.at/rh/home/home/2021_12_Generalsekretariate.pdf"
+ },
+ {
+  "thema": "postenschacher",
+  "feld": "fakten 2022-03-31",
+  "aussage_kurz": "Rechnungshof fand bei 166 Aufsichtsratsbestellungen in Ministerien keine objektiven Auswahlprozesse",
+  "urteil": "ungenau",
+  "begruendung": "Leicht überzeichnet: Der Rechnungshof prüfte 166 Bestellungen (20 Bundesunternehmen, drei Ministerien, 2016 bis September 2020) und beurteilte sie als „zum Teil unzureichend“; in den drei Ministerien war kein objektiver, transparenter und nachvollziehbarer Auswahlprozess eingerichtet.",
+  "korrekturvorschlag": "„Der Rechnungshof prüfte 166 Aufsichtsratsbestellungen in drei Ministerien: Ein objektiver, nachvollziehbarer Auswahlprozess war nirgends eingerichtet.“",
+  "quelle_url": "https://www.rechnungshof.gv.at/rh/home/home_1/fragen-medien/Presseinformation_31.03.2022.pdf"
+ },
+ {
+  "thema": "postenschacher",
+  "feld": "fakten 2023-10-05",
+  "aussage_kurz": "VfGH erklärte Teile der Regeln zu ORF-Stiftungsrat und Publikumsrat wegen zu großen Regierungseinflusses für verfassungswidrig",
+  "urteil": "stimmt",
+  "begruendung": "ORF-Meldung vom 10.10.2023 („heute veröffentlichtes Erkenntnis“). Der 5.10.2023 ist das Datum des Erkenntnisses, steht aber nicht im verlinkten Artikel.",
+  "korrekturvorschlag": "Optional: „(Erkenntnis vom 5.10.2023, veröffentlicht am 10.10.2023)“.",
+  "quelle_url": "https://orf.at/stories/3334525/"
+ },
+ {
+  "thema": "postenschacher",
+  "feld": "fakten 2024-07-03",
+  "aussage_kurz": "Nationalrat führte einstimmig eine dreijährige Abkühlphase für VfGH-Mitglieder ein",
+  "urteil": "stimmt",
+  "begruendung": "PK Nr. 777 vom 3.7.2024: Abgeordnete stimmten „einhellig“ für eine dreijährige Cooling-off-Phase.",
+  "korrekturvorschlag": "",
+  "quelle_url": "https://www.parlament.gv.at/aktuelles/pk/jahr_2024/pk0777"
+ },
+ {
+  "thema": "postenschacher",
+  "feld": "fakten 2025-03-27",
+  "aussage_kurz": "ORF-Gremienreform beschlossen: Regierung entsendet 6 statt 9 Stiftungsräte nach öffentlicher Ausschreibung; Grüne: „Minimallösung“",
+  "urteil": "ungenau",
+  "begruendung": "Nur Quellenbeleg: 6 statt 9 und „Minimallösung“ (Maurer) stehen in PK 203 vom 27.3.2025 (Beschluss mit ÖVP, SPÖ, NEOS). Die „öffentliche Ausschreibung“ nennt die PK nicht; sie steht im ORF-Gesetz („öffentliche Ausschreibung zur Interessentinnen- und Interessentensuche“, mindestens zwei Wochen).",
+  "korrekturvorschlag": "RIS, ORF-Gesetz (geltende Fassung) als zweite Quelle; genauer: „nach öffentlicher Interessentensuche“.",
+  "quelle_url": "https://www.parlament.gv.at/aktuelles/pk/jahr_2025/pk0203"
+ },
+ {
+  "thema": "postenschacher",
+  "feld": "fakten 2025-10-23",
+  "aussage_kurz": "Nationalrat hielt erstmals ein Hearing für ein VfGH-Ersatzmitglied ab, nach öffentlicher Ausschreibung",
+  "urteil": "stimmt",
+  "begruendung": "PK Nr. 946 vom 22.10.2025 kündigt das (nicht öffentliche) Hearing für „morgen, Donnerstag“ an; Ausschreibung im Juni 2025. Die PK ist eine Ankündigung, kein Bericht über das abgehaltene Hearing.",
+  "korrekturvorschlag": "Optional: „ein (nicht öffentliches) Hearing“.",
+  "quelle_url": "https://www.parlament.gv.at/aktuelles/pk/jahr_2025/pk0946"
+ },
+ {
+  "thema": "postenschacher",
+  "feld": "fakten 2026-05-04",
+  "aussage_kurz": "Schöffengericht verurteilte August Wöginger (ÖVP) nicht rechtskräftig wegen Amtsmissbrauchs (Postenbesetzung Finanzamt Braunau 2017); Unschuldsvermutung",
+  "urteil": "stimmt",
+  "begruendung": "ORF 4.5.2026: Schuldspruch in Linz wegen Amtsmissbrauchs, sieben Monate bedingt und 43.200 € Geldstrafe, „nicht rechtskräftig. Es gilt die Unschuldsvermutung.“ Wöginger bestreitet und hat Nichtigkeitsbeschwerde angemeldet (auch die WKStA legte Rechtsmittel ein, salzburg24/APA 7.5.2026). Der Artikel nennt das Schöffengericht ausdrücklich. Aktueller Stand: keine Entscheidung des OGH gefunden (Websuche und ogh.gv.at, 22.12.2026) – nicht abschließend prüfbar.",
+  "korrekturvorschlag": "Ergänzen: „Wöginger bestreitet die Vorwürfe und hat Rechtsmittel eingelegt.“ Stand vor jeder Veröffentlichung neu prüfen.",
+  "quelle_url": "https://orf.at/stories/3428760/"
+ },
+ {
+  "thema": "postenschacher",
+  "feld": "fakten 2026-12-05",
+  "aussage_kurz": "§ 7 Abs. 11 BMG (Generalsekretär über allen Sektionsleitungen) gilt unverändert",
+  "urteil": "stimmt",
+  "begruendung": "RIS, Fassung vom 22.12.2026: § 7 Abs. 11 BMG – Generalsekretär als „unmittelbarer Vorgesetzter aller Sektionsleiter“.",
+  "korrekturvorschlag": "",
+  "quelle_url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000873"
+ },
+ {
+  "thema": "postenschacher",
+  "feld": "offen",
+  "aussage_kurz": "Keine Objektivierungsnovelle des Ausschreibungsgesetzes; die Novellen 2021–2025 waren weitgehend technisch",
+  "urteil": "ungenau",
+  "begruendung": "RIS zeigt für 2021–2025 fünf Novellen (BGBl. I Nr. 37/2021, 136/2021, 205/2022, 143/2024, 100/2025) und keine aus 2026. Die Wertung „weitgehend technisch“ lässt sich aus der verlinkten Fassung nicht ablesen; die Inhalte der fünf Novellen habe ich nicht einzeln geprüft.",
+  "korrekturvorschlag": "Wertung belegen oder neutral: „Eine Novelle für Hearings, externe Personalberater oder eine Begründungspflicht gab es bis Dezember 2026 nicht.“",
+  "quelle_url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008688"
+ },
+ {
+  "thema": "postenschacher",
+  "feld": "offen",
+  "aussage_kurz": "Die angekündigte große ORF-Gremienreform steht aus",
+  "urteil": "stimmt",
+  "begruendung": "PK Nr. 873 vom 9.10.2025: Die Grünen vermissen „eine große Gremienreform beim ORF, wie sie von der Regierung angekündigt worden sei“. Die Quelle ist 14 Monate alt und gibt die Sicht einer Oppositionspartei wieder; das ORF-Gesetz (Fassung 22.12.2026) enthält weiter die Regel von 2025. Eine spätere Reform habe ich nicht gefunden, aber nicht erschöpfend gesucht.",
+  "korrekturvorschlag": "„Die Grünen vermissten im Oktober 2025 die angekündigte große Gremienreform; beschlossen ist sie bis Dezember 2026 nicht.“",
+  "quelle_url": "https://www.parlament.gv.at/aktuelles/pk/jahr_2025/pk0873"
+ },
+ {
+  "thema": "postenschacher",
+  "feld": "offen",
+  "aussage_kurz": "EU-Kommission: keine Fortschritte bei der Beteiligung der Justiz an der Ernennung der Spitzen der Verwaltungsgerichte",
+  "urteil": "stimmt",
+  "begruendung": "SWD(2026) 920, Empfehlungen: „keine Fortschritte“ (wie 2023 bis 2025).",
+  "korrekturvorschlag": "",
+  "quelle_url": "https://www.parlament.gv.at/dokument/XXVIII/EU/85170/imfname_11651980.pdf"
+ },
+ {
+  "thema": "postenschacher",
+  "feld": "offen",
+  "aussage_kurz": "Regierungsprogramm 2025 regelt Vorschlagsrechte für Spitzenposten (u. a. VfGH, VwGH, OeNB, ORF-Stiftungsräte) ausdrücklich nach Parteien",
+  "urteil": "ungenau",
+  "begruendung": "S. 231–234 stimmen. Verteilt wird aber nach Regierungsfunktionen: „Bundeskanzler“, „Vizekanzler“ und „ranghöchstes Regierungsmitglied der NEOS“ – nur NEOS werden als Partei genannt. „Ausdrücklich nach Parteien“ ist eine Deutung. Das Programm sagt zugleich, es würden „stets bestqualifizierte Personen ausgewählt“.",
+  "korrekturvorschlag": "„… teilt die Vorschlagsrechte … zwischen Bundeskanzler, Vizekanzler und dem ranghöchsten NEOS-Regierungsmitglied auf – also zwischen den drei Koalitionsparteien.“",
+  "quelle_url": "https://www.bundeskanzleramt.gv.at/dam/jcr:8d78b028-70ba-4f60-a96e-2fca7324fd03/Regierungsprogramm_2025-2029.pdf"
+ },
+ {
+  "thema": "postenschacher",
+  "feld": "regierungsprogramm",
+  "aussage_kurz": "Regierungsprogramm: „Prüfung des Ausschreibungsgesetzes“ für mehr Objektivierung (öffentliche Ausschreibungen, unabhängigere Kommissionen, kürzere Interimsbesetzungen) sowie Verhaltenskodex für Kabinettsmitarbeiter:innen (S. 219 f.)",
+  "urteil": "stimmt",
+  "begruendung": "S. 219: Verhaltenskodex für Kabinettsmitarbeiterinnen und Kabinettsmitarbeiter; „Prüfung des Ausschreibungsgesetzes mit dem Ziel, durchgehende Objektivierung … Stärkung unabhängiger Elemente in Kommissionen … Effektuierung der Fristenläufe (Interimsbesetzungen)“. „Kürzere Interimsbesetzungen“ ist eine freie Wiedergabe.",
+  "korrekturvorschlag": "",
+  "quelle_url": "https://www.bundeskanzleramt.gv.at/dam/jcr:8d78b028-70ba-4f60-a96e-2fca7324fd03/Regierungsprogramm_2025-2029.pdf"
+ },
+ {
+  "thema": "postenschacher",
+  "feld": "initiatoren_2026",
+  "aussage_kurz": "Bilanz 24.6.2026: Objektivierung der Postenvergabe in Dienststellen und staatsnahen Institutionen",
+  "urteil": "stimmt",
+  "begruendung": "ORF 24.6.2026: „Objektivierung der Postenvergabe in öffentlichen Dienststellen und staatsnahen Institutionen“.",
+  "korrekturvorschlag": "",
+  "quelle_url": "https://orf.at/stories/3434270/"
+ },
+ {
+  "thema": "postenschacher",
+  "feld": "initiatoren_2026",
+  "aussage_kurz": "… sowie einen verkleinerten, entpolitisierten ORF-Stiftungsrat",
+  "urteil": "ungenau",
+  "begruendung": "Nur Quellenbeleg: Inhalt stimmt, steht aber nicht im verlinkten ORF-Artikel, sondern in der APA-Meldung (BVZ): „Verkleinerung und Entpolitisierung des ORF-Stiftungsrates“ und Umbau zu einem „aufsichtsrat-vergleichbaren Gremium“.",
+  "korrekturvorschlag": "Quelle „BVZ/APA“ ergänzen: https://www.bvz.at/in-ausland/forderungen-ruf-nach-mehr-rechtsstaatlichkeit-und-gegen-korruption-528369953",
+  "quelle_url": "https://orf.at/stories/3434270/"
+ }
+]

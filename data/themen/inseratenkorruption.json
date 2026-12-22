@@ -18,13 +18,15 @@
   ],
   [
    "2023-04-27",
-   "Der Nationalrat beschloss die Novelle des Medientransparenzgesetzes (BGBl. I Nr. 50/2023); die Kernbestimmungen gelten seit 1.1.2024. Anträge auf eine Obergrenze für Regierungsinserate fanden keine Mehrheit.",
+   "Der Nationalrat beschloss die Novelle des Medientransparenzgesetzes (BGBl. I Nr. 50/2023); die Kernbestimmungen gelten seit 1.1.2024. Ein FPÖ-Antrag auf eine Obergrenze für Inserate hatte im Ausschuss keine Mehrheit gefunden.",
    "Parlamentskorrespondenz Nr. 431/2023",
-   "https://www.parlament.gv.at/aktuelles/pk/jahr_2023/pk0431"
+   "https://www.parlament.gv.at/aktuelles/pk/jahr_2023/pk0431",
+   "Parlament, 3294/A",
+   "https://www.parlament.gv.at/gegenstand/XXVII/A/3294"
   ],
   [
    "2023-12-22",
-   "Die Qualitätsjournalismus-Förderung trat in Kraft (rund 20 Mio. € pro Jahr); Medien mit Redaktionsstatut, Fehlermanagement und Qualitätssicherung erhalten Zuschläge.",
+   "Die Qualitätsjournalismus-Förderung wurde kundgemacht (rund 20 Mio. € pro Jahr); Medien mit Redaktionsstatut, Fehlermanagement und Qualitätssicherung erhalten Zuschläge.",
    "BGBl. I Nr. 163/2023",
    "https://ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2023_I_163/BGBLA_2023_I_163.pdf"
   ],
@@ -36,9 +38,11 @@
   ],
   [
    "2024-11-28",
-   "Die WKStA gab Thomas Schmid im Verfahrenskomplex, zu dem laut ORF auch die Inseratenaffäre gehört, den Kronzeugenstatus.",
+   "Die WKStA erkannte Thomas Schmid den Kronzeugenstatus im Verfahrenskomplex CASAG zu, zu dem laut ORF auch die Inseratenaffäre gehört.",
    "WKStA, Pressemitteilung",
-   "https://www.justiz.gv.at/wksta/wirtschafts-und-korruptionsstaatsanwaltschaft/medienstelle/pressemitteilungen/pressemitteilungen-2024/verfahrenskomplex-casag-kronzeugenstatus-zuerkannt.f4c.de.html"
+   "https://www.justiz.gv.at/wksta/wirtschafts-und-korruptionsstaatsanwaltschaft/medienstelle/pressemitteilungen/pressemitteilungen-2024/verfahrenskomplex-casag-kronzeugenstatus-zuerkannt.f4c.de.html",
+   "ORF",
+   "https://orf.at/stories/3377322/"
   ],
   [
    "2025-07-25",
@@ -86,9 +90,11 @@
    "https://ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2023_I_163/BGBLA_2023_I_163.pdf"
   ],
   [
-   "Die vom Rechnungshof empfohlene Gesamtübersicht über Förderungen und Inserate gibt es nicht; Qualitätskriterien spielen bei der Förderung kaum eine Rolle (Forderung 5.1).",
+   "Der Rechnungshof empfahl 2025 eine Gesamtübersicht über Förderungen und Inserate und kritisierte, dass Qualitätskriterien bei der Förderung kaum eine Rolle spielen (Forderung 5.1). Seit 2026 müssen Medien zumindest ihre Einnahmen aus staatlicher Werbung melden.",
    "ORF",
-   "https://orf.at/stories/3400693/"
+   "https://orf.at/stories/3400693/",
+   "Parlamentskorrespondenz Nr. 242/2026",
+   "https://www.parlament.gv.at/aktuelles/pk/jahr_2026/pk0242"
   ],
   [
    "Wegen der erweiterten Meldepflicht seit 2024 sind die Inseratenzahlen nur eingeschränkt mit früheren Jahren vergleichbar.",
@@ -101,5 +107,6 @@
   "Regierungsprogramm 2025–2029, S. 141–145",
   "https://www.bundeskanzleramt.gv.at/dam/jcr:8d78b028-70ba-4f60-a96e-2fca7324fd03/Regierungsprogramm_2025-2029.pdf"
  ],
- "slug": "inseratenkorruption"
+ "slug": "inseratenkorruption",
+ "stand": "2026-12-22"
 }

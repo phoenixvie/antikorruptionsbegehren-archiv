@@ -12,7 +12,7 @@
   "1.14",
   "1.18"
  ],
- "einleitung": "Spitzenposten in Verwaltung, Justiz und staatsnahen Unternehmen sollen nach Qualifikation vergeben werden, nicht nach Parteibuch – das forderte das Volksbegehren mit transparenten Ausschreibungen, Hearings und unabhängigen Kommissionen. Gesetzlich hat sich wenig geändert.",
+ "einleitung": "Spitzenposten in Verwaltung, Justiz und staatsnahen Unternehmen sollen nach Qualifikation vergeben werden, nicht nach Parteibuch – das forderte das Volksbegehren mit transparenten Verfahren, objektivierbaren Kriterien und unabhängigen Personalberatern. Gesetzlich hat sich wenig geändert.",
  "fakten": [
   [
    "2021-03",
@@ -22,7 +22,7 @@
   ],
   [
    "2022-03-31",
-   "Der Rechnungshof fand bei 166 Aufsichtsratsbestellungen in Ministerien keine objektiven Auswahlprozesse.",
+   "Der Rechnungshof prüfte 166 Aufsichtsratsbestellungen durch drei Ministerien: In keinem war ein objektiver, nachvollziehbarer Auswahlprozess eingerichtet.",
    "Rechnungshof, Presseinformation",
    "https://www.rechnungshof.gv.at/rh/home/home_1/fragen-medien/Presseinformation_31.03.2022.pdf"
   ],
@@ -40,9 +40,11 @@
   ],
   [
    "2025-03-27",
-   "Die ORF-Gremienreform wurde beschlossen: Die Regierung entsendet 6 statt 9 Stiftungsräte nach öffentlicher Ausschreibung. Die Grünen nannten das eine „Minimallösung“.",
+   "Die ORF-Gremienreform wurde beschlossen: Die Regierung entsendet 6 statt 9 Stiftungsräte nach öffentlicher Interessentensuche. Die Grünen nannten das eine „Minimallösung“.",
    "Parlamentskorrespondenz Nr. 203/2025",
-   "https://www.parlament.gv.at/aktuelles/pk/jahr_2025/pk0203"
+   "https://www.parlament.gv.at/aktuelles/pk/jahr_2025/pk0203",
+   "RIS, ORF-Gesetz",
+   "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000785"
   ],
   [
    "2025-10-23",
@@ -52,7 +54,7 @@
   ],
   [
    "2026-05-04",
-   "Ein Schöffengericht verurteilte August Wöginger (ÖVP) nicht rechtskräftig wegen Amtsmissbrauchs im Zusammenhang mit einer Postenbesetzung im Finanzamt Braunau 2017. Es gilt die Unschuldsvermutung.",
+   "Ein Schöffengericht verurteilte August Wöginger (ÖVP) nicht rechtskräftig wegen Amtsmissbrauchs im Zusammenhang mit einer Postenbesetzung im Finanzamt Braunau 2017. Er bestreitet die Vorwürfe, sein Verteidiger meldete Nichtigkeitsbeschwerde an. Es gilt die Unschuldsvermutung.",
    "ORF",
    "https://orf.at/stories/3428760/"
   ],
@@ -65,7 +67,7 @@
  ],
  "offen": [
   [
-   "Keine Objektivierungsnovelle des Ausschreibungsgesetzes (Hearings, externe Personalberater, Begründungspflicht); die Novellen 2021–2025 waren weitgehend technisch.",
+   "Eine Novelle des Ausschreibungsgesetzes für Hearings, externe Personalberater oder eine Begründungspflicht gab es bis Dezember 2026 nicht.",
    "RIS, Ausschreibungsgesetz",
    "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008688"
   ],
@@ -80,7 +82,7 @@
    "https://www.parlament.gv.at/dokument/XXVIII/EU/85170/imfname_11651980.pdf"
   ],
   [
-   "Das Regierungsprogramm 2025 regelt Vorschlagsrechte für Spitzenposten (u. a. VfGH, VwGH, OeNB, ORF-Stiftungsräte) ausdrücklich nach Parteien.",
+   "Das Regierungsprogramm 2025 teilt die Vorschlagsrechte für Spitzenposten (u. a. VfGH, VwGH, OeNB, ORF-Stiftungsräte) zwischen Bundeskanzler, Vizekanzler und dem ranghöchsten NEOS-Regierungsmitglied auf, also zwischen den drei Koalitionsparteien.",
    "Regierungsprogramm 2025–2029, S. 231–234",
    "https://www.bundeskanzleramt.gv.at/dam/jcr:8d78b028-70ba-4f60-a96e-2fca7324fd03/Regierungsprogramm_2025-2029.pdf"
   ]
@@ -93,7 +95,10 @@
  "initiatoren_2026": [
   "Bei ihrer Bilanz am 24.6.2026 forderten die Initiatoren die Objektivierung der Postenvergabe in Dienststellen und staatsnahen Institutionen sowie einen verkleinerten, entpolitisierten ORF-Stiftungsrat.",
   "ORF",
-  "https://orf.at/stories/3434270/"
+  "https://orf.at/stories/3434270/",
+  "BVZ/APA",
+  "https://www.bvz.at/in-ausland/forderungen-ruf-nach-mehr-rechtsstaatlichkeit-und-gegen-korruption-528369953"
  ],
- "slug": "postenschacher"
+ "slug": "postenschacher",
+ "stand": "2026-12-22"
 }
