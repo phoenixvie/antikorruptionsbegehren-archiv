@@ -32,7 +32,8 @@ Veröffentlichen: Zweig in `main` übernehmen, `python3 site-src/build.py`, push
 1. Zweig veröffentlichen (live stehen drei falsche und mehrere veraltete Angaben auf den Themenseiten).
 2. Google: Sitemap neu einreichen, Themenseiten zur Indexierung anmelden (nur der Eigentümer, Search Console). Am 20.12. kannte
    Google keine der sechs Themenseiten.
-3. Verweise von außen: Diskussionsseiten der Wikipedia-Artikel, die noch auf die alte Domain verlinken; Initiatoren informieren.
+3. Verweise von außen: Initiatoren über das Archiv informieren. Wikipedia bringt wenig: Die zwei Artikel mit Links zur alten Domain
+   haben sie schon als „offline“ markiert (geprüft 22.12.).
 4. Themenseiten alle zwei Monate gegen die Quellen prüfen; Bundesstaatsanwaltschaft nach jeder Plenarwoche (nächste ab Jänner 2027).
 5. Suchanfragen in der Statistik ansehen und Titel nachschärfen, frühestens Ende Jänner 2027 (vorher zu wenige Daten).
 6. Tote Links in alten Presseaussendungen (acht Fotogalerien der APA, eine Seite auf oesterreich.gv.at): Originaltexte bleiben,
