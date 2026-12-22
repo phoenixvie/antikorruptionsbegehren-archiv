@@ -4,7 +4,9 @@
 Aufruf:  python3 site-src/build.py
 Keine Abhängigkeiten außer der Python-Standardbibliothek.
 """
-import json, html, re, shutil, pathlib, datetime, sys
+import json, html, re, shutil, pathlib, datetime, sys, tempfile
+from urllib.parse import urlsplit
+from zoneinfo import ZoneInfo
 from icons import icon, LOGO, HERO, THEME_ART, ALL_ART
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -65,12 +67,13 @@ WEB_ONLY = _web_only()
 SITE = "Antikorruptionsbegehren-Archiv"
 REPO_URL = "https://github.com/"  # aus site-src/config.json
 SITE_URL = "https://example.org/"  # aus site-src/config.json, mit abschließendem /
+GESCHRIEBEN = set()  # schon vergebene Pfade, gegen doppelte Adressen
 PAGES = []  # (pfad, lastmod, priority) für sitemap.xml
 CNAME = None
 IMPRESSUM = None
 INDEXNOW_KEY = ""  # öffentlicher IndexNow-Schlüssel aus config.json
 STATISTIK = ""  # Adresse des eigenen Statistik-Servers aus config.json; leer = keine Zählung
-BUILD_DATE = datetime.date.today().isoformat()
+BUILD_DATE = datetime.datetime.now(ZoneInfo("Europe/Vienna")).date().isoformat()  # Wiener Kalendertag, auch auf einem UTC-Rechner
 e = lambda s: html.escape(str(s), quote=True)
 
 MONATE = ["Jänner", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"]
@@ -196,6 +199,8 @@ def page(path, title, body, desc, current=None, jsonld=None, og_type="website", 
 </html>
 '''
     out = OUT / path
+    if path in GESCHRIEBEN: sys.exit(f"Build abgebrochen: zwei Seiten hätten dieselbe Adresse {path}. Die zweite hätte die erste überschrieben.")
+    GESCHRIEBEN.add(path)
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(alte_domain_umleiten(doc, r), encoding="utf-8")
 
@@ -675,6 +680,13 @@ def archiv_kopf(iso, key):
         out += f'<div class="archiv-hinweis"><p><strong>Hinweis des Archivs (Stand {datum(h["stand"])}):</strong> {h["html"]} <span class="small">Quellen: {q}</span></p></div>'
     return out
 
+GALERIE_HOSTS = {"www.apa-fotoservice.at", "apa-fotoservice.at"}
+def galerie_url(u):
+    """Nur https-Adressen der APA-Fotogalerie werden verlinkt, alles andere (auch javascript:) fällt weg."""
+    try: t = urlsplit(str(u or ""))
+    except ValueError: return None
+    return u if t.scheme == "https" and t.netloc in GALERIE_HOSTS else None
+
 def build_presse():
     for i, p in enumerate(PRESS):
         prev = PRESS[i-1] if i > 0 else None
@@ -687,7 +699,7 @@ def build_presse():
         if prev: pager += f'<a href="{prev["slug"]}.html"><small>← Vorherige</small>{e(prev["titel"])}</a>'
         if nxt: pager += f'<a class="next" href="{nxt["slug"]}.html"><small>Nächste →</small>{e(nxt["titel"])}</a>'
         pager += "</nav>"
-        gal = f' · <a href="{e(p["fotogalerie"])}" rel="noopener">Fotos in der APA-Fotogalerie</a>' if p.get("fotogalerie") else ""
+        gal = f' · <a href="{e(p["fotogalerie"])}" rel="noopener">Fotos in der APA-Fotogalerie</a>' if galerie_url(p.get("fotogalerie")) else ""
         art = "Termin-Ankündigung" if p["art"] == "termin" else "Presseaussendung"
         body = f'''<section class="band-tight band-alt"><div class="wrap"><a class="arrow-link" href="../chronik.html">{icon("arrow-left")} Zur Chronik</a></div></section>
 <section class="band" style="padding-top:40px"><div class="wrap"><article class="article">
@@ -1182,6 +1194,10 @@ def build_404():
 # Erlaubte E-Mail-Adressen (Organisationen, Veranstaltungsreihen, Betreiber laut Impressum). Alles andere bricht den Build ab.
 ERLAUBTE_ADRESSEN = {"kontakt@antikorruptionsbegehren.at", "oberoesterreich@neos.eu", "humanrightstalk@lbi-gmr.at"}
 
+def maskiert(a):
+    """Für das Protokoll: nur erkennbar, was für eine Angabe es ist, nie der Wert selbst."""
+    return f"{a[0]}…@…" if "@" in a else f"Telefonnummer mit {sum(c.isdigit() for c in a)} Ziffern"
+
 def pruefe_kontakte():
     """Meldet persönliche E-Mail-Adressen und Telefonnummern in data/ und docs/ (Datenschutz)."""
     import re
@@ -1197,12 +1213,36 @@ def pruefe_kontakte():
             if a not in erlaubt and not re.search(r"\.(png|jpe?g|svg|webp|gif|js|css)$", a): funde.append((f, a))
         for m in tel.finditer(t): funde.append((f, m.group(0)))
     if funde:
-        for f, a in sorted(set(funde))[:30]: print(f"  PERSÖNLICHER KONTAKT? {f.relative_to(ROOT)}: {a}")
+        for f, a in sorted(set(funde))[:30]: print(f"  PERSÖNLICHER KONTAKT? {f.relative_to(OUT if OUT in f.parents else ROOT)}: {maskiert(a)}")
         sys.exit("Build abgebrochen: neue E-Mail-Adresse oder Telefonnummer gefunden. Persönliche Kontakte mit tools/kontakte_entfernen.py "
                  "durch „[Kontakt entfernt]“ ersetzen, Organisations-Adressen in ERLAUBTE_ADRESSEN (site-src/build.py) eintragen.")
     print("Kontaktprüfung: keine persönlichen E-Mail-Adressen oder Telefonnummern")
 
+ZIEL = ROOT / "docs"
+MAX_ENTFERNEN = 20  # mehr verschwindende Dateien deuten auf einen Fehler in den Daten hin
+
+def uebernehmen(neu, ziel, viele=False):
+    """Bringt den fertigen, geprüften Bau nach docs/ und entfernt dort, was es nicht mehr gibt (sonst bliebe Entferntes öffentlich)."""
+    dateien = lambda d: {p.relative_to(d) for p in d.rglob("*") if p.is_file()}
+    soll, weg = dateien(neu), sorted(dateien(ziel) - dateien(neu))
+    for p in weg: print(f"  nicht mehr im Archiv: {p}")
+    if len(weg) > MAX_ENTFERNEN and not viele:
+        sys.exit(f"Build abgebrochen, docs/ unverändert: {len(weg)} Dateien würden entfernt. Wenn das stimmt: python3 site-src/build.py --viele-entfernen")
+    for p in sorted(soll):
+        (ziel / p).parent.mkdir(parents=True, exist_ok=True); shutil.copyfile(neu / p, ziel / p)
+    for p in weg: (ziel / p).unlink()
+    return len(weg)
+
 def main():
+    # Erst in einen leeren Ordner bauen und prüfen, dann übernehmen: Bricht etwas ab, bleibt docs/ wie es ist.
+    global OUT
+    with tempfile.TemporaryDirectory() as tmp:
+        OUT = pathlib.Path(tmp).resolve() / "docs"; OUT.mkdir()
+        bauen()
+        n = uebernehmen(OUT, ZIEL, "--viele-entfernen" in sys.argv)
+    print(f"docs/ aktualisiert, {n} alte Dateien entfernt")
+
+def bauen():
     global REPO_URL, SITE_URL, CNAME, IMPRESSUM, STATISTIK, INDEXNOW_KEY
     cfg = ROOT / "site-src/config.json"
     if cfg.exists():
@@ -1216,7 +1256,7 @@ def main():
     build_seo_files()
     pruefe_kontakte()
     n = len(list(OUT.rglob("*.html")))
-    print(f"{n} Seiten nach {OUT} geschrieben")
+    print(f"{n} Seiten gebaut")
 
 if __name__ == "__main__":
     main()

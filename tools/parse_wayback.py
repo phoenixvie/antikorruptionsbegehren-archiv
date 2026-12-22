@@ -100,6 +100,12 @@ def meta(src, prop):
     m = re.search(rf'<meta[^>]+property="{prop}"[^>]+content="([^"]*)"', src)
     return html.unescape(m.group(1)) if m else None
 
+def ohne_doppelten_titel(body, title):
+    """Entfernt die erste Überschrift nur, wenn sie der Titel ist; eine echte Zwischenüberschrift bleibt."""
+    norm = lambda s: re.sub(r"\W+", "", plain(s)).lower()
+    m = re.match(r"\s*<h3>(.*?)</h3>\s*", body, re.S)
+    return body[m.end():] if m and norm(m.group(1)) == norm(title) else body
+
 # ------------------------------------------------------------ Blogbeiträge
 def blog():
     posts = []
@@ -115,7 +121,7 @@ def blog():
         title = re.sub(r"\s*-\s*Antikorruptionsbegehren\.at$", "", title)
         if tm: block = block.replace(tm.group(0), "")
         body = sanitize(block)
-        body = re.sub(r"^\s*<h3>.*?</h3>\s*", "", body, flags=re.S)  # doppelter Titel
+        body = ohne_doppelten_titel(body, title)
         pub = meta(src, "article:published_time") or f.stem[:10]
         docs = sorted(set(re.findall(r'href="@doc/([^"]+)"', body)))
         posts.append({"datum": pub[:10], "slug": f.stem[11:], "titel": title, "html": body,
@@ -207,6 +213,8 @@ def neos(forderungen):
         f = by_nr.get(nr)
         stellung = re.sub(r"\s*\n\s*", " ", m.group(3)).strip()
         items.append({"gesamt_nr": nr, "id": f["id"] if f else None, "stellungnahme": stellung})
+    if len(items) != 6 or len({x["id"] for x in items if x["id"]}) != 6:  # die Seite spricht von sechs Vorbehalten
+        sys.exit(f"Abgebrochen, data/ unverändert: {len(items)} statt 6 Stellungnahmen in der NEOS-Antwort erkannt")
     return {"quelle": "Antwort des NEOS-Parlamentsklubs auf die Anfrage des Volksbegehrens, eingelangt am " + (eingang.group(1) if eingang else "?"),
             "eingelangt": eingang.group(1) if eingang else None, "einleitung": intro, "vorbehalte": items,
             "pdf": "parteien-check-antwort-neos.pdf"}

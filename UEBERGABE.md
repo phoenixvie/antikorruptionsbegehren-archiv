@@ -10,6 +10,8 @@ Zugangsdaten, keine privaten Angaben hier ablegen.
 - `data/entwuerfe/`: Recherche und Prüfberichte, fließen nicht in die Website ein.
 - `tools/indexnow.py [filter …]`: meldet Adressen nach dem Veröffentlichen an Bing und andere (nicht an Google).
 - Zählung: eigener Statistik-Server statistik.startit.at (Repository `statistik`). Keine Feedback-Frage auf dieser Website.
+- Der Build baut zuerst in einen leeren Zwischenordner, prüft und übernimmt erst dann nach `docs/`. Was es nicht mehr gibt, wird dort entfernt
+  und aufgelistet; bei mehr als 20 Dateien bricht er ab (`--viele-entfernen`, wenn es stimmt). Tests: `python3 tools/test_archiv.py`.
 - Der Build bricht ab, wenn er persönliche E-Mail-Adressen oder Telefonnummern findet (`pruefe_kontakte`).
 
 ## Regeln, die schon einmal Ärger gemacht haben

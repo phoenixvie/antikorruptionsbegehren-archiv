@@ -1,5 +1,6 @@
 """Wandelt die archivierten APA-OTS-Aussendungen in data/presse.json um (bereinigtes HTML)."""
-import json, glob, re, html, pathlib
+import json, glob, re, html, pathlib, sys
+from urllib.parse import urlsplit
 from html.parser import HTMLParser
 
 root = pathlib.Path(__file__).resolve().parent.parent
@@ -33,14 +34,20 @@ def sanitize(h):
 def plain(h):
     return html.unescape(re.sub(r"<[^>]+>", " ", h)).replace("\xa0", " ")
 
-items = []
+def galerie(u):
+    """Nur https-Adressen der APA-Fotogalerie (die Adresse stammt aus fremden Daten)."""
+    t = urlsplit(u or "")
+    return u if t.scheme == "https" and t.netloc in ("www.apa-fotoservice.at", "apa-fotoservice.at") else None
+
+items, unerkannt = [], []
 for f in sorted(glob.glob(str(root / "quellen/presse/ots-json/*.json"))):
     st = json.load(open(f, encoding="utf-8"))
     r = None
     for v in st.values():
         if isinstance(v, dict) and isinstance(v.get("b"), dict) and isinstance(v["b"].get("result"), dict) and "articleHtml" in v["b"]["result"]:
             r = v["b"]["result"]
-    if not r: continue
+    if not r or not r.get("articleHtml") or not r.get("date") or not (r.get("title") or {}).get("content"):
+        unerkannt.append(pathlib.Path(f).name); continue
     key = pathlib.Path(f).name.split(".")[0]
     title = (r.get("title") or {}).get("content", "").strip()
     lead = (r.get("lead") or {}).get("content", "").strip()
@@ -59,9 +66,15 @@ for f in sorted(glob.glob(str(root / "quellen/presse/ots-json/*.json"))):
         "html": body, "kurz": re.sub(r"\s+", " ", text).strip()[:260],
         "woerter": len(text.split()),
         "ots_url": f"https://www.ots.at/presseaussendung/{key}",
-        "fotogalerie": r.get("apafsGalleryUrl") or None,
+        "fotogalerie": galerie(r.get("apafsGalleryUrl")),
     })
 
 items.sort(key=lambda x: (x["datum"], x["zeit"]))
-(root / "data/presse.json").write_text(json.dumps(items, ensure_ascii=False, indent=1), encoding="utf-8")
+# Nie eine gute Liste durch eine leere oder unvollständige ersetzen
+ziel = root / "data/presse.json"
+bisher = {x["id"] for x in json.loads(ziel.read_text(encoding="utf-8"))} if ziel.exists() else set()
+fehlend = sorted(bisher - {x["id"] for x in items})
+if not items or unerkannt or fehlend:
+    sys.exit(f"Abgebrochen, data/presse.json unverändert: {len(items)} Aussendungen gelesen, nicht erkannt: {unerkannt or 'keine'}, gegenüber bisher fehlend: {fehlend or 'keine'}")
+ziel.write_text(json.dumps(items, ensure_ascii=False, indent=1), encoding="utf-8")
 print(len(items), {a: sum(1 for i in items if i["art"] == a) for a in ("presse", "termin", "korrektur")})

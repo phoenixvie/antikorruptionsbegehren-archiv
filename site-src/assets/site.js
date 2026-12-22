@@ -72,7 +72,7 @@
   }
 
   // Chronik: Filter nach Art
-  var kinds = $$("[data-kind]");
+  var kinds = $$("button[data-kind]"); // nur die Knöpfe; auch die Einträge tragen data-kind
   if (kinds.length && $(".timeline")) {
     kinds.forEach(function (c) {
       c.addEventListener("click", function () {
