@@ -1,0 +1,37 @@
+# Übergabe: antikorruptionsbegehren-archiv.at (Stand 22.12.2026)
+
+Für eine Nachfolge-Sitzung. Zuerst `CLAUDE.md` lesen, dann diese Datei. Dieses Repository ist die Quelle der Website: keine
+Zugangsdaten, keine privaten Angaben hier ablegen.
+
+## Aufbau
+- `site-src/build.py` baut aus `data/` die Website nach `docs/`. Ein Push auf `main` ist sofort live (GitHub Pages).
+- `data/themen/*.json`: sechs Themenseiten, jede Aussage mit Quelle. Feld `stand` je Datei; fehlt es, gilt `THEMEN_STAND` in `build.py`.
+- `data/archiv_hinweise.json`: Hinweise des Archivs zu alten Originaltexten. Der Originalwortlaut selbst wird nie geändert.
+- `data/entwuerfe/`: Recherche und Prüfberichte, fließen nicht in die Website ein.
+- `tools/indexnow.py [filter …]`: meldet Adressen nach dem Veröffentlichen an Bing und andere (nicht an Google).
+- Zählung: eigener Statistik-Server statistik.startit.at (Repository `statistik`). Keine Feedback-Frage auf dieser Website.
+- Der Build bricht ab, wenn er persönliche E-Mail-Adressen oder Telefonnummern findet (`pruefe_kontakte`).
+
+## Regeln, die schon einmal Ärger gemacht haben
+- Betreibername nur im Impressum, kein Porträtfoto.
+- Neue Datenarten der Zählung: erst Datenschutzerklärung, dann einschalten.
+- Verfahren immer mit Stand und Rechtskraft nennen, Unschuldsvermutung beachten.
+- Die Domain antikorruptionsbegehren.at betreibt heute offenbar jemand anderer: nie direkt dorthin verlinken, keine Mails dorthin.
+
+## Zweig `vorarbeit-2026-12` (nicht live, wartet auf das Ja des Eigentümers)
+1. Links aus Originaltexten zur alten Domain führen auf die Archivkopie oder die eigenen PDF-Dateien.
+2. Warnhinweis bei „Freiwillige vor!“: alte Kontaktadresse nicht mehr verwenden.
+3. Themenseite Bundesstaatsanwaltschaft auf den Stand 22.12.2026 gebracht (ÖVP erklärte das Projekt am 13.12. für beendet).
+4. Neue Seite `korruption-melden.html` (Daten: `data/korruption_melden.json`).
+
+Veröffentlichen: Zweig in `main` übernehmen, `python3 site-src/build.py`, pushen, danach `tools/indexnow.py themen korruption-melden`.
+
+## Vorarbeit für die nächsten Monate (nach Nutzen)
+1. Zweig veröffentlichen (Themenseite Bundesstaatsanwaltschaft ist live veraltet).
+2. Google: Sitemap neu einreichen, Themenseiten zur Indexierung anmelden (nur der Eigentümer, Search Console). Am 20.12. kannte
+   Google keine der sechs Themenseiten.
+3. Verweise von außen: Diskussionsseiten der Wikipedia-Artikel, die noch auf die alte Domain verlinken; Initiatoren informieren.
+4. Themenseiten alle zwei Monate gegen die Quellen prüfen; Bundesstaatsanwaltschaft nach jeder Plenarwoche (nächste ab Jänner 2027).
+5. Suchanfragen in der Statistik ansehen und Titel nachschärfen, frühestens Ende Jänner 2027 (vorher zu wenige Daten).
+6. Tote Links in alten Presseaussendungen (acht Fotogalerien der APA, eine Seite auf oesterreich.gv.at): Originaltexte bleiben,
+   niedrige Priorität.

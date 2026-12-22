@@ -1,0 +1,497 @@
+{
+  "korruption_melden": [
+    {
+      "thema": "Anzeige: wer und wo",
+      "aussage": "Wer von der Begehung einer strafbaren Handlung Kenntnis erlangt, ist zur Anzeige an die Kriminalpolizei oder die Staatsanwaltschaft berechtigt (§ 80 Abs. 1 StPO).",
+      "quelle_titel": "RIS – Strafprozeßordnung 1975, § 80 (Anzeige- und Anhalterecht)",
+      "quelle_url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002326&Paragraf=80",
+      "stand": "Fassung gültig seit 28.12.2019 (BGBl. I Nr. 105/2019); abgerufen und erreichbar am 22.12.2026",
+      "sicherheit": "hoch"
+    },
+    {
+      "thema": "Anzeige: wer und wo",
+      "aussage": "Eine Strafanzeige kann bei jeder Polizeidienststelle oder bei den Staatsanwaltschaften erstattet werden.",
+      "quelle_titel": "oesterreich.gv.at – Lexikon: Strafanzeige",
+      "quelle_url": "https://www.oesterreich.gv.at/de/lexicon/S/Seite.991293",
+      "stand": "Seite zuletzt aktualisiert 24.02.2026; abgerufen und erreichbar am 22.12.2026",
+      "sicherheit": "hoch"
+    },
+    {
+      "thema": "Anzeige: wer und wo",
+      "aussage": "Jede Privatperson ist zur Strafanzeige an Staatsanwaltschaft oder Polizeidienststelle berechtigt, aber nicht verpflichtet; Behörden (und in bestimmten Fällen z. B. Ärzte) sind zur Anzeige verpflichtet. Bei Offizialdelikten kann eine Anzeige nicht zurückgezogen werden, das Verfahren läuft von Amts wegen weiter.",
+      "quelle_titel": "oesterreich.gv.at – Ablauf eines Strafverfahrens",
+      "quelle_url": "https://www.oesterreich.gv.at/de/themen/gesetze_und_recht/strafrecht/1/Seite.2460103",
+      "stand": "Seite zuletzt aktualisiert 01.06.2026; abgerufen und erreichbar am 22.12.2026",
+      "sicherheit": "hoch"
+    },
+    {
+      "thema": "Anzeige: was passiert danach",
+      "aussage": "Ein Ermittlungsverfahren beginnt von Amts wegen oder aufgrund einer Anzeige. Kriminalpolizei und Staatsanwaltschaft müssen jedem ihnen bekannt gewordenen Anfangsverdacht nachgehen; ein Anfangsverdacht liegt vor, wenn bestimmte Anhaltspunkte die Annahme einer Straftat begründen. Enthält eine Anzeige keinen nachvollziehbaren Hinweis auf eine Straftat, muss kein Ermittlungsverfahren eingeleitet werden.",
+      "quelle_titel": "oesterreich.gv.at – Einleitung des Ermittlungsverfahrens (inhaltlich verantwortlich: BMJ)",
+      "quelle_url": "https://www.oesterreich.gv.at/de/themen/notfaelle_unfaelle_und_kriminalitaet/hilfe-bei-gewalt/5/1/Seite.299030",
+      "stand": "Seite zuletzt aktualisiert 01.01.2026; abgerufen und erreichbar am 22.12.2026",
+      "sicherheit": "hoch"
+    },
+    {
+      "thema": "Anzeige: Form und Inhalt",
+      "aussage": "Laut Europäischem Justizportal (Länderseite Österreich) kann die Anzeige bei jeder Polizeidienststelle oder direkt bei der Staatsanwaltschaft mündlich oder schriftlich erfolgen; eine dritte Person darf sie einbringen. Empfohlen wird, Beweise und Informationen über die verdächtigte Person möglichst vollständig vorzulegen. Man erhält auf Verlangen eine schriftliche Bestätigung mit Aktenzahl. Für die Anzeige selbst gibt es keine Frist, es gelten aber die Verjährungsfristen.",
+      "quelle_titel": "Europäisches Justizportal – Rechte von Opfern, Österreich: Anzeige einer Straftat und Rechte im Ermittlungs- oder Strafverfahren",
+      "quelle_url": "https://e-justice.europa.eu/topics/your-rights/victims-crime/victims-rights-country/2-reporting-crime-and-my-rights-during-investigation-or-trial/at_de",
+      "stand": "Seite zuletzt aktualisiert 02.07.2025; abgerufen und erreichbar am 22.12.2026",
+      "sicherheit": "mittel"
+    },
+    {
+      "thema": "Anzeige: Kosten",
+      "aussage": "Einem Opfer, das Anzeige erstattet hat, ist auf Verlangen eine schriftliche Bestätigung der Anzeige gebührenfrei auszustellen (§ 80 Abs. 1 StPO). Eine ausdrückliche amtliche Aussage, dass die Anzeige selbst kostenlos ist, wurde nicht gefunden (siehe nicht_gefunden).",
+      "quelle_titel": "RIS – Strafprozeßordnung 1975, § 80",
+      "quelle_url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002326&Paragraf=80",
+      "stand": "Fassung gültig seit 28.12.2019; abgerufen und erreichbar am 22.12.2026",
+      "sicherheit": "hoch"
+    },
+    {
+      "thema": "Anzeige: Kosten",
+      "aussage": "Wird ein Verfahren eingestellt, kann das Opfer binnen 14 Tagen einen Antrag auf Fortführung stellen; wird dieser abgelehnt, sind 90 Euro zu zahlen.",
+      "quelle_titel": "oesterreich.gv.at – Ablauf eines Strafverfahrens",
+      "quelle_url": "https://www.oesterreich.gv.at/de/themen/gesetze_und_recht/strafrecht/1/Seite.2460103",
+      "stand": "Seite zuletzt aktualisiert 01.06.2026; abgerufen und erreichbar am 22.12.2026",
+      "sicherheit": "hoch"
+    },
+    {
+      "thema": "WKStA: Zuständigkeit",
+      "aussage": "Die WKStA (Zentrale Staatsanwaltschaft zur Verfolgung von Wirtschaftsstrafsachen und Korruption) ist am Sitz der Oberstaatsanwaltschaft Wien für das ganze Bundesgebiet eingerichtet – zur Verfolgung von Wirtschaftskriminalität und Korruption (§ 20a Abs. 1 StPO) und zur Führung großer und komplexer Verfahren wegen Wirtschaftsstrafsachen und wegen Missbrauchs der Amtsgewalt (§ 302 StGB) (§ 2a Abs. 1 StAG).",
+      "quelle_titel": "RIS – Staatsanwaltschaftsgesetz, § 2a (PDF)",
+      "quelle_url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40173107/NOR40173107.pdf",
+      "stand": "Fassung BGBl. I Nr. 96/2015, in Kraft seit 01.01.2016, RIS-Dokument zuletzt aktualisiert 29.09.2025; abgerufen und erreichbar am 22.12.2026",
+      "sicherheit": "hoch"
+    },
+    {
+      "thema": "WKStA: Zuständigkeit",
+      "aussage": "Die WKStA ist u. a. zuständig für Bestechlichkeit, Vorteilsannahme, Bestechung und verwandte Delikte nach §§ 304 bis 309 StGB, Geschenkannahme durch Machthaber (§ 153a StGB) und Absprachen bei Vergabeverfahren (§ 168b StGB), wenn der Vorteil 3.000 Euro übersteigt (oder sich der Vorsatz darauf erstreckt); für Vermögensdelikte wie Untreue, schweren Betrug oder Förderungsmissbrauch, wenn der Schaden 5 Millionen Euro übersteigt; Korruptionsermittlungen führt sie in Zusammenarbeit mit dem BAK (§ 20a Abs. 1 Z 1 und 5, Abs. 2 StPO).",
+      "quelle_titel": "RIS – Strafprozeßordnung 1975, § 20a",
+      "quelle_url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002326&Paragraf=20a",
+      "stand": "Fassung gültig ab 17.02.2024 (BGBl. I Nr. 182/2023); abgerufen und erreichbar am 22.12.2026",
+      "sicherheit": "hoch"
+    },
+    {
+      "thema": "WKStA: Zuständigkeit",
+      "aussage": "Die WKStA kann auch Verfahren wegen §§ 302 und 304 bis 309 StGB mit einem Vorteil bis 3.000 Euro an sich ziehen, wenn wegen der Bedeutung der Straftat oder der Person des Tatverdächtigen ein besonderes öffentliches Interesse besteht (§ 20b Abs. 3 StPO). Für alle übrigen Fälle sind die örtlichen Staatsanwaltschaften zuständig (Schlussfolgerung aus §§ 20a/20b).",
+      "quelle_titel": "RIS – Strafprozeßordnung 1975, § 20b",
+      "quelle_url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002326&Paragraf=20b",
+      "stand": "abgerufen und erreichbar am 22.12.2026",
+      "sicherheit": "hoch"
+    },
+    {
+      "thema": "WKStA: Zuständigkeit",
+      "aussage": "Laut Justizministerium besteht die WKStA seit 2011 und ist die einzige Staatsanwaltschaft, die bundesweit für Wirtschafts- und Korruptionsfälle zuständig ist; zwei Drittel aller Verurteilungen wegen Korruptionsdelikten betreffen Amtsmissbrauch (§ 302 StGB).",
+      "quelle_titel": "Justiz – Recht einfach erklärt: Korruptionsermittlungen",
+      "quelle_url": "https://www.justiz.gv.at/staatsanwaltschaften/recht-einfach-erklaert/korruptionsermittlungen.aff.de.html",
+      "stand": "Seite ohne Datum; abgerufen und erreichbar am 22.12.2026",
+      "sicherheit": "mittel"
+    },
+    {
+      "thema": "WKStA-Hinweisgebersystem: Rechtsgrundlage",
+      "aussage": "Bei der WKStA besteht ein internetbasiertes Hinweisgebersystem, über das Hinweise insbesondere auf Delikte nach § 20a Abs. 1 StPO auch anonym gemeldet werden können; das Anzeigerecht nach § 80 StPO bleibt unberührt (§ 2a Abs. 6 StAG).",
+      "quelle_titel": "RIS – Staatsanwaltschaftsgesetz, § 2a (PDF)",
+      "quelle_url": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40173107/NOR40173107.pdf",
+      "stand": "Fassung BGBl. I Nr. 96/2015, in Kraft seit 01.01.2016; abgerufen und erreichbar am 22.12.2026",
+      "sicherheit": "hoch"
+    },
+    {
+      "thema": "WKStA-Hinweisgebersystem: Adresse und Themen",
+      "aussage": "Adresse: https://www.bkms-system.net/wksta (leitet auf die BKMS-Startseite der WKStA weiter). Seit 1.1.2016 im Regelbetrieb, davor Probebetrieb. Meldbar sind Korruption, Wirtschaftsstrafsachen, Sozialbetrug, Bilanz- und Kapitalmarktdelikte sowie Geldwäscherei (orientiert am Zuständigkeitskatalog der WKStA). Finanzstrafrechtliche Vorwürfe gehören nicht in das System, sondern direkt zu den Finanzstrafbehörden/Finanzämtern oder auf herkömmlichem Weg zur örtlich zuständigen Staatsanwaltschaft.",
+      "quelle_titel": "Justiz – WKStA: Hinweisgebersystem",
+      "quelle_url": "https://www.justiz.gv.at/wksta/wirtschafts-und-korruptionsstaatsanwaltschaft/hinweisgebersystem.2c9484853d643b33013d8860aa5a2e59.de.html",
+      "stand": "Seite ohne Datum; Seite und BKMS-Link abgerufen und erreichbar am 22.12.2026",
+      "sicherheit": "hoch"
+    },
+    {
+      "thema": "WKStA-Hinweisgebersystem: Anonymität und Postkasten",
+      "aussage": "Die meldende Person entscheidet während der Meldung selbst, ob sie namentlich oder anonym meldet; laut Justiz ist eine Rückverfolgung der IP-Adresse nicht möglich. Die Kommunikation läuft über einen geschützten Postkasten: Die Staatsanwaltschaft kann so Rückfragen stellen, ohne die Anonymität aufzuheben.",
+      "quelle_titel": "Justiz – WKStA: Hinweisgebersystem",
+      "quelle_url": "https://www.justiz.gv.at/wksta/wirtschafts-und-korruptionsstaatsanwaltschaft/hinweisgebersystem.2c9484853d643b33013d8860aa5a2e59.de.html",
+      "stand": "Seite ohne Datum; abgerufen und erreichbar am 22.12.2026",
+      "sicherheit": "hoch"
+    },
+    {
+      "thema": "WKStA-Hinweisgebersystem: Ablauf (aktuelle Startseite)",
+      "aussage": "Die Startseite beschreibt vier Schritte: Hinweis zur Anonymität mit Sicherheitsabfrage, Wahl des Schwerpunkts, Meldung (Freitext bis 5.000 Zeichen, optional eine Datei bis 5 MB), Einrichten eines geschützten Postkastens mit selbst gewähltem Pseudonym und Passwort; nach dem Absenden gibt es eine Referenznummer. Über den Postkasten kommen Rückmeldungen und Rückfragen der Staatsanwaltschaft. Das System ist nicht für Notfälle gedacht (dann Notruf); Hinweise werden nur zu den Dienstzeiten bearbeitet.",
+      "quelle_titel": "BKMS-Hinweisgebersystem der WKStA – Startseite",
+      "quelle_url": "https://www.bkms-system.net/wksta",
+      "stand": "abgerufen und erreichbar am 22.12.2026",
+      "sicherheit": "hoch"
+    },
+    {
+      "thema": "WKStA-Hinweisgebersystem: Vorsicht bei Anonymität",
+      "aussage": "Die Startseite rät, keine Angaben zu machen, die auf die eigene Person schließen lassen, und keinen vom Arbeitgeber bereitgestellten PC zu verwenden. Kommt es zu einem strafrechtlichen Ermittlungsverfahren, kann die Meldung in den Ermittlungsakt gelangen, den Beschuldigte, Privatbeteiligte und Opfer einsehen dürfen.",
+      "quelle_titel": "BKMS-Hinweisgebersystem der WKStA – Startseite",
+      "quelle_url": "https://www.bkms-system.net/wksta",
+      "stand": "abgerufen und erreichbar am 22.12.2026",
+      "sicherheit": "hoch"
+    },
+    {
+      "thema": "WKStA-Hinweisgebersystem: Bearbeitung (Stand 2016)",
+      "aussage": "Laut WKStA-Informationsbroschüre (Stand Juli 2016): IP-Adressen, Zeitstempel und Geo-Daten werden nicht protokolliert; der Anbieter (Business Keeper AG) hat keinen Zugriff auf die Meldungen. Meldungen werden von Staatsanwälten bearbeitet (damals vier) und im Vier-Augen-Prinzip abgeschlossen. Ergibt sich ein Anfangsverdacht, wird ein Ermittlungsakt angelegt; ist eine andere Staatsanwaltschaft zuständig, wird weitergeleitet, die WKStA vermittelt aber weiter Rückfragen über den Postkasten. Reine Finanzvergehen werden an das Finanzministerium weitergeleitet. Ohne Anfangsverdacht wird die Bearbeitung beendet, die meldende Person informiert (ohne Begründung) und der Postkasten geschlossen.",
+      "quelle_titel": "WKStA – Mediengespräch 2016: Das BKMS-Hinweisgebersystem (Informationsbroschüre, PDF)",
+      "quelle_url": "https://www.justiz.gv.at/file/2c9484853d643b33013d8860aa5a2e59.de.0/informationsbrosch%C3%BCre%20zum%20hinweisgebersystem.pdf?forcedownload=true",
+      "stand": "Stand Juli 2016 (älter; Details können sich geändert haben); abgerufen und erreichbar am 22.12.2026",
+      "sicherheit": "mittel"
+    },
+    {
+      "thema": "WKStA-Hinweisgebersystem: anonyme Hinweise",
+      "aussage": "Laut Justizministerium müssen Strafverfolgungsbehörden auch anonyme Meldungen von Amts wegen prüfen.",
+      "quelle_titel": "Justiz – Recht einfach erklärt: Korruptionsermittlungen",
+      "quelle_url": "https://www.justiz.gv.at/staatsanwaltschaften/recht-einfach-erklaert/korruptionsermittlungen.aff.de.html",
+      "stand": "Seite ohne Datum; abgerufen und erreichbar am 22.12.2026",
+      "sicherheit": "mittel"
+    },
+    {
+      "thema": "BAK: Zuständigkeit",
+      "aussage": "Das Bundesamt zur Korruptionsprävention und Korruptionsbekämpfung (BAK, im Innenministerium) ist bundesweit für sicherheits- und kriminalpolizeiliche Angelegenheiten u. a. bei Missbrauch der Amtsgewalt (§ 302 StGB), Bestechlichkeit, Vorteilsannahme, Bestechung, Vorteilszuwendung (§§ 304–307b StGB), verbotener Intervention (§ 308), Geschenkannahme durch Machthaber (§ 153a), Untreue unter Ausnützung einer Amtsstellung oder unter Beteiligung eines Amtsträgers, § 309 StGB und Verletzung des Amtsgeheimnisses (§ 310) zuständig (§ 4 Abs. 1 BAK-G).",
+      "quelle_titel": "RIS – BAK-Gesetz (BAK-G), geltende Fassung",
+      "quelle_url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006390",
+      "stand": "Fassung vom 22.12.2026, letzte Änderung BGBl. I Nr. 50/2025; abgerufen und erreichbar am 22.12.2026",
+      "sicherheit": "hoch"
+    },
+    {
+      "thema": "BAK: Single Point of Contact (SPOC)",
+      "aussage": "Für Hinweise im Zuständigkeitsbereich des BAK ist der Single Point of Contact (SPOC, 'Meldestelle Korruption und Amtsdelikte') zuständig: Telefon +43 1 53 126-906800, E-Mail BMI-III-BAK-SPOC@bak.gv.at, Fax +43 1 53 126-108583, Post Herrengasse 7, 1010 Wien; auch persönlich in Wien.",
+      "quelle_titel": "BAK – FAQs",
+      "quelle_url": "https://www.bak.gv.at/101/faq.html",
+      "stand": "Seite zuletzt aktualisiert 18.11.2026; abgerufen und erreichbar am 22.12.2026",
+      "sicherheit": "hoch"
+    },
+    {
+      "thema": "BAK: Weiterleitung an die Staatsanwaltschaft",
+      "aussage": "Das BAK muss die zuständige Staatsanwaltschaft über eingegangene Hinweise informieren; ergibt sich ein Anfangsverdacht, klärt es den Fall gemeinsam mit der Staatsanwaltschaft in einem Ermittlungsverfahren auf.",
+      "quelle_titel": "BAK – FAQs",
+      "quelle_url": "https://www.bak.gv.at/101/faq.html",
+      "stand": "Seite zuletzt aktualisiert 18.11.2026; abgerufen und erreichbar am 22.12.2026",
+      "sicherheit": "hoch"
+    },
+    {
+      "thema": "BAK: Vertraulichkeit",
+      "aussage": "Das BAK behandelt Informationen vertraulich, kann die Identität der meldenden Person aber nicht in jedem Fall geheim halten: Stützt sich ein Verdacht allein auf deren Angaben, muss die Quelle unter Umständen dem Gericht offengelegt werden.",
+      "quelle_titel": "BAK – FAQs",
+      "quelle_url": "https://www.bak.gv.at/101/faq.html",
+      "stand": "Seite zuletzt aktualisiert 18.11.2026; abgerufen und erreichbar am 22.12.2026",
+      "sicherheit": "hoch"
+    },
+    {
+      "thema": "BAK: Bundesbedienstete",
+      "aussage": "Bundesbedienstete dürfen nicht davon abgehalten werden, einen Verdacht direkt und außerhalb des Dienstwegs an das BAK zu melden (§ 5 Abs. 3 BAK-G); andere Meldepflichten (z. B. nach StPO, BDG) bleiben bestehen.",
+      "quelle_titel": "RIS – BAK-Gesetz; BAK – FAQs",
+      "quelle_url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006390",
+      "stand": "Fassung vom 22.12.2026; BAK-FAQ Stand 18.11.2026; abgerufen und erreichbar am 22.12.2026",
+      "sicherheit": "hoch"
+    },
+    {
+      "thema": "BAK: Meldeformular",
+      "aussage": "Das BAK bietet ein PDF-Meldeformular an. Abgefragt werden: Sachverhalt, wann und wo der Vorfall stattfand, geschätzte Schadenssumme, ob der Fall Behörden schon bekannt ist (und welcher), betroffenes Unternehmen bzw. öffentliche Einheit und Abteilung, Tatverdächtige, Zeugen/Auskunftspersonen, Beweismittel, Angaben zur meldenden Person (Name, Geburtsdatum, Adresse, Telefon, E-Mail), Anhänge, Sonstiges. Nach Eingang prüft das BAK zunächst, welche Stelle zuständig ist. Zusätzliche Dokumente sollen an BMI-III-BAK-SPOC@bak.gv.at geschickt werden.",
+      "quelle_titel": "BAK – Meldeformular (PDF)",
+      "quelle_url": "https://www.bak.gv.at/701/files/bak_meldeformular_spoc_28022025_bf.pdf",
+      "stand": "PDF erstellt 28.02.2025; abgerufen und erreichbar am 22.12.2026",
+      "sicherheit": "hoch"
+    },
+    {
+      "thema": "HinweisgeberInnenschutzgesetz: Kundmachung",
+      "aussage": "Das HinweisgeberInnenschutzgesetz (HSchG) wurde mit BGBl. I Nr. 6/2023 kundgemacht und ist am 25.02.2023 in Kraft getreten (laut § 28 Abs. 1 am Tag nach der Kundmachung); geändert durch BGBl. I Nr. 111/2024. Für die Einrichtung interner und externer Stellen galt eine Übergangsfrist von sechs Monaten; für Unternehmen und juristische Personen mit weniger als 250 Beschäftigten gelten die Pflichten zu internen Stellen (§§ 11–13) seit 17.12.2023. Das Gesetz ist 2026 vom Arbeits- und Wirtschaftsminister zu evaluieren (§ 28 Abs. 3). Es setzt die EU-Whistleblower-Richtlinie 2019/1937 um.",
+      "quelle_titel": "RIS – HinweisgeberInnenschutzgesetz (Metadaten und geltende Fassung)",
+      "quelle_url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012184",
+      "stand": "Geltende Fassung vom 22.12.2026, letzte Änderung BGBl. I Nr. 111/2024; Metadaten unter https://www.ris.bka.gv.at/eli/bgbl/i/2023/6/P0/NOR40251224; abgerufen und erreichbar am 22.12.2026",
+      "sicherheit": "hoch"
+    },
+    {
+      "thema": "HinweisgeberInnenschutzgesetz: wer ist geschützt",
+      "aussage": "Geschützt sind Personen, die aufgrund einer laufenden oder früheren beruflichen Verbindung zu einem privaten oder öffentlichen Rechtsträger Informationen über Rechtsverletzungen erlangt haben: Beschäftigte und Leiharbeitskräfte, Bewerberinnen/Bewerber, Praktikantinnen/Praktikanten und Auszubildende, Selbständige, Mitglieder von Leitungs- und Aufsichtsorganen, Beschäftigte von Auftragnehmern, Subunternehmern und Lieferanten sowie Anteilseigner (§ 2 HSchG). Laut BAK fallen Kundinnen/Kunden und Antragstellende nicht darunter.",
+      "quelle_titel": "RIS – HSchG § 2; BAK – Meldestellen",
+      "quelle_url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012184",
+      "stand": "Geltende Fassung vom 22.12.2026; BAK-Seite Stand 17.11.2026; abgerufen und erreichbar am 22.12.2026",
+      "sicherheit": "hoch"
+    },
+    {
+      "thema": "HinweisgeberInnenschutzgesetz: welche Bereiche",
+      "aussage": "Das HSchG gilt für Rechtsträger mit 50 oder mehr Beschäftigten (manche EU-Bereiche unabhängig davon) und für bestimmte Bereiche, u. a. öffentliches Auftragswesen, Finanzdienstleistungen/Geldwäscheprävention, Umwelt-, Verbraucher- und Datenschutz sowie ausdrücklich 'Verhinderung und Ahndung von Straftaten nach den §§ 302 bis 309 StGB' (Amtsmissbrauch und Korruptionsdelikte, § 3 Abs. 3 Z 11), außerdem Verstöße gegen die finanziellen Interessen der EU (§ 3 Abs. 4). Untreue (§ 153 StGB) ist in der Aufzählung des § 3 Abs. 3 nicht eigens genannt.",
+      "quelle_titel": "RIS – HSchG § 3",
+      "quelle_url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012184",
+      "stand": "Geltende Fassung vom 22.12.2026; abgerufen und erreichbar am 22.12.2026",
+      "sicherheit": "hoch"
+    },
+    {
+      "thema": "HinweisgeberInnenschutzgesetz: Voraussetzung des Schutzes",
+      "aussage": "Geschützt ist, wer zum Zeitpunkt des Hinweises auf Grundlage der tatsächlichen Umstände und der verfügbaren Informationen hinreichende Gründe hat anzunehmen, dass der Hinweis wahr ist und in den Geltungsbereich des Gesetzes fällt (§ 6 Abs. 1 HSchG). Anonym Hinweisgebende sind geschützt, wenn ihre Identität ohne ihr Zutun bekannt wird. Laut BAK braucht es ein Grundverständnis des Gesetzes, aber keine genaue rechtliche Prüfung.",
+      "quelle_titel": "RIS – HSchG § 6; BAK – FAQ zum HSchG",
+      "quelle_url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012184",
+      "stand": "Geltende Fassung vom 22.12.2026; BAK-FAQ Stand 08.08.2026; abgerufen und erreichbar am 22.12.2026",
+      "sicherheit": "hoch"
+    },
+    {
+      "thema": "HinweisgeberInnenschutzgesetz: intern vor extern?",
+      "aussage": "Hinweisgebende 'sollen prüfen', ob sie einen Hinweis zunächst einer internen Stelle geben können; extern vor allem dann, wenn die interne Behandlung nicht möglich, nicht zweckentsprechend, nicht zumutbar, erfolglos oder aussichtslos ist (§ 14 Abs. 1 HSchG). Das ist eine Soll-Bestimmung, keine Pflicht. Unternehmen und juristische Personen des öffentlichen Sektors mit 50 oder mehr Beschäftigten müssen interne Hinweisgebersysteme einrichten (§ 11).",
+      "quelle_titel": "RIS – HSchG §§ 11, 14",
+      "quelle_url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012184",
+      "stand": "Geltende Fassung vom 22.12.2026; abgerufen und erreichbar am 22.12.2026",
+      "sicherheit": "hoch"
+    },
+    {
+      "thema": "HinweisgeberInnenschutzgesetz: externe Stelle BAK",
+      "aussage": "Das BAK ist als externe Stelle für alle Hinweise auf Rechtsverletzungen bei privaten und öffentlichen Rechtsträgern zuständig, auch für Länder und Gemeinden, soweit nicht nach anderen Bundesgesetzen eine besondere Stelle zuständig ist (z. B. Finanzmarktaufsicht) (§ 15 Abs. 1 und 2 HSchG). Für Hinweise, die das Innenministerium betreffen, ist die Leitung der Bundesdisziplinarbehörde zuständig (§ 15 Abs. 3).",
+      "quelle_titel": "RIS – HSchG § 15",
+      "quelle_url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012184",
+      "stand": "Geltende Fassung vom 22.12.2026; abgerufen und erreichbar am 22.12.2026",
+      "sicherheit": "hoch"
+    },
+    {
+      "thema": "BAK-Meldestelle nach HSchG: Meldewege",
+      "aussage": "Im BAK gibt es eine interne und eine externe Meldestelle nach dem HSchG (§§ 12 und 15), die seit 25.08.2023 Hinweise entgegennehmen. Meldewege: digitales Hinweisgebersystem '.Loupe' (https://app.loupe.link/whistleblowing/577d9efb-eb87-4733-bb2d-fbbbaafbf74c), das anonyme Kommunikation ermöglicht; Telefon +43 1 53 126-906899 (Mo–Fr außer Feiertage, 10–13 Uhr); persönlich nach telefonischer Terminvereinbarung; Adresse Herrengasse 7, 1010 Wien. Das bisherige BAK-System (BKMS) ist seit 17.08.2026 wegen Systemumstellung nicht mehr verfügbar; der alte Link www.bkms-system.net/BAK zeigt nur noch 'nicht mehr erreichbar'.",
+      "quelle_titel": "BAK – Meldestellen",
+      "quelle_url": "https://www.bak.gv.at/701/start.html",
+      "stand": "Seite zuletzt aktualisiert 17.11.2026; Seite und .Loupe-Link abgerufen und erreichbar am 22.12.2026 (.Loupe-Inhalt lädt nur mit JavaScript)",
+      "sicherheit": "hoch"
+    },
+    {
+      "thema": "BAK-Meldestelle nach HSchG: Fristen und Ablauf",
+      "aussage": "Eingangsbestätigung binnen 7 Tagen; auf Wunsch ein Gespräch binnen 14 Kalendertagen; Rückmeldung über ergriffene oder geplante Maßnahmen bzw. Gründe der Nichtverfolgung binnen 3 Monaten, in begründeten Fällen 6 Monaten. Hinweise werden nicht weiterverfolgt, wenn sie außerhalb des Gesetzes liegen, keine Anhaltspunkte enthalten, offenkundig geringfügig sind oder Bekanntes wiederholen; offenkundig falsche Hinweise werden zurückgewiesen. Bei Verdacht einer Straftat wird an die Staatsanwaltschaft berichtet; ab einem strafrechtlichen Anfangsverdacht gelten nur noch StPO und BAK-G.",
+      "quelle_titel": "BAK – Fragen und Antworten zum HSchG (§ 10 Abs. 2 HSchG)",
+      "quelle_url": "https://www.bak.gv.at/701/faq.html",
+      "stand": "Seite zuletzt aktualisiert 08.08.2026; abgerufen und erreichbar am 22.12.2026",
+      "sicherheit": "hoch"
+    },
+    {
+      "thema": "BAK-Meldestelle nach HSchG: Anonymität",
+      "aussage": "Niemand muss persönliche Daten angeben; Anonymität ist aber laut BAK nicht unter allen Umständen garantiert (gesetzliche Offenlegungsfälle, § 7 HSchG). Das digitale System verlangt keine Registrierung; der Hinweis ist mit einem 'Vorfalls-Code' verknüpft, über den man ergänzen und korrigieren, aber nicht zurückziehen kann. Das BAK rät, kein Dienstgerät zu verwenden. Telefonische Hinweise werden nicht aufgezeichnet, aber protokolliert.",
+      "quelle_titel": "BAK – Fragen und Antworten zum HSchG",
+      "quelle_url": "https://www.bak.gv.at/701/faq.html",
+      "stand": "Seite zuletzt aktualisiert 08.08.2026; abgerufen und erreichbar am 22.12.2026",
+      "sicherheit": "hoch"
+    },
+    {
+      "thema": "HinweisgeberInnenschutzgesetz: Identitätsschutz",
+      "aussage": "Die Identität der hinweisgebenden Person ist zu schützen. Offengelegt werden darf sie nur, wenn eine Verwaltungsbehörde, ein Gericht oder die Staatsanwaltschaft das für unerlässlich und verhältnismäßig hält; die Person ist vorher zu informieren, wenn das Verfahren dadurch nicht gefährdet wird (§ 7 HSchG).",
+      "quelle_titel": "RIS – HSchG § 7",
+      "quelle_url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012184",
+      "stand": "Geltende Fassung vom 22.12.2026; abgerufen und erreichbar am 22.12.2026",
+      "sicherheit": "hoch"
+    },
+    {
+      "thema": "HinweisgeberInnenschutzgesetz: Schutz vor Vergeltung",
+      "aussage": "Vergeltungsmaßnahmen für einen berechtigten Hinweis sind rechtsunwirksam, z. B. Suspendierung, Kündigung, Herabstufung, Versagung von Weiterbildung, negative Beurteilung, Disziplinarmaßnahmen, Nötigung, Mobbing, Diskriminierung, Rufschädigung, schwarze Listen. Wer sie setzt, muss den rechtmäßigen Zustand herstellen, Vermögensschäden ersetzen und Entschädigung für die persönliche Beeinträchtigung leisten (§ 20 HSchG). Wer sich auf Vergeltung beruft, muss sie glaubhaft machen; die Gegenseite muss ein anderes, wahrscheinlicheres Motiv glaubhaft machen (§ 23). Laut BAK führt das BAK selbst keine Verfahren wegen Vergeltung; solche Ansprüche sind bei der zuständigen Stelle geltend zu machen.",
+      "quelle_titel": "RIS – HSchG §§ 20, 23; BAK – FAQ zum HSchG",
+      "quelle_url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012184",
+      "stand": "Geltende Fassung vom 22.12.2026; BAK-FAQ Stand 08.08.2026; abgerufen und erreichbar am 22.12.2026",
+      "sicherheit": "hoch"
+    },
+    {
+      "thema": "HinweisgeberInnenschutzgesetz: Haftung, Beratung, Strafen",
+      "aussage": "Schutzwürdige Hinweisgebende haften nicht für die Folgen eines berechtigten Hinweises; eine Geheimhaltungspflicht wird nicht verletzt, wenn der Hinweis berechtigt und zur Aufdeckung nötig ist (§ 22). Externe Stellen informieren und beraten geschützte Personen kostenlos (§ 21). Verwaltungsstrafe bis 20.000 Euro (Wiederholung bis 40.000 Euro) droht u. a., wer Hinweisgebende behindert, Vergeltung übt, die Vertraulichkeit verletzt oder wissentlich einen falschen Hinweis gibt (§ 24).",
+      "quelle_titel": "RIS – HSchG §§ 21, 22, 24",
+      "quelle_url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012184",
+      "stand": "Geltende Fassung vom 22.12.2026; abgerufen und erreichbar am 22.12.2026",
+      "sicherheit": "hoch"
+    },
+    {
+      "thema": "Externe Meldestellen der Länder",
+      "aussage": "Für Rechtsverletzungen im Bereich der Landesgesetzgebung gibt es eigene externe Meldestellen der Länder (u. a. Burgenland: Antidiskriminierungsbeauftragte; Niederösterreich: Gleichbehandlungsbeauftragte; Oberösterreich: Ombudsstelle beim Amt der Landesregierung nach Oö. HSchG; Tirol: Landesvolksanwältin; Vorarlberg: Landesvolksanwalt; Wien: externe Meldestelle des Landes; Kärnten, Salzburg, Steiermark: beim Amt der Landesregierung bzw. Landesamtsdirektion). Das BAK ist zuständig, wenn keine andere Stelle besonders zuständig ist.",
+      "quelle_titel": "oesterreich.gv.at – Externe Meldestellen für EU-Rechtsverstöße",
+      "quelle_url": "https://www.oesterreich.gv.at/de/themen/hilfe_und_finanzielle_unterstuetzung_erhalten/ombudsstellen_und_anwaltschaften/Meldestellen-EU-Rechtsverstoesse",
+      "stand": "Seite zuletzt aktualisiert 11.02.2026; abgerufen und erreichbar am 22.12.2026",
+      "sicherheit": "hoch"
+    },
+    {
+      "thema": "Volksanwaltschaft: Abgrenzung",
+      "aussage": "Jedermann kann sich bei der Volksanwaltschaft wegen behaupteter Missstände in der Verwaltung des Bundes beschweren, sofern er davon betroffen ist und soweit ihm ein Rechtsmittel nicht oder nicht mehr zur Verfügung steht (Art. 148a Abs. 1 B-VG). Sie prüft Behörden von Bund, Ländern und Gemeinden (in Tirol und Vorarlberg eigene Landesvolksanwälte); Gerichte nur wegen überlanger Verfahrensdauer. Sie ist damit eine Kontrolle der Verwaltung, keine Strafverfolgungsbehörde.",
+      "quelle_titel": "RIS – B-VG Art. 148a; Volksanwaltschaft – Aufgaben",
+      "quelle_url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000138&Artikel=148a",
+      "stand": "Art. 148a in der Fassung seit 12.06.2026 (BGBl. I Nr. 41/2026); abgerufen und erreichbar am 22.12.2026",
+      "sicherheit": "hoch"
+    },
+    {
+      "thema": "Volksanwaltschaft: Kontakt und Kosten",
+      "aussage": "Eine Beschwerde ist jederzeit möglich und kostenlos. Servicenummer 0800 223 223 (Mo–Fr 8–16 Uhr), Post: Volksanwaltschaft, Singerstraße 17, 1015 Wien. Sie kann auch von Amts wegen prüfen.",
+      "quelle_titel": "Volksanwaltschaft – Für Probleme mit Behörden",
+      "quelle_url": "https://volksanwaltschaft.gv.at/fuer-probleme-mit-behoerden/",
+      "stand": "Seite ohne Datum (neueste Meldungen vom 17.12.2026); abgerufen und erreichbar am 22.12.2026",
+      "sicherheit": "hoch"
+    },
+    {
+      "thema": "Rechnungshof: Hinweise von Bürgerinnen und Bürgern",
+      "aussage": "Der Rechnungshof nimmt Prüfanregungen und Hinweise per E-Mail (buergerbeteiligung@rechnungshof.gv.at), per Post (Kennwort 'Bürgerbeteiligung', Dampfschiffstraße 2, 1030 Wien) und per Direktnachricht auf Facebook/Instagram entgegen; die Kampagne läuft seit 2017 jeweils im Sommer. Hinweise werden streng vertraulich behandelt; über laufende Prüfungen wird nicht informiert, ob ein Hinweis aufgegriffen wurde, zeigt erst der veröffentlichte Prüfbericht. Rund ein Viertel der geplanten Prüfungen beruhte zuletzt auf Bürgeranregungen. Eine Strafanzeige ersetzt das nicht (die Seite behandelt Strafanzeigen nicht).",
+      "quelle_titel": "Rechnungshof – Bürgerbeteiligung",
+      "quelle_url": "https://www.rechnungshof.gv.at/rh/home/was-wir-tun/home_3/Buergerbeteiligung.html",
+      "stand": "Seite ohne Datum; abgerufen und erreichbar am 22.12.2026",
+      "sicherheit": "hoch"
+    },
+    {
+      "thema": "Rechnungshof: HSchG-Meldestelle",
+      "aussage": "Die HSchG-Meldestelle des Rechnungshofs ist eine interne Meldestelle nur für Personen mit beruflicher Verbindung zum Rechnungshof, nicht für die allgemeine Öffentlichkeit.",
+      "quelle_titel": "Rechnungshof – Meldestelle HSchG",
+      "quelle_url": "https://www.rechnungshof.gv.at/rh/home/service/Meldestelle_HSCHG.html",
+      "stand": "Seite ohne Datum; abgerufen und erreichbar am 22.12.2026",
+      "sicherheit": "hoch"
+    },
+    {
+      "thema": "Europäische Staatsanwaltschaft (EUStA)",
+      "aussage": "Seit 1. Juni 2021 ermittelt die Europäische Staatsanwaltschaft bei Straftaten zum Nachteil der finanziellen Interessen der EU (u. a. Betrug, Korruption, Geldwäsche; bei EU-Mitteln ab Schäden über 10.000 Euro, bei grenzüberschreitendem Mehrwertsteuerbetrug über 10 Mio. Euro). Österreich nimmt teil; zuständig sind Delegierte Europäische Staatsanwältinnen und Staatsanwälte.",
+      "quelle_titel": "oesterreich.gv.at – Europäische Staatsanwaltschaft",
+      "quelle_url": "https://www.oesterreich.gv.at/de/themen/eu_und_international/recht_in_der_eu/Europaeische_Staatsanwaltschaft",
+      "stand": "Seite zuletzt aktualisiert 19.02.2026; abgerufen und erreichbar am 22.12.2026",
+      "sicherheit": "hoch"
+    },
+    {
+      "thema": "Falsche Anschuldigung: Verleumdung (§ 297 StGB)",
+      "aussage": "Wer einen anderen der Gefahr einer behördlichen Verfolgung aussetzt, indem er ihn einer von Amts wegen zu verfolgenden Straftat oder der Verletzung einer Amts- oder Standespflicht falsch verdächtigt, obwohl er weiß, dass die Verdächtigung falsch ist, wird mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bis zu 720 Tagessätzen bestraft; ist die angelastete Tat mit mehr als einem Jahr Freiheitsstrafe bedroht, mit sechs Monaten bis fünf Jahren. Straffrei bleibt, wer die Gefahr freiwillig beseitigt, bevor eine Behörde etwas gegen den Verdächtigten unternommen hat (Abs. 2).",
+      "quelle_titel": "RIS – StGB § 297 (Verleumdung)",
+      "quelle_url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002296&Paragraf=297",
+      "stand": "Fassung seit 01.01.2016 (BGBl. I Nr. 112/2015); abgerufen und erreichbar am 22.12.2026",
+      "sicherheit": "hoch"
+    },
+    {
+      "thema": "Falsche Anschuldigung: Vortäuschung (§ 298 StGB)",
+      "aussage": "Wer einer Behörde oder einem für Anzeigen zuständigen Beamten wissentlich vortäuscht, dass eine strafbare Handlung begangen worden sei, wird – wenn nicht § 297 greift – mit Freiheitsstrafe bis zu sechs Monaten oder Geldstrafe bis zu 360 Tagessätzen bestraft.",
+      "quelle_titel": "RIS – StGB § 298",
+      "quelle_url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002296&Paragraf=298",
+      "stand": "abgerufen und erreichbar am 22.12.2026",
+      "sicherheit": "hoch"
+    },
+    {
+      "thema": "Falsche Anschuldigung: Hinweis des BAK",
+      "aussage": "Das BAK weist darauf hin, dass wissentlich falsche Meldungen verwaltungs- und strafrechtliche Folgen haben (§ 24 Z 4 HSchG, § 297 StGB), dazu mögliche disziplinar- und zivilrechtliche Folgen.",
+      "quelle_titel": "BAK – Fragen und Antworten zum HSchG",
+      "quelle_url": "https://www.bak.gv.at/701/faq.html",
+      "stand": "Seite zuletzt aktualisiert 08.08.2026; abgerufen und erreichbar am 22.12.2026",
+      "sicherheit": "hoch"
+    },
+    {
+      "thema": "Anzeige vs. Hinweis",
+      "aussage": "Eine Strafanzeige (§ 80 StPO) geht an Polizei oder Staatsanwaltschaft und kann ein Ermittlungsverfahren auslösen. Ein Hinweis nach dem HSchG ist ein Meldeverfahren mit Schutz für Personen aus dem beruflichen Umfeld (Eingangsbestätigung, Rückmeldung, Schutz vor Vergeltung). Laut BAK gilt: Sobald ein strafrechtlicher Anfangsverdacht vorliegt, gelten nur noch StPO und BAK-G; das HSchG gilt nicht für Strafverfahren ab einem Anfangsverdacht. Das Hinweisgebersystem der WKStA lässt das Anzeigerecht nach § 80 StPO ausdrücklich unberührt (§ 2a Abs. 6 StAG).",
+      "quelle_titel": "BAK – Fragen und Antworten zum HSchG; RIS – StAG § 2a; RIS – StPO § 80",
+      "quelle_url": "https://www.bak.gv.at/701/faq.html",
+      "stand": "BAK-FAQ Stand 08.08.2026; abgerufen und erreichbar am 22.12.2026",
+      "sicherheit": "mittel"
+    },
+    {
+      "thema": "Anonym vs. namentlich",
+      "aussage": "Anonyme Hinweise sind bei WKStA (BKMS) und BAK (.Loupe) möglich; Rückfragen laufen dann über Postkasten bzw. Vorfalls-Code. Das BAK bittet trotzdem um eine Kontaktmöglichkeit, weil zusätzliche Informationen für Ermittlungen oft unerlässlich sind. Das Europäische Justizportal empfiehlt bei Anzeigen, persönliche Daten und eine erreichbare Adresse anzugeben. Bei namentlicher Meldung kann die Identität nicht in jedem Fall geheim bleiben (Offenlegung gegenüber dem Gericht; Akteneinsicht im Ermittlungsverfahren).",
+      "quelle_titel": "BAK – Meldestellen; BAK – FAQs; BKMS-Startseite der WKStA; Europäisches Justizportal",
+      "quelle_url": "https://www.bak.gv.at/701/start.html",
+      "stand": "BAK-Seiten Stand 17./18.11.2026; e-Justice Stand 02.07.2025; abgerufen und erreichbar am 22.12.2026",
+      "sicherheit": "mittel"
+    }
+  ],
+  "bundesstaatsanwaltschaft": [
+    {
+      "datum": "18.11.2026",
+      "aussage": "Regierungsvorlagen 731 d.B. (Bundesstaatsanwaltschaftsgesetz; Richter- und Staatsanwaltschaftsdienstgesetz u. a.) und 732 d.B. (B-VG und VfGG) im Nationalrat eingelangt und dem Justizausschuss zugewiesen; beide enthalten Verfassungsbestimmungen und brauchen eine Zweidrittelmehrheit.",
+      "quelle_titel": "Parlament – Gegenstandsseiten 731 d.B. und 732 d.B. (XXVIII. GP)",
+      "quelle_url": "https://www.parlament.gv.at/gegenstand/XXVIII/I/731",
+      "sicherheit": "hoch"
+    },
+    {
+      "datum": "02.12.2026",
+      "aussage": "Justizausschuss (11. Sitzung): Antrag auf unveränderte Annahme mit ÖVP, SPÖ, NEOS; FPÖ und Grüne dagegen. Ausschussberichte 807 d.B. (zu 731) und 806 d.B. (zu 732). Inhalt laut Parlamentskorrespondenz: Dreierkollegium als weisungsfreie Spitze, Funktionsperiode neun Jahre ohne Wiederbestellung, der Nationalrat holt vor der Ernennung durch den Bundespräsidenten Vorschläge einer unabhängigen Kommission ein; parlamentarische Kontrolle inkl. Interpellationsrecht bei anhängigen Verfahren. Zweidrittelmehrheit im Plenum laut Parlament 'noch offen'.",
+      "quelle_titel": "Bundesstaatsanwaltschaft: Entwurf passiert mit Koalitionsmehrheit Justizausschuss (PK1187/02.12.2026)",
+      "quelle_url": "https://www.parlament.gv.at/aktuelles/pk/jahr_2026/pk1187",
+      "sicherheit": "hoch"
+    },
+    {
+      "datum": "03.12.2026",
+      "aussage": "Die Ausschussberichte 806 und 807 d.B. sind im Nationalrat eingelangt. Das ist bis heute (Abruf 22.12.2026) der letzte Schritt auf beiden Gegenstandsseiten; eine Plenarbehandlung oder Abstimmung ist nicht verzeichnet. (Die Seiten der Regierungsvorlagen 731/732 zeigen zwar den Status 'Beschlossen', listen aber ebenfalls keinen Plenarschritt.)",
+      "quelle_titel": "Parlament – Gegenstandsseite 807 d.B. (ebenso 806 d.B.)",
+      "quelle_url": "https://www.parlament.gv.at/gegenstand/XXVIII/I/807",
+      "sicherheit": "hoch"
+    },
+    {
+      "datum": "03.12.2026",
+      "aussage": "Die Regierungsvorlage zur Bundesstaatsanwaltschaft soll 'noch weiterverhandelt werden' und steht 'daher nicht auf der Tagesordnung des Dezemberplenums'. Der Nationalrat tagte am 9., 10. und 11. Dezember 2026.",
+      "quelle_titel": "Nationalrat: Dichtes Programm zum Jahresfinale (PK1198/03.12.2026)",
+      "quelle_url": "https://www.parlament.gv.at/aktuelles/pk/jahr_2026/pk1198",
+      "sicherheit": "hoch"
+    },
+    {
+      "datum": "04.12.2026",
+      "aussage": "Justizministerin Sporrer hält einen Beschluss weiter für möglich, offene Punkte müssten vor einer Abstimmung gelöst werden. Grünen-Chefin Gewessler: Die Grünen bleiben beim Nein, der Vorschlag lasse weiterhin die Regierungsparteien die Bundesstaatsanwälte auswählen. NEOS-Generalsekretär Hoyos forderte die Grünen zu Verhandlungen auf.",
+      "quelle_titel": "Salzburger Nachrichten: Sporrer bei Bundesstaatsanwaltschaft weiter zuversichtlich",
+      "quelle_url": "https://www.sn.at/politik/innenpolitik/sporrer-bei-bundesstaatsanwaltschaft-weiter-zuversichtlich-art-687679",
+      "sicherheit": "hoch"
+    },
+    {
+      "datum": "11.12.2026",
+      "aussage": "Laut TT: Die NEOS hatten einen Kompromiss zum Bestellverfahren vorgeschlagen (die Kommission nennt zwei Personen pro Stelle, das Parlament streicht eine, der verbleibende Vorschlag geht an den Bundespräsidenten). Die Grünen lehnten ein neues Verhandlungsangebot ab und verlangten eine Überarbeitung; eine Einigung sei nicht in Sicht. Sporrer sieht Verbesserungspotenzial beim Bestellungsprozess (Gefahr einer 'Pattstellung' zwischen Parlament und Auswahlkommission).",
+      "quelle_titel": "Tiroler Tageszeitung: Sporrer: Verbesserungspotenzial bei Bundesstaatsanwaltschaft",
+      "quelle_url": "https://www.tt.com/artikel/30948892/sporrer-verbesserungspotenzial-bei-bundesstaatsanwaltschaft",
+      "sicherheit": "hoch"
+    },
+    {
+      "datum": "11.12.2026",
+      "aussage": "Fragestunde im Nationalrat (Frage von Markus Tschank, FPÖ): Sporrer räumt offene Punkte ein, vor allem beim Zusammenspiel von Auswahlkommission und Parlament bei der Bestellung; sie sei mit der bisherigen Festlegung nicht zufrieden, Ziel sei ein 'mehrheitsfähiges Konzept'. Sie zeigte sich zuversichtlich, dass eine Lösung 'im Laufe der Legislaturperiode' gelingt. Keine Abstimmung über die Vorlagen im Dezemberplenum.",
+      "quelle_titel": "Nationalrat: Sporrer über Strafmündigkeit, Bundesstaatsanwaltschaft und Entlastung der Justiz (PK1227/11.12.2026)",
+      "quelle_url": "https://www.parlament.gv.at/aktuelles/pk/jahr_2026/pk1227",
+      "sicherheit": "hoch"
+    },
+    {
+      "datum": "11.12.2026",
+      "aussage": "Für den Zeitraum 14. Dezember 2026 bis 8. Jänner 2027 ist keine Plenarsitzung des Nationalrats angekündigt (nur Bundesrat am 16./17.12. und Ausschüsse). Eine Abstimmung im Plenum war damit im Dezember 2026 nach den Plenartagen 9.–11.12. nicht mehr vorgesehen.",
+      "quelle_titel": "Die Parlamentswochen vom 14. Dezember 2026 bis 8. Jänner 2027 (PK1228/11.12.2026)",
+      "quelle_url": "https://www.parlament.gv.at/aktuelles/pk/jahr_2026/pk1228",
+      "sicherheit": "hoch"
+    },
+    {
+      "datum": "13.12.2026",
+      "aussage": "Die ÖVP erklärt die Verhandlungen für gescheitert. ÖVP-Justizsprecher Klaus Fürlinger zur 'Kleinen Zeitung': 'Das Projekt Bundesstaatsanwaltschaft wird nicht weiterverfolgt.' Die Grünen hätten die Zustimmung zum vorliegenden Entwurf ausgeschlossen. Ein NEOS-Kompromiss, der eine Blockade der Bestellung durch das Parlament ausschließen sollte, reichte den Grünen nicht; sie hatten eine komplette Überarbeitung gefordert. Die FPÖ lehnt das Projekt insgesamt ab.",
+      "quelle_titel": "news.ORF.at: Bundesstaatsanwaltschaft: Verhandlungen für ÖVP gescheitert",
+      "quelle_url": "https://orf.at/stories/3450946/",
+      "sicherheit": "hoch"
+    },
+    {
+      "datum": "14.12.2026",
+      "aussage": "Reaktionen: Grünen-Justizsprecherin Alma Zadić wirft der ÖVP vor, keine unabhängige Weisungsspitze zu wollen, nennt die Schuldzuweisung 'billig'; die Grünen seien zu Verhandlungen bereit, wenn die Regierung einen neuen Vorschlag vorlegt. Justizministerin Sporrer (SPÖ) bedauert das Scheitern und hält eine Mehrheit bei gemeinsamer Überarbeitung für möglich. NEOS (Meinl-Reisinger) sehen die Verhandlungen nicht als völlig gescheitert. ÖVP-Klubchef Ernst Gödl und Kanzler Christian Stocker sehen die Verantwortung bei den Grünen. FPÖ-Chef Kickl spricht von einem 'guten Tag für die Demokratie und den Rechtsstaat'.",
+      "quelle_titel": "news.ORF.at: Aus für Bundesstaatsanwaltschaft: Grüne wehren sich gegen Vorwürfe",
+      "quelle_url": "https://orf.at/stories/3450993/",
+      "sicherheit": "hoch"
+    },
+    {
+      "datum": "14.12.2026",
+      "aussage": "APA-Meldung: Die ÖVP hat das Projekt Bundesstaatsanwaltschaft für beendet erklärt; SPÖ und NEOS bedauern das Scheitern und wollen am Projekt festhalten.",
+      "quelle_titel": "trend.at (APA): ÖVP begräbt Bundesstaatsanwaltschaft endgültig",
+      "quelle_url": "https://www.trend.at/news/ovp-begrabt-bundesstaatsanwaltschaft",
+      "sicherheit": "hoch"
+    },
+    {
+      "datum": "14.12.2026",
+      "aussage": "Vorerst bleibt die Justizministerin an der Spitze der staatsanwaltschaftlichen Weisungskette. Strittig blieben die Bestellung der Bundesstaatsanwälte und die parlamentarischen Kontrollrechte; die Grünen verlangen einen neuen Gesetzesentwurf.",
+      "quelle_titel": "Heute: Bundesstaatsanwalt gescheitert – nun tobt wilder Streit",
+      "quelle_url": "https://www.heute.at/s/bundesstaatsanwalt-gescheitert-nun-tobt-wilder-streit-120296712",
+      "sicherheit": "mittel"
+    },
+    {
+      "datum": "15.12.2026",
+      "aussage": "Grünen-Chefin Leonore Gewessler weist im oe24.TV-Interview den Blockadevorwurf zurück ('Das ist ein Blödsinn') und nennt die Schuldzuweisung ein 'billiges politisches Manöver'; die ÖVP habe die Situation genutzt, um etwas abzusagen, was sie nie wollte.",
+      "quelle_titel": "oe24: Gewessler greift Stocker an: 'Billiges politisches Manöver'",
+      "quelle_url": "https://www.oe24.at/a/gewessler-greift-stocker-an-billiges-politisches-manoever-900142024",
+      "sicherheit": "mittel"
+    },
+    {
+      "datum": "22.12.2026",
+      "aussage": "Stand bei Abruf: keine Plenarabstimmung, keine Einigung mit den Grünen, kein neuer Entwurf gefunden. Die Ausschussberichte 806/807 d.B. liegen unverändert im Nationalrat (letzter Schritt 03.12.2026). Nächste Plenarsitzung frühestens nach dem 8. Jänner 2027.",
+      "quelle_titel": "Parlament – Gegenstandsseiten 806 d.B. und 807 d.B.; PK1228/11.12.2026",
+      "quelle_url": "https://www.parlament.gv.at/gegenstand/XXVIII/I/806",
+      "sicherheit": "hoch"
+    }
+  ],
+  "nicht_gefunden": [
+    "Ausdrückliche amtliche Aussage, dass eine Strafanzeige in Österreich gebührenfrei ist. Belegt sind nur: gebührenfreie Anzeigebestätigung für Opfer (§ 80 Abs. 1 StPO), kostenlose Beratung durch externe HSchG-Stellen (§ 21 HSchG), kostenlose Beschwerde bei der Volksanwaltschaft.",
+    "Offizielle Checkliste von Polizei oder Justiz, was in eine Strafanzeige gehört. Gefunden nur: Empfehlung des Europäischen Justizportals (Beweise und Infos zur verdächtigten Person möglichst vollständig), Felder des BAK-Meldeformulars, Abfragen im BKMS (Tatzeit, Tatort, Schadenshöhe laut Broschüre 2016).",
+    "Ob Korruptionsanzeigen online bei der Polizei erstattet werden können (Online-Anzeige): nicht geprüft bzw. nicht gefunden.",
+    "Aktuelle Angaben zur Bearbeitung im WKStA-BKMS (Zahl der Bearbeiter, Rückmeldefristen, Zahlen 2025/2026): nur Stand Juli 2016 gefunden.",
+    "Inhalt der .Loupe-Plattform des BAK: Die Seite lädt nur mit JavaScript; Funktionsweise nur laut BAK-FAQ belegt.",
+    "Ausdrückliche Aussage der Volksanwaltschaft, dass sie keine Strafanzeigen entgegennimmt oder an die Staatsanwaltschaft weiterleitet.",
+    "Rechnungshof: ob Hinweise auch außerhalb der Sommerkampagne angenommen werden, Termin der nächsten Kampagne, Möglichkeit anonymer Hinweise.",
+    "Europäische Staatsanwaltschaft: Meldeweg (Formular) – auf oesterreich.gv.at nicht beschrieben, EPPO-Website nicht gelesen.",
+    "Ergebnis der im HSchG vorgesehenen Evaluierung 2026 (§ 28 Abs. 3 HSchG).",
+    "Eigene Seite von Polizei/BMI mit Hinweisen zur Strafanzeige wegen Korruption: nicht gefunden.",
+    "Bundesstaatsanwaltschaft: keine Plenarabstimmung, keine Einigung mit den Grünen, keine formelle Zurückziehung der Regierungsvorlagen und kein neuer Entwurf gefunden; keine weiteren Ereignisse zwischen 16. und 22.12.2026 gefunden.",
+    "Bundesstaatsanwaltschaft: Originalinterview Fürlinger in der 'Kleinen Zeitung' nicht gelesen (nur Wiedergabe durch ORF/APA, Heute).",
+    "Bundesstaatsanwaltschaft: Datum des derStandard-Artikels zum NEOS-Kompromiss (story/3000000353495) im Text nicht lesbar (Bildpfad deutet auf 10.12.2026); derStandard-Hintergrund 'Wie die Justizreform an der ÖVP zerschellte' wegen Paywall nur teilweise lesbar.",
+    "Bundesstaatsanwaltschaft: Bedeutung des Status 'Beschlossen' auf den Gegenstandsseiten 731/732 d.B. (kein Plenarschritt verzeichnet) nicht geklärt.",
+    "Bundesstaatsanwaltschaft: Reaktion der Initiatorinnen und Initiatoren des Rechtsstaat- & Antikorruptionsvolksbegehrens auf das Scheitern im Dezember 2026."
+  ]
+}

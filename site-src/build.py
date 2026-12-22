@@ -927,6 +927,7 @@ def build_themen():
     def quelle(titel, url):
         return f'<a href="{e(url)}" rel="noopener">{e(titel)}</a>' if url else e(titel)
     for t in THEMENSEITEN:
+        stand = t.get("stand", THEMEN_STAND)
         dem = ""
         for fid in sorted(t["forderungen"], key=lambda x: [int(n) for n in x.split(".")]):
             if fid not in alle: continue
@@ -949,7 +950,7 @@ def build_themen():
         andere = " · ".join(f'<a href="themen/{x["slug"]}.html">{e(x["kurz"])}</a>' for x in THEMENSEITEN if x["slug"] != t["slug"])
         body = page_hero("Thema", e(t["titel"]), e(t["einleitung"])) + f'''
 <section class="band"><div class="wrap"><article class="article">
- <p class="small muted">Stand: {datum(THEMEN_STAND)} · Zusammenstellung dieses inoffiziellen Archivs aus öffentlichen Quellen, keine Stellungnahme der Initiatoren.</p>
+ <p class="small muted">Stand: {datum(stand)} · Zusammenstellung dieses inoffiziellen Archivs aus öffentlichen Quellen, keine Stellungnahme der Initiatoren.</p>
  <h2>Was seit 2021 passiert ist</h2>
  <ol class="timeline thema-zeit">{zeit}</ol>
  {regel}
@@ -965,19 +966,42 @@ def build_themen():
 </article></div></section>'''
         body = body.replace('href="themen/', 'href="').replace('href="forderung/', 'href="../forderung/').replace('href="parteien.html', 'href="../parteien.html').replace('href="ergebnis.html', 'href="../ergebnis.html').replace('href="impressum.html', 'href="../impressum.html').replace('href="themen.html', 'href="../themen.html')
         art = {"@type": "Article", "headline": t["seo_titel"], "description": t["beschreibung"], "inLanguage": "de-AT",
-               "dateModified": THEMEN_STAND, "datePublished": "2026-12-05", "about": t["titel"],
+               "dateModified": stand, "datePublished": "2026-12-05", "about": t["titel"],
                "author": {"@type": "Organization", "name": "Antikorruptionsbegehren-Archiv (inoffiziell)", "url": SITE_URL},
                "citation": sorted({x[3] for x in t["fakten"] if x[3]})}
-        page(f'themen/{t["slug"]}.html', t["seo_titel"], body, t["beschreibung"], "themen.html", jsonld=[art], og_type="article", lastmod=THEMEN_STAND, priority="0.8")
+        page(f'themen/{t["slug"]}.html', t["seo_titel"], body, t["beschreibung"], "themen.html", jsonld=[art], og_type="article", lastmod=stand, priority="0.8")
     # Übersicht
     karten = "".join(f'''<a class="card" href="themen/{t["slug"]}.html"><div class="card-body"><span class="eyebrow">{len(t["forderungen"])} Forderungen</span><h3>{e(t["titel"])}</h3><p>{e(t["beschreibung"])}</p><span class="arrow-link">Zum Thema {icon("arrow-right")}</span></div></a>''' for t in THEMENSEITEN)
     body = page_hero("Themen", "Was gefordert wurde – und was seither passiert ist",
                      "Die großen Dauerthemen des Volksbegehrens, verknüpft mit dem, was Parlament und Regierung seit 2021 beschlossen, geplant oder liegen gelassen haben. Jede Aussage mit Quelle.") + f'''
 <section class="band"><div class="wrap"><div class="cards">{karten}</div>
+<p style="margin-top:24px"><strong>Sie wissen von einem Fall?</strong> <a href="korruption-melden.html">Korruption melden: wo und wie, auch anonym</a></p>
 <p class="small muted" style="margin-top:24px">Stand: {datum(THEMEN_STAND)}. Zusammenstellung dieses inoffiziellen Archivs, keine Stellungnahme der Initiatoren.</p></div></section>'''
     page("themen.html", "Themen: Informationsfreiheit, Bundesstaatsanwaltschaft, Lobbying & mehr", body,
          "Informationsfreiheit, Parteienfinanzierung, Bundesstaatsanwaltschaft, Inseratenkorruption, Postenschacher, Lobbying: Forderungen des Antikorruptionsvolksbegehrens und der Stand 2026.",
          "themen.html", lastmod=THEMEN_STAND, priority="0.8")
+
+def build_korruption_melden():
+    """Ratgeberseite: offizielle Stellen zum Melden von Korruption (data/korruption_melden.json, jede Aussage mit Quelle)."""
+    p = DATA / "korruption_melden.json"
+    if not p.exists(): return
+    d = json.loads(p.read_text(encoding="utf-8"))
+    q = lambda l: ", ".join(f'<a href="{e(u)}" rel="noopener">{e(t)}</a>' for t, u in l)
+    stellen = "".join(f'''<li class="thema-forderung"><h3>{e(x["name"])}</h3><p class="muted">{e(x["wann"])}</p><p>{e(x["text"])}</p>
+<p><a class="btn" href="{e(x["link"][1])}" rel="noopener">{e(x["link"][0])} {icon("arrow-right")}</a></p><p class="small muted">Quelle: {q(x["quellen"])}</p></li>''' for x in d["stellen"])
+    teile = "".join(f'<h2 style="margin-top:36px">{e(a["titel"])}</h2><ul class="thema-liste">' + "".join(f'<li>{e(t)} <span class="small muted">– {q([(qt, qu)])}</span></li>' for t, qt, qu in a["punkte"]) + "</ul>" for a in d["abschnitte"])
+    body = page_hero("Ratgeber", e(d["titel"]), e(d["einleitung"])) + f'''
+<section class="band"><div class="wrap"><article class="article">
+ <div class="callout"><h3>Dieses Archiv nimmt keine Meldungen entgegen</h3><p>Bitte schicken Sie Hinweise nur an die offiziellen Stellen unten. Wir sind ein privates, inoffizielles Archiv und keine Behörde.</p></div>
+ <h2>Welche Stelle passt?</h2>
+ <ul class="thema-forderungen">{stellen}</ul>
+ {teile}
+ <div class="source-box"><p><strong>Stand: {datum(d["stand"])}.</strong> Allgemeine Information aus öffentlichen Quellen, keine Rechtsberatung. Zuständigkeiten und Kontakte können sich ändern; es gilt, was die verlinkte Stelle angibt.</p></div>
+ <p style="margin-top:28px"><strong>Passend dazu:</strong> <a href="themen.html">Was seit 2021 gegen Korruption passiert ist</a> · <a href="beitrag/kritik-an-umsetzung-der-eu-whistleblower-richtlinie.html">Kritik des Volksbegehrens am Schutz für Hinweisgeber (2021)</a></p>
+</article></div></section>'''
+    art = {"@type": "Article", "headline": d["seo_titel"], "description": d["beschreibung"], "inLanguage": "de-AT", "dateModified": d["stand"], "datePublished": d["stand"],
+           "author": {"@type": "Organization", "name": "Antikorruptionsbegehren-Archiv (inoffiziell)", "url": SITE_URL}}
+    page("korruption-melden.html", d["seo_titel"], body, d["beschreibung"], "themen.html", jsonld=[art], og_type="article", lastmod=d["stand"], priority="0.8")
 
 def build_seo_files():
     # Daten
@@ -1187,7 +1211,7 @@ def main():
     (OUT / ".nojekyll").write_text("")
     build_index(); build_forderungen(); build_parteien(); build_chronik(); build_presse()
     build_beitraege(); build_material()
-    build_menschen(); build_ergebnis(); build_ueber(); build_forderung_pages(); build_themen(); build_impressum(); build_404()
+    build_menschen(); build_ergebnis(); build_ueber(); build_forderung_pages(); build_themen(); build_korruption_melden(); build_impressum(); build_404()
     build_seo_files()
     pruefe_kontakte()
     n = len(list(OUT.rglob("*.html")))
