@@ -99,6 +99,18 @@ def zaehler():
     return (f'<script>if(location.hostname==="{CNAME}"){{new Image().src="{u}/z.gif?s={CNAME}&p="+encodeURIComponent(location.pathname)+"&r="+encodeURIComponent(document.referrer);'
             f'var z=document.createElement("script");z.src="{u}/z.js";z.dataset.endpoint="{u}/z";document.body.appendChild(z)}}</script>\n')
 
+# Die Domain antikorruptionsbegehren.at gehört seit Ende 2025 einer fremden Firma (WHOIS: Bigfish Partners, Hongkong).
+# Links aus den Originaltexten dorthin führen wir deshalb auf die Archivkopie bzw. auf unsere eigene PDF-Kopie um.
+ALTE_DOMAIN_LOKAL = {"Appell_Erkla": "oeffentlicher-appell-2021-12.pdf", "Urgenz_Oeffentlicher_Appell": "urgenz-appell-2022-04.pdf"}
+def alte_domain_umleiten(doc, r):
+    def ziel(m):
+        u = html.unescape(m.group(1))
+        if "bit.ly/antikorruptionsbegehren" in u: u = "https://antikorruptionsbegehren.at/"
+        for teil, datei in ALTE_DOMAIN_LOKAL.items():
+            if teil in u: return f'href="{r}assets/dokumente/{datei}" title="Kopie in diesem Archiv; die ursprüngliche Adresse gehört heute jemand anderem"'
+        return f'href="{e("https://web.archive.org/web/2023/" + u)}" title="Archivkopie; die ursprüngliche Adresse gehört heute jemand anderem"'
+    return re.sub(r'href="(https?://(?:(?:www\.)?antikorruptionsbegehren\.at|bit\.ly/antikorruptionsbegehren)[^"]*)"', ziel, doc)
+
 def page(path, title, body, desc, current=None, jsonld=None, og_type="website", lastmod=None, priority="0.6", noindex=False):
     depth = path.count("/")
     r = "../" * depth
@@ -184,7 +196,7 @@ def page(path, title, body, desc, current=None, jsonld=None, og_type="website", 
 '''
     out = OUT / path
     out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(doc, encoding="utf-8")
+    out.write_text(alte_domain_umleiten(doc, r), encoding="utf-8")
 
 def page_hero(eyebrow, h1, lead):
     return f'<section class="page-hero"><div class="wrap"><span class="eyebrow">{eyebrow}</span><h1>{h1}</h1><p class="lead">{lead}</p></div></section>'
