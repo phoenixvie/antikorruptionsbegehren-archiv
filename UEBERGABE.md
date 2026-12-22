@@ -30,8 +30,8 @@ Veröffentlichen allgemein: Änderung auf `main`, `python3 site-src/build.py`, p
 
 ## Vorarbeit für die nächsten Monate (nach Nutzen)
 1. Erledigt 22.12.2026: Korrekturen und neue Seite veröffentlicht, an IndexNow gemeldet.
-2. Google: Sitemap neu einreichen, Themenseiten zur Indexierung anmelden (nur der Eigentümer, Search Console). Am 20.12. kannte
-   Google keine der sechs Themenseiten.
+2. Erledigt 22.12.2026: Sitemap neu eingereicht, Themenseiten und „Korruption melden“ bei Google beantragt, Bing vorhanden, SPF und
+   DMARC bei INWX gesetzt (die Domain verschickt keine E-Mails). Mitte Jänner prüfen, ob Google die Seiten aufgenommen hat.
 3. Verweise von außen: Initiatoren über das Archiv informieren. Wikipedia bringt wenig: Die zwei Artikel mit Links zur alten Domain
    haben sie schon als „offline“ markiert (geprüft 22.12.).
 4. Themenseiten alle zwei Monate gegen die Quellen prüfen; Bundesstaatsanwaltschaft nach jeder Plenarwoche (nächste ab Jänner 2027).
