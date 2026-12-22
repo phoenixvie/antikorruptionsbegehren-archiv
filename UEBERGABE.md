@@ -18,7 +18,7 @@ Zugangsdaten, keine privaten Angaben hier ablegen.
 - Verfahren immer mit Stand und Rechtskraft nennen, Unschuldsvermutung beachten.
 - Die Domain antikorruptionsbegehren.at betreibt heute offenbar jemand anderer: nie direkt dorthin verlinken, keine Mails dorthin.
 
-## Zweig `vorarbeit-2026-12` (nicht live, wartet auf das Ja des Eigentümers)
+## Live seit 22.12.2026 (Ja des Eigentümers: „Alles live stellen“)
 1. Links aus Originaltexten zur alten Domain führen auf die Archivkopie oder die eigenen PDF-Dateien.
 2. Warnhinweis bei „Freiwillige vor!“: alte Kontaktadresse nicht mehr verwenden.
 3. Themenseite Bundesstaatsanwaltschaft auf den Stand 22.12.2026 gebracht (ÖVP erklärte das Projekt am 13.12. für beendet).
@@ -26,10 +26,10 @@ Zugangsdaten, keine privaten Angaben hier ablegen.
    `data/entwuerfe/gegenpruefung-themen-2026-12.json`). Mehrere Quellen je Aussage sind jetzt möglich: `[…, Titel, Adresse, Titel, Adresse]`.
 5. Neue Seite `korruption-melden.html` (Daten: `data/korruption_melden.json`).
 
-Veröffentlichen: Zweig in `main` übernehmen, `python3 site-src/build.py`, pushen, danach `tools/indexnow.py themen korruption-melden`.
+Veröffentlichen allgemein: Änderung auf `main`, `python3 site-src/build.py`, pushen, danach `tools/indexnow.py <filter>`.
 
 ## Vorarbeit für die nächsten Monate (nach Nutzen)
-1. Zweig veröffentlichen (live stehen drei falsche und mehrere veraltete Angaben auf den Themenseiten).
+1. Erledigt 22.12.2026: Korrekturen und neue Seite veröffentlicht, an IndexNow gemeldet.
 2. Google: Sitemap neu einreichen, Themenseiten zur Indexierung anmelden (nur der Eigentümer, Search Console). Am 20.12. kannte
    Google keine der sechs Themenseiten.
 3. Verweise von außen: Initiatoren über das Archiv informieren. Wikipedia bringt wenig: Die zwei Artikel mit Links zur alten Domain
