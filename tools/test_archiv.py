@@ -115,6 +115,13 @@ class Archiv(unittest.TestCase):
         code, aus = lauf(self.d, "tools/daten_pruefen.py")
         self.assertEqual(code, 1); self.assertIn("Quelle fehlt", aus); self.assertIn("9.9", aus); self.assertIn("27.8.2021", aus)
 
+    def test_meldeseite_zaehlt_keine_klicks(self):
+        code, aus = lauf(self.d, "site-src/build.py")
+        self.assertEqual(code, 0, aus)
+        s = (self.d / "docs/korruption-melden.html").read_text(encoding="utf-8")
+        self.assertIn("/z.gif?", s); self.assertNotIn("/z.js", s)
+        self.assertIn("/z.js", (self.d / "docs/index.html").read_text(encoding="utf-8"))
+
     def test_chronik_filter_nur_auf_knoepfen(self):
         self.assertIn('$$("button[data-kind]")', (ROOT / "site-src/assets/site.js").read_text(encoding="utf-8"))
 

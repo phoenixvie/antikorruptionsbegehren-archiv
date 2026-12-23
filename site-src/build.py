@@ -95,13 +95,18 @@ def pct(x):
 NAV = [("forderungen.html", "Forderungen"), ("themen.html", "Themen"), ("parteien.html", "Parteien"), ("chronik.html", "Chronik"),
        ("menschen.html", "Menschen"), ("ergebnis.html", "Bilanz"), ("material.html", "Dokumente"), ("ueber.html", "Über")]
 
-def zaehler():
+# Hier wird nur der Seitenaufruf gezählt: keine Klicks (etwa auf Meldestellen), keine Lesezeit. Wer etwas melden will, soll sich sicher fühlen.
+NUR_AUFRUFE = {"korruption-melden.html"}
+
+def zaehler(path):
     """Anonyme Besucherzählung über den eigenen Statistik-Server (ohne Cookies, ohne gespeicherte
     IP-Adressen). Läuft nur auf der echten Domain, nicht lokal und nicht in Vorschauen."""
     if not STATISTIK or not CNAME: return ""
     u = STATISTIK.rstrip("/")
+    skript = "" if path in NUR_AUFRUFE else (
+            f'var z=document.createElement("script");z.src="{u}/z.js";z.dataset.endpoint="{u}/z";document.body.appendChild(z)')
     return (f'<script>if(location.hostname==="{CNAME}"){{new Image().src="{u}/z.gif?s={CNAME}&p="+encodeURIComponent(location.pathname)+"&r="+encodeURIComponent(document.referrer);'
-            f'var z=document.createElement("script");z.src="{u}/z.js";z.dataset.endpoint="{u}/z";document.body.appendChild(z)}}</script>\n')
+            f'{skript}}}</script>\n')
 
 # Die Domain antikorruptionsbegehren.at betreibt seit Ende 2025 offenbar jemand anderer (Inhaber laut WHOIS nicht offengelegt;
 # technischer Kontakt: Bigfish Partners, Hongkong; Zertifikate seit Dezember 2025 über Cloudflare).
@@ -210,7 +215,7 @@ def page(path, title, body, desc, current=None, jsonld=None, og_type="website", 
  </div>
 </footer>
 <script src="{r}assets/site.js" defer></script>
-{zaehler()}</body>
+{zaehler(path)}</body>
 </html>
 '''
     out = OUT / path
