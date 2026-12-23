@@ -184,7 +184,7 @@ def page(path, title, body, desc, current=None, jsonld=None, og_type="website", 
 <div class="archive-bar"><div class="wrap">{icon("archive")}<span>Inoffizielles Archiv des Rechtsstaat &amp; Anti-Korruptionsvolksbegehrens (2021–2023) · <a href="{r}ueber.html">Mehr dazu</a></span></div></div>
 <header class="site-head">
  <div class="wrap">
-  <a class="brand" href="{r}index.html">{LOGO}<span class="brand-text">Antikorruptions&shy;begehren<span>ARCHIV 2021–2023</span></span></a>
+  <a class="brand" href="{r or "./"}">{LOGO}<span class="brand-text">Antikorruptions&shy;begehren<span>ARCHIV 2021–2023</span></span></a>
   <button class="nav-toggle" aria-expanded="false" aria-controls="nav">{icon("menu")}<span>Menü</span></button>
   <nav class="nav" id="nav" aria-label="Hauptnavigation">{nav}</nav>
  </div>
@@ -197,7 +197,7 @@ def page(path, title, body, desc, current=None, jsonld=None, og_type="website", 
  <div class="wrap">
   <div class="foot-grid">
    <div>
-    <a class="brand" href="{r}index.html">{LOGO}<span class="brand-text">Antikorruptions&shy;begehren<span>ARCHIV 2021–2023</span></span></a>
+    <a class="brand" href="{r or "./"}">{LOGO}<span class="brand-text">Antikorruptions&shy;begehren<span>ARCHIV 2021–2023</span></span></a>
     <p class="foot-claim">72 Forderungen. 307.629 Unterschriften.<br>Damit sie nicht verloren gehen.</p>
     <p class="small muted" style="margin-top:10px">Ein Projekt von <a href="{r}impressum.html">Betreiber: siehe Impressum</a></p>
    </div>
@@ -1170,7 +1170,7 @@ def build_impressum():
     gc_text = """  <h3>Anonyme Besucherzählung (eigener Statistik-Server)</h3>
   <p>Um zu sehen, welche Seiten wie oft gelesen werden, zählt diese Website Seitenaufrufe auf einem eigenen Statistik-Server (statistik.startit.at). Er wird im Auftrag des Betreibers von der Akenes SA (Exoscale), Lausanne, Schweiz, in ihrem Rechenzentrum in Wien betrieben.</p>
   <p>Beim Laden einer Seite ruft dein Browser eine Zähladresse dieses Servers auf und lädt von dort ein kleines Skript. Dabei werden übermittelt: die aufgerufene Adresse, die verweisende Seite, die Browserkennung, deine IP-Adresse sowie technische Merkmale der Anfrage (etwa ob eine Browsersprache angegeben ist), um automatisierte Zugriffe zu erkennen. Von diesen Merkmalen wird nur das Ergebnis („Mensch“ oder Art des Automaten) gespeichert. Die IP-Adresse und die vollständige Browserkennung werden nicht gespeichert. Sie werden nur im Arbeitsspeicher verwendet, um Besuche eines Tages einmal zu zählen; dafür wird ein täglich wechselnder Zufallswert verwendet, sodass niemand über Tage hinweg wiedererkannt werden kann. Gespeichert werden ausschließlich zusammengefasste Tageszahlen (Seite, Art der Herkunft, Gerätetyp). Es werden keine Cookies gesetzt und nichts in deinem Browser gespeichert.</p>
-  <p>Zusätzlich wird gezählt, ob das Erklärvideo gestartet, welche Dokumente heruntergeladen und welche externen Websites über Links besucht werden (nur die Ziel-Website).</p>
+  <p>Zusätzlich wird gezählt, ob das Erklärvideo gestartet, welche Dokumente heruntergeladen und welche externen Websites über Links besucht werden (nur die Ziel-Website). Ausgenommen ist die Seite „Korruption melden“: Dort wird nur der Seitenaufruf gezählt, keine Klicks und keine Lesezeit.</p>
   <p>Beim Verlassen einer Seite übermittelt dein Browser außerdem, wie lange die Seite sichtbar war (aktive Lesezeit), wie weit du nach unten gescrollt hast (in Stufen von 25 %) und grob eingeordnete Ladezeit-Werte (gut, mittel oder schlecht). Daraus werden nur Tageszahlen je Seite berechnet, zum Beispiel die durchschnittliche Lesezeit und die Seite, auf der Besuche enden. Diese Angaben werden keiner Person zugeordnet.</p>
   <p>Rechtsgrundlage ist das berechtigte Interesse, die Reichweite des Archivs zu verstehen und es zu verbessern (Art. 6 Abs. 1 lit. f DSGVO). Du kannst widersprechen, indem du JavaScript abschaltest oder statistik.startit.at mit einem Inhaltsblocker sperrst; die Website funktioniert dann unverändert.</p>
 """ if STATISTIK else ""
