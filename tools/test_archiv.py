@@ -91,6 +91,15 @@ class Archiv(unittest.TestCase):
         self.assertEqual(json.loads(k.saeubern('"a\\nerika.beispiel@example.org\\nb"', werte)), "a\n[Kontakt entfernt]\nb", "JSON bleibt gültig")
         self.assertEqual(k.saeubern("Tel. +43-664-1234567, 0043 664 7654321, x@example.org", werte), "Tel. [Kontakt entfernt], 0043 664 7654321, x@example.org")
 
+    def test_daten_sind_sauber(self):
+        code, aus = lauf(self.d, "tools/daten_pruefen.py")
+        self.assertEqual(code, 0, aus)
+        def f(x): x["fakten"][0] = x["fakten"][0][:2]; x["offen"][0][0] += " (Forderung 9.9)"
+        self.aendere("data/themen/lobbying.json", f)
+        self.aendere("data/presse.json", lambda x: x[0].update(datum="27.8.2021"))
+        code, aus = lauf(self.d, "tools/daten_pruefen.py")
+        self.assertEqual(code, 1); self.assertIn("Quelle fehlt", aus); self.assertIn("9.9", aus); self.assertIn("27.8.2021", aus)
+
     def test_chronik_filter_nur_auf_knoepfen(self):
         self.assertIn('$$("button[data-kind]")', (ROOT / "site-src/assets/site.js").read_text(encoding="utf-8"))
 
