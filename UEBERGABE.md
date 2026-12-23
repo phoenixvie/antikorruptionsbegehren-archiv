@@ -30,9 +30,11 @@ Zugangsdaten, keine privaten Angaben hier ablegen.
 
 Veröffentlichen allgemein: Änderung auf `main`, `python3 site-src/build.py`, pushen, danach `tools/indexnow.py <filter>`.
 
-## Zweig `verbesserung-2026-12-23` (nicht live, Ja des Eigentümers nötig)
+## Live seit 23.12.2026 (Freigabe Punkt 16, domain-portfolio `docs/urlaub/FREIGABEN_2026-12-23.md`; in der Archiv-Sitzung bestätigt: „Beides umsetzen“)
 Seitentitel und Beschreibungen passen in die Google-Vorschau (Test in `tools/test_archiv.py`), 72 Kurztitel des Archivs
-(`data/forderungen_kurztitel.json`), Verweise auf „Korruption melden“ von Startseite, Themenseiten und Forderung 4.16.
+(`data/forderungen_kurztitel.json`), Verweise auf „Korruption melden“ von Startseite, Themenseiten und Forderung 4.16, Startseite nur unter `/` verlinkt.
+Berichtigt: Der Datenschutztext nennt jetzt die Ausnahme für „Korruption melden“ (nur Seitenaufruf; Beleg: `NUR_AUFRUFE` in `site-src/build.py`).
+Monatliche Prüfung der Themenseiten ab Februar 2027 (geplante Aufgabe, Skill `themenseiten-pruefen`); Inhalte ändern nur mit Ja des Eigentümers.
 
 ## Vorarbeit für die nächsten Monate (nach Nutzen)
 1. Erledigt 22.12.2026: Korrekturen und neue Seite veröffentlicht, an IndexNow gemeldet.
