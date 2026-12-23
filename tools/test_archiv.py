@@ -91,7 +91,6 @@ class Archiv(unittest.TestCase):
         self.assertEqual(json.loads(k.saeubern('"a\\nerika.beispiel@example.org\\nb"', werte)), "a\n[Kontakt entfernt]\nb", "JSON bleibt gültig")
         self.assertEqual(k.saeubern("Tel. +43-664-1234567, 0043 664 7654321, x@example.org", werte), "Tel. [Kontakt entfernt], 0043 664 7654321, x@example.org")
 
-<<<<<<< HEAD
     def test_titel_und_beschreibungen_passen_in_die_google_vorschau(self):
         code, aus = lauf(self.d, "site-src/build.py")
         self.assertEqual(code, 0, aus)
@@ -106,7 +105,7 @@ class Archiv(unittest.TestCase):
                 self.assertLessEqual(len(w), n, f"{p.name}: {w}")
                 if n == 64: titel.setdefault(w, []).append(p.name)
         self.assertEqual({t: f for t, f in titel.items() if len(f) > 1}, {}, "jeder Titel nur einmal")
-=======
+
     def test_daten_sind_sauber(self):
         code, aus = lauf(self.d, "tools/daten_pruefen.py")
         self.assertEqual(code, 0, aus)
@@ -115,7 +114,6 @@ class Archiv(unittest.TestCase):
         self.aendere("data/presse.json", lambda x: x[0].update(datum="27.8.2021"))
         code, aus = lauf(self.d, "tools/daten_pruefen.py")
         self.assertEqual(code, 1); self.assertIn("Quelle fehlt", aus); self.assertIn("9.9", aus); self.assertIn("27.8.2021", aus)
->>>>>>> main
 
     def test_chronik_filter_nur_auf_knoepfen(self):
         self.assertIn('$$("button[data-kind]")', (ROOT / "site-src/assets/site.js").read_text(encoding="utf-8"))
