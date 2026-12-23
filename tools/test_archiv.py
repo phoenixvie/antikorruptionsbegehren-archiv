@@ -2,7 +2,7 @@
 
 Alle Kontaktangaben hier sind erfunden.
 """
-import contextlib, importlib.util, io, json, pathlib, shutil, subprocess, sys, tempfile, unittest
+import contextlib, html, importlib.util, io, json, pathlib, re, shutil, subprocess, sys, tempfile, unittest
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 
@@ -90,6 +90,21 @@ class Archiv(unittest.TestCase):
         werte = {k.pruefwert("erika.beispiel@example.org"), k.pruefwert("+43 664 1234567")}
         self.assertEqual(json.loads(k.saeubern('"a\\nerika.beispiel@example.org\\nb"', werte)), "a\n[Kontakt entfernt]\nb", "JSON bleibt gültig")
         self.assertEqual(k.saeubern("Tel. +43-664-1234567, 0043 664 7654321, x@example.org", werte), "Tel. [Kontakt entfernt], 0043 664 7654321, x@example.org")
+
+    def test_titel_und_beschreibungen_passen_in_die_google_vorschau(self):
+        code, aus = lauf(self.d, "site-src/build.py")
+        self.assertEqual(code, 0, aus)
+        titel = {}
+        for p in (self.d / "docs").rglob("*.html"):
+            s = p.read_text(encoding="utf-8")
+            if "http-equiv" in s and "refresh" in s: continue
+            for muster, n in ((r"<title>(.*?)</title>", 64), (r'<meta name="description" content="(.*?)"', 158)):
+                m = re.search(muster, s, re.S)
+                if not m: continue
+                w = html.unescape(m.group(1))
+                self.assertLessEqual(len(w), n, f"{p.name}: {w}")
+                if n == 64: titel.setdefault(w, []).append(p.name)
+        self.assertEqual({t: f for t, f in titel.items() if len(f) > 1}, {}, "jeder Titel nur einmal")
 
     def test_chronik_filter_nur_auf_knoepfen(self):
         self.assertIn('$$("button[data-kind]")', (ROOT / "site-src/assets/site.js").read_text(encoding="utf-8"))

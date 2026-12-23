@@ -25,6 +25,7 @@ TERMINE = _load("termine", [])
 UNTERST = _load("unterstuetzer", [])
 NEOS = _load("neos_antwort", None)
 MATRIX = _load("parteien_matrix", None)
+KURZTITEL = _load("forderungen_kurztitel", {})  # Überschriften des Archivs, nicht Teil des Volksbegehrens
 HINWEISE = {k: v for k, v in _load("archiv_hinweise", {}).items() if not k.startswith("_")}
 MX = {r["id"]: r for r in MATRIX["forderungen"]} if MATRIX else {}
 POS_CLS = {"Ja": "ja", "o/mV": "omv", "Nein": "nein"}
@@ -115,11 +116,25 @@ def alte_domain_umleiten(doc, r):
         return f'href="{e("https://web.archive.org/web/2023/" + u)}" title="Archivkopie; die ursprüngliche Adresse betreibt heute offenbar jemand anderer"'
     return re.sub(r'href="(https?://(?:(?:www\.)?antikorruptionsbegehren\.at|bit\.ly/antikorruptionsbegehren)[^"]*)"', ziel, doc)
 
+def kuerzen(text, n):
+    """Kürzt an einer Wortgrenze auf höchstens n Zeichen (Google schneidet längere Titel und Beschreibungen ab)."""
+    text = " ".join(text.split())
+    if len(text) <= n: return text
+    satz = max(text.rfind(z, 0, n) for z in (". ", "! ", "? "))
+    if satz >= n * 0.6: return text[:satz + 1]
+    return text[:n - 1].rsplit(" ", 1)[0].rstrip(" ,;:–-") + " …"
+
+def kopf_titel(title):
+    """Titel für Suchmaschinen: mit Namen des Archivs, solange er unter 63 Zeichen bleibt."""
+    lang = f"{title} | {SITE}"
+    return lang if len(lang) <= 62 else kuerzen(title, 62)
+
 def page(path, title, body, desc, current=None, jsonld=None, og_type="website", lastmod=None, priority="0.6", noindex=False):
     depth = path.count("/")
     r = "../" * depth
     nav = "".join(f'<a href="{r}{h}"{" aria-current=page" if h == current else ""}>{t}</a>' for h, t in NAV)
-    full_title = f"{title} | {SITE}" if title else f"{SITE}: Rechtsstaat & Anti-Korruptionsvolksbegehren 2021–2023"
+    desc = kuerzen(desc, 158)
+    full_title = kopf_titel(title) if title else "Antikorruptionsvolksbegehren Österreich: das Archiv 2021–2023"
     url = SITE_URL + ("" if path == "index.html" else path)
     crumbs = [{"@type": "ListItem", "position": 1, "name": "Start", "item": SITE_URL}]
     if path != "index.html" and title:
@@ -436,6 +451,7 @@ def build_index():
  <div class="wrap">
   <div class="section-head"><div><span class="eyebrow">Stand Dezember 2026</span><h2>Was ist seit 2021 passiert?</h2><p>Die großen Themen des Volksbegehrens – mit Gesetzen, Entwürfen und offenen Punkten bis heute, jede Aussage mit Quelle.</p></div><a class="arrow-link" href="themen.html">Alle Themen {icon("arrow-right")}</a></div>
   <div class="cards">{"".join(f'<a class="card" href="themen/{t["slug"]}.html"><div class="card-body"><h3>{e(t["titel"])}</h3><p>{e(t["einleitung"][:150].rsplit(" ", 1)[0])} …</p><span class="arrow-link">Zum Thema {icon("arrow-right")}</span></div></a>' for t in THEMENSEITEN)}</div>
+  <p style="margin-top:32px"><strong>Sie wissen von einem Fall?</strong> <a class="arrow-link" href="korruption-melden.html">Korruption melden: wo und wie {icon("arrow-right")}</a></p>
  </div>
 </section>
 
@@ -551,7 +567,7 @@ def build_parteien():
           "distribution": [{"@type": "DataDownload", "encodingFormat": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet", "contentUrl": SITE_URL + "assets/dokumente/parteien-check-2021.xlsx"},
                            {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": SITE_URL + "daten/parteien-check-2021.csv"},
                            {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": SITE_URL + "daten/parteien_matrix.json"}]}
-    page("parteien.html", "Parteien-Check 2021: ÖVP, SPÖ, FPÖ, Grüne und NEOS zu den 72 Forderungen", body, "Wie ÖVP, SPÖ, FPÖ, Grüne und NEOS 2021 zu jeder der 72 Forderungen des Antikorruptionsvolksbegehrens standen: SPÖ 97,2 %, NEOS 94,4 %, Grüne 89,6 %, FPÖ 71,5 %, ÖVP 51,4 %. Mit Excel-Download.", "parteien.html", jsonld=[ds], priority="0.9")
+    page("parteien.html", "Parteien-Check 2021: Wer war für welche Antikorruptions-Regel?", body, "Wie ÖVP, SPÖ, FPÖ, Grüne und NEOS 2021 zu jeder der 72 Forderungen des Antikorruptionsvolksbegehrens standen: SPÖ 97,2 %, NEOS 94,4 %, Grüne 89,6 %, FPÖ 71,5 %, ÖVP 51,4 %. Mit Excel-Download.", "parteien.html", jsonld=[ds], priority="0.9")
 
 def matrix_block():
     if not MATRIX: return ""
@@ -810,7 +826,7 @@ def build_menschen():
     personen_ld = {"@type": "ItemList", "name": "Proponent:innen und Unterstützer:innen des Rechtsstaat & Antikorruptionsvolksbegehrens",
         "itemListElement": [{"@type": "ListItem", "position": i + 1, "item": {"@type": "Person", "name": n, "description": f, "url": SITE_URL + "menschen.html#" + pslug(n)}}
                             for i, (n, f) in enumerate([(vollname(x), x["funktion"]) for x in pr["personen"]] + [(u["name"], u["funktion"]) for u in UNTERST])]}
-    page("menschen.html", "Proponent:innen und Unterstützer:innen des Antikorruptionsvolksbegehrens", body, "Wer hinter dem Antikorruptionsvolksbegehren stand: Irmgard Griss, Heinz Mayer, Franz Fiedler, Walter Geyer, Martin Kreutner, Heide Schmidt und weitere Proponent:innen sowie 53 bekannte Unterstützer:innen.", "menschen.html", jsonld=[personen_ld])
+    page("menschen.html", "Menschen hinter dem Antikorruptionsvolksbegehren", body, "Wer hinter dem Antikorruptionsvolksbegehren stand: Irmgard Griss, Heinz Mayer, Franz Fiedler, Walter Geyer, Martin Kreutner, Heide Schmidt und weitere Proponent:innen sowie 53 bekannte Unterstützer:innen.", "menschen.html", jsonld=[personen_ld])
 
 # ---------------------------------------------------------------- Ergebnis & Bilanz
 def build_ergebnis():
@@ -859,7 +875,7 @@ def build_ergebnis():
  </div>
  <p class="muted small" style="margin-top:28px">Quelle: {e(b["quelle"])}, <a href="https://www.parlament.gv.at/dokument/XXVII/I/1910/imfname_1513941.pdf" rel="noopener">PDF</a>. Diese Einschätzung bildet den Stand von Jänner 2023 ab; spätere Gesetze (etwa das 2024 beschlossene Informationsfreiheitsgesetz) sind hier nicht berücksichtigt.</p>
 </div></section>'''
-    page("ergebnis.html", "Ergebnis und Bilanz: 307.629 Unterschriften, was umgesetzt wurde", body, "Ergebnis des Antikorruptionsvolksbegehrens nach Bundesländern (307.629 Unterschriften), die Behandlung im Nationalrat 2022/23 und die Bilanz der Initiatoren: 2026 erst 5 von 72 Forderungen vollständig umgesetzt.", "ergebnis.html")
+    page("ergebnis.html", "Ergebnis: 307.629 Unterschriften und was umgesetzt wurde", body, "Ergebnis des Antikorruptionsvolksbegehrens nach Bundesländern (307.629 Unterschriften), die Behandlung im Nationalrat 2022/23 und die Bilanz der Initiatoren: 2026 erst 5 von 72 Forderungen vollständig umgesetzt.", "ergebnis.html")
 
 def bilanz26_html():
     if not B26: return ""
@@ -905,16 +921,18 @@ def build_forderung_pages():
         if f["id"] in THEMA_ZU_FORDERUNG:
             tt = next(x for x in THEMENSEITEN if x["slug"] == THEMA_ZU_FORDERUNG[f["id"]])
             thema_link = f'<div class="callout"><h3>Was ist seither passiert?</h3><p>Die Entwicklung seit 2021 – Gesetze, Entwürfe, offene Punkte – steht auf der Themenseite <a href="../themen/{tt["slug"]}.html">{e(tt["titel"])}</a>.</p></div>'
-        kurz = f["text"] if len(f["text"]) <= 70 else f["text"][:70].rsplit(" ", 1)[0] + " …"
-        title = f'Forderung {f["id"]}: {kurz}'
+        title = f'Forderung {f["id"]}: {KURZTITEL[f["id"]]}'
         pager = '<nav class="pager" aria-label="Weitere Forderungen">'
-        if prev: pager += f'<a href="{fslug(prev["id"])}.html"><small>← Forderung {prev["id"]}</small>{e(prev["text"][:90])} …</a>'
-        if nxt: pager += f'<a class="next" href="{fslug(nxt["id"])}.html"><small>Forderung {nxt["id"]} →</small>{e(nxt["text"][:90])} …</a>'
+        if prev: pager += f'<a href="{fslug(prev["id"])}.html"><small>← Forderung {prev["id"]}</small>{e(KURZTITEL[prev["id"]])}</a>'
+        if nxt: pager += f'<a class="next" href="{fslug(nxt["id"])}.html"><small>Forderung {nxt["id"]} →</small>{e(KURZTITEL[nxt["id"]])}</a>'
         pager += "</nav>"
+        if f["id"] == "4.16":
+            thema_link += '<div class="callout"><h3>Selbst etwas melden?</h3><p>Welche Stelle zuständig ist und wer heute vor Kündigung geschützt ist, steht unter <a href="../korruption-melden.html">Korruption melden: wo und wie</a>.</p></div>'
         body = f'''<section class="band-tight band-alt"><div class="wrap"><a class="arrow-link" href="../forderungen.html#thema-{t_["nr"]}">{icon("arrow-left")} Alle Forderungen zu Thema {t_["nr"]}</a></div></section>
 <section class="band" style="padding-top:40px"><div class="wrap"><article class="article">
  <div class="article-meta"><span>Thema {t_["nr"]}: {e(t_["titel"])}</span><span>Forderung {f["gesamt_nr"]} von 72</span></div>
- <h1>Forderung {f["id"]}</h1>
+ <h1>{e(title)}</h1>
+ <p class="small muted">Überschrift vom Archiv. Wortlaut des Volksbegehrens:</p>
  <blockquote class="demand-quote">{e(f["text"])}</blockquote>
  {status}
  {thema_link}
@@ -925,7 +943,7 @@ def build_forderung_pages():
  <div class="source-box"><p><strong>Quelle:</strong> Text des Volksbegehrens, <a href="https://www.parlament.gv.at/gegenstand/XXVII/I/1626" rel="noopener">1626 d.B., Parlament Österreich</a>. Positionen der Parteien: <a href="../parteien.html#m-{fslug(f["id"])}">Parteien-Check des Volksbegehrens, Stand 28. Juli 2021</a>.</p></div>
  {pager}
 </article></div></section>'''
-        desc = f'Forderung {f["id"]} des Antikorruptionsvolksbegehrens (Thema: {KURZ[t_["nr"]]}): {f["text"][:120]} … Mit den Positionen von ÖVP, SPÖ, FPÖ, Grünen und NEOS.'
+        desc = f'{KURZTITEL[f["id"]]}: Forderung {f["id"]} des Antikorruptionsvolksbegehrens 2021 im Wortlaut und wie ÖVP, SPÖ, FPÖ, Grüne und NEOS dazu standen.'
         cw = {"@type": "CreativeWork", "name": f'Forderung {f["id"]} des Rechtsstaat & Antikorruptionsvolksbegehrens', "text": f["text"], "inLanguage": "de",
               "isPartOf": {"@type": "CreativeWork", "name": "Die 72 Forderungen des Rechtsstaat & Antikorruptionsvolksbegehrens", "url": SITE_URL + "forderungen.html"},
               "author": {"@type": "Organization", "name": "Rechtsstaat & Antikorruptionsvolksbegehren"}, "dateCreated": "2021-06-15"}
@@ -976,8 +994,9 @@ def build_themen():
  <p class="small muted">Positionen der Parteien laut <a href="parteien.html">Parteien-Check vom Juli 2021</a>: ✓ Zustimmung · ~ offen oder mit Vorbehalt · ✕ Ablehnung.</p>
  <div class="source-box"><p><strong>Hinweis:</strong> Jede Aussage auf dieser Seite ist mit ihrer Quelle verlinkt. Fehler oder Neuigkeiten bitte an die Adresse im <a href="impressum.html">Impressum</a>.</p></div>
  <p style="margin-top:28px"><strong>Weitere Themen:</strong> {andere} · <a href="themen.html">Alle Themen</a></p>
+ <p><strong>Sie wissen von einem Fall?</strong> <a href="korruption-melden.html">Korruption melden: wo und wie</a></p>
 </article></div></section>'''
-        body = body.replace('href="themen/', 'href="').replace('href="forderung/', 'href="../forderung/').replace('href="parteien.html', 'href="../parteien.html').replace('href="ergebnis.html', 'href="../ergebnis.html').replace('href="impressum.html', 'href="../impressum.html').replace('href="themen.html', 'href="../themen.html')
+        body = body.replace('href="themen/', 'href="').replace('href="forderung/', 'href="../forderung/').replace('href="parteien.html', 'href="../parteien.html').replace('href="ergebnis.html', 'href="../ergebnis.html').replace('href="impressum.html', 'href="../impressum.html').replace('href="themen.html', 'href="../themen.html').replace('href="korruption-melden.html', 'href="../korruption-melden.html')
         art = {"@type": "Article", "headline": t["seo_titel"], "description": t["beschreibung"], "inLanguage": "de-AT",
                "dateModified": stand, "datePublished": "2026-12-05", "about": t["titel"],
                "author": {"@type": "Organization", "name": "Antikorruptionsbegehren-Archiv (inoffiziell)", "url": SITE_URL},
@@ -990,7 +1009,7 @@ def build_themen():
 <section class="band"><div class="wrap"><div class="cards">{karten}</div>
 <p style="margin-top:24px"><strong>Sie wissen von einem Fall?</strong> <a href="korruption-melden.html">Korruption melden: wo und wie, auch anonym</a></p>
 <p class="small muted" style="margin-top:24px">Stand: {datum(THEMEN_STAND)}. Zusammenstellung dieses inoffiziellen Archivs, keine Stellungnahme der Initiatoren.</p></div></section>'''
-    page("themen.html", "Themen: Informationsfreiheit, Bundesstaatsanwaltschaft, Lobbying & mehr", body,
+    page("themen.html", "Korruption in Österreich: Was seit 2021 passiert ist", body,
          "Informationsfreiheit, Parteienfinanzierung, Bundesstaatsanwaltschaft, Inseratenkorruption, Postenschacher, Lobbying: Forderungen des Antikorruptionsvolksbegehrens und der Stand 2026.",
          "themen.html", lastmod=THEMEN_STAND, priority="0.8")
 

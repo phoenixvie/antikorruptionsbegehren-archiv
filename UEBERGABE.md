@@ -30,6 +30,10 @@ Zugangsdaten, keine privaten Angaben hier ablegen.
 
 Veröffentlichen allgemein: Änderung auf `main`, `python3 site-src/build.py`, pushen, danach `tools/indexnow.py <filter>`.
 
+## Zweig `verbesserung-2026-12-23` (nicht live, Ja des Eigentümers nötig)
+Seitentitel und Beschreibungen passen in die Google-Vorschau (Test in `tools/test_archiv.py`), 72 Kurztitel des Archivs
+(`data/forderungen_kurztitel.json`), Verweise auf „Korruption melden“ von Startseite, Themenseiten und Forderung 4.16.
+
 ## Vorarbeit für die nächsten Monate (nach Nutzen)
 1. Erledigt 22.12.2026: Korrekturen und neue Seite veröffentlicht, an IndexNow gemeldet.
 2. Erledigt 22.12.2026: Sitemap neu eingereicht, Themenseiten und „Korruption melden“ bei Google beantragt, Bing vorhanden, SPF und
